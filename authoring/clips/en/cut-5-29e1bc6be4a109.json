@@ -1,0 +1,56 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1375000,
+    "duration": 4500000,
+    "text": "Halving"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 6000000,
+    "duration": 3375000,
+    "text": "keeps"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 9500000,
+    "duration": 2000000,
+    "text": "this"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 11625000,
+    "duration": 4500000,
+    "text": "binary"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 16250000,
+    "duration": 3875000,
+    "text": "tree"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 20250000,
+    "duration": 1750000,
+    "text": "as"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 22125000,
+    "duration": 4125000,
+    "text": "shallow"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 26375000,
+    "duration": 1125000,
+    "text": "as"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 27625000,
+    "duration": 6125000,
+    "text": "possible"
+  }
+]

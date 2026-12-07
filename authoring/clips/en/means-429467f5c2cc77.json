@@ -1,0 +1,158 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1375000,
+    "duration": 3875000,
+    "text": "Average"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 5375000,
+    "duration": 3500000,
+    "text": "x"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 9000000,
+    "duration": 1250000,
+    "text": "and"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 10375000,
+    "duration": 3000000,
+    "text": "y"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 13500000,
+    "duration": 6500000,
+    "text": "separately"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 20125000,
+    "duration": 1750000,
+    "text": "in"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 22000000,
+    "duration": 2375000,
+    "text": "each"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 24500000,
+    "duration": 4500000,
+    "text": "group"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 33000000,
+    "duration": 1125000,
+    "text": "The"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 34250000,
+    "duration": 3250000,
+    "text": "left"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 37625000,
+    "duration": 3000000,
+    "text": "mean"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 40750000,
+    "duration": 2000000,
+    "text": "is"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 42875000,
+    "duration": 4125000,
+    "text": "three"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 49000000,
+    "duration": 4375000,
+    "text": "four"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 57375000,
+    "duration": 1000000,
+    "text": "The"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 58500000,
+    "duration": 3250000,
+    "text": "right"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 61875000,
+    "duration": 2750000,
+    "text": "mean"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 64750000,
+    "duration": 2125000,
+    "text": "is"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 67000000,
+    "duration": 6375000,
+    "text": "thirteen"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 75500000,
+    "duration": 6000000,
+    "text": "six"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 85500000,
+    "duration": 1375000,
+    "text": "The"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 87000000,
+    "duration": 4250000,
+    "text": "overall"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 91375000,
+    "duration": 3250000,
+    "text": "mean"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 94750000,
+    "duration": 2250000,
+    "text": "is"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 97125000,
+    "duration": 3500000,
+    "text": "eight"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 102750000,
+    "duration": 5625000,
+    "text": "five"
+  }
+]

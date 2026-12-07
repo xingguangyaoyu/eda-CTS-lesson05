@@ -1,0 +1,56 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1375000,
+    "duration": 2750000,
+    "text": "Then"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 4250000,
+    "duration": 3125000,
+    "text": "find"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 7500000,
+    "duration": 500000,
+    "text": "a"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 8125000,
+    "duration": 4250000,
+    "text": "nearby"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 12500000,
+    "duration": 5750000,
+    "text": "position"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 18375000,
+    "duration": 1875000,
+    "text": "that"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 20375000,
+    "duration": 3000000,
+    "text": "meets"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 23500000,
+    "duration": 2750000,
+    "text": "both"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 26375000,
+    "duration": 6000000,
+    "text": "limits"
+  }
+]

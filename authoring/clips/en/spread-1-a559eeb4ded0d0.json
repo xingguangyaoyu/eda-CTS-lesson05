@@ -1,0 +1,50 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1000000,
+    "duration": 3875000,
+    "text": "Twelve"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 5000000,
+    "duration": 4125000,
+    "text": "minus"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 9250000,
+    "duration": 4000000,
+    "text": "nine"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 13375000,
+    "duration": 2625000,
+    "text": "gives"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 16125000,
+    "duration": 625000,
+    "text": "a"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 16875000,
+    "duration": 3125000,
+    "text": "spread"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 20125000,
+    "duration": 1250000,
+    "text": "of"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 21500000,
+    "duration": 4625000,
+    "text": "three"
+  }
+]

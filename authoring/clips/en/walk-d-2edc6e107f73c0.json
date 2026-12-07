@@ -1,0 +1,158 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1250000,
+    "duration": 2875000,
+    "text": "Now"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 4250000,
+    "duration": 3750000,
+    "text": "follow"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 8125000,
+    "duration": 1375000,
+    "text": "the"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 9625000,
+    "duration": 3375000,
+    "text": "path"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 13125000,
+    "duration": 1125000,
+    "text": "to"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 14375000,
+    "duration": 4000000,
+    "text": "D"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 22125000,
+    "duration": 1125000,
+    "text": "The"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 23375000,
+    "duration": 4000000,
+    "text": "first"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 27500000,
+    "duration": 3125000,
+    "text": "edge"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 30750000,
+    "duration": 3375000,
+    "text": "still"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 34250000,
+    "duration": 2750000,
+    "text": "adds"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 37125000,
+    "duration": 5750000,
+    "text": "six"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 46875000,
+    "duration": 1125000,
+    "text": "The"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 48125000,
+    "duration": 4875000,
+    "text": "second"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 53125000,
+    "duration": 3125000,
+    "text": "adds"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 56375000,
+    "duration": 2875000,
+    "text": "six"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 59375000,
+    "duration": 3375000,
+    "text": "more"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 65250000,
+    "duration": 2875000,
+    "text": "giving"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 68250000,
+    "duration": 5625000,
+    "text": "twelve"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 77625000,
+    "duration": 3125000,
+    "text": "C"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 80875000,
+    "duration": 4250000,
+    "text": "also"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 85250000,
+    "duration": 2125000,
+    "text": "has"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 87500000,
+    "duration": 750000,
+    "text": "a"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 88375000,
+    "duration": 4250000,
+    "text": "total"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 92750000,
+    "duration": 1250000,
+    "text": "of"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 94125000,
+    "duration": 6000000,
+    "text": "twelve"
+  }
+]

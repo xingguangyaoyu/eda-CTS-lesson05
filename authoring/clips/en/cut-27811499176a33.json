@@ -1,0 +1,134 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1000000,
+    "duration": 3125000,
+    "text": "Cut"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 4250000,
+    "duration": 3875000,
+    "text": "between"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 8250000,
+    "duration": 1125000,
+    "text": "the"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 9500000,
+    "duration": 2250000,
+    "text": "two"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 11875000,
+    "duration": 2875000,
+    "text": "middle"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 14875000,
+    "duration": 5000000,
+    "text": "sinks"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 22000000,
+    "duration": 2250000,
+    "text": "B"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 24375000,
+    "duration": 1250000,
+    "text": "and"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 25750000,
+    "duration": 4500000,
+    "text": "C"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 34250000,
+    "duration": 1125000,
+    "text": "The"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 35500000,
+    "duration": 5625000,
+    "text": "midpoint"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 41250000,
+    "duration": 1250000,
+    "text": "of"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 42625000,
+    "duration": 2875000,
+    "text": "four"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 45625000,
+    "duration": 1250000,
+    "text": "and"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 47000000,
+    "duration": 3750000,
+    "text": "ten"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 50875000,
+    "duration": 1750000,
+    "text": "is"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 52750000,
+    "duration": 4875000,
+    "text": "seven"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 61250000,
+    "duration": 3375000,
+    "text": "Each"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 64750000,
+    "duration": 4000000,
+    "text": "side"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 68875000,
+    "duration": 2875000,
+    "text": "gets"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 71875000,
+    "duration": 2125000,
+    "text": "two"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 74125000,
+    "duration": 6250000,
+    "text": "sinks"
+  }
+]

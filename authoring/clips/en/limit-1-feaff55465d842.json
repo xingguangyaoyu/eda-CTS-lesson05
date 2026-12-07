@@ -1,0 +1,32 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1125000,
+    "duration": 1750000,
+    "text": "We"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 3000000,
+    "duration": 3125000,
+    "text": "just"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 6250000,
+    "duration": 4375000,
+    "text": "measured"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 10750000,
+    "duration": 3375000,
+    "text": "path"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 14250000,
+    "duration": 5000000,
+    "text": "length"
+  }
+]

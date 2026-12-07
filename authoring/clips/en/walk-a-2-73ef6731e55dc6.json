@@ -1,0 +1,32 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1125000,
+    "duration": 1125000,
+    "text": "The"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 2375000,
+    "duration": 4000000,
+    "text": "first"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 6500000,
+    "duration": 3000000,
+    "text": "edge"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 9625000,
+    "duration": 3000000,
+    "text": "adds"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 12750000,
+    "duration": 5750000,
+    "text": "six"
+  }
+]

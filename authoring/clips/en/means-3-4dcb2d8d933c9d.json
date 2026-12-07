@@ -1,0 +1,50 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1375000,
+    "duration": 1000000,
+    "text": "The"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 2500000,
+    "duration": 2750000,
+    "text": "right"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 5375000,
+    "duration": 2875000,
+    "text": "group"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 8375000,
+    "duration": 3250000,
+    "text": "mean"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 11750000,
+    "duration": 1750000,
+    "text": "is"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 13625000,
+    "duration": 1750000,
+    "text": "at"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 15500000,
+    "duration": 6625000,
+    "text": "thirteen"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 24250000,
+    "duration": 5875000,
+    "text": "six"
+  }
+]

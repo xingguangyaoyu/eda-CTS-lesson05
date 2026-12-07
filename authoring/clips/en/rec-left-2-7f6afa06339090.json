@@ -1,0 +1,32 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1125000,
+    "duration": 6000000,
+    "text": "Imagine"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 7250000,
+    "duration": 4375000,
+    "text": "cutting"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 11750000,
+    "duration": 1500000,
+    "text": "by"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 13375000,
+    "duration": 3500000,
+    "text": "x"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 17000000,
+    "duration": 4750000,
+    "text": "again"
+  }
+]

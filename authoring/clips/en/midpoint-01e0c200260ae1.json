@@ -1,0 +1,164 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1000000,
+    "duration": 3125000,
+    "text": "Each"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 4250000,
+    "duration": 2875000,
+    "text": "group"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 7250000,
+    "duration": 2250000,
+    "text": "has"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 9625000,
+    "duration": 2250000,
+    "text": "two"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 12000000,
+    "duration": 5000000,
+    "text": "sinks"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 19875000,
+    "duration": 1375000,
+    "text": "so"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 21375000,
+    "duration": 1500000,
+    "text": "the"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 23000000,
+    "duration": 4250000,
+    "text": "overall"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 27375000,
+    "duration": 3500000,
+    "text": "mean"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 31000000,
+    "duration": 1500000,
+    "text": "is"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 32625000,
+    "duration": 1000000,
+    "text": "the"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 33750000,
+    "duration": 5250000,
+    "text": "midpoint"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 39125000,
+    "duration": 875000,
+    "text": "of"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 40125000,
+    "duration": 875000,
+    "text": "the"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 41125000,
+    "duration": 2750000,
+    "text": "group"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 44000000,
+    "duration": 5375000,
+    "text": "means"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 53375000,
+    "duration": 1375000,
+    "text": "In"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 54875000,
+    "duration": 2750000,
+    "text": "either"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 57750000,
+    "duration": 6750000,
+    "text": "direction"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 64625000,
+    "duration": 1750000,
+    "text": "that"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 66500000,
+    "duration": 1500000,
+    "text": "is"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 68125000,
+    "duration": 3000000,
+    "text": "five"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 71250000,
+    "duration": 3750000,
+    "text": "units"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 75125000,
+    "duration": 4750000,
+    "text": "across"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 80000000,
+    "duration": 1375000,
+    "text": "and"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 81500000,
+    "duration": 2625000,
+    "text": "one"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 84250000,
+    "duration": 6500000,
+    "text": "vertically"
+  }
+]

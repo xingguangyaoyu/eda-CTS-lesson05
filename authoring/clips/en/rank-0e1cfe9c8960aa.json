@@ -1,0 +1,146 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1250000,
+    "duration": 3875000,
+    "text": "Rank"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 5250000,
+    "duration": 5250000,
+    "text": "decides"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 10625000,
+    "duration": 7375000,
+    "text": "membership"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 22000000,
+    "duration": 1625000,
+    "text": "If"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 23750000,
+    "duration": 875000,
+    "text": "the"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 24750000,
+    "duration": 3000000,
+    "text": "middle"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 27875000,
+    "duration": 6375000,
+    "text": "coordinates"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 34375000,
+    "duration": 3875000,
+    "text": "tie"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 41250000,
+    "duration": 375000,
+    "text": "a"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 41750000,
+    "duration": 6750000,
+    "text": "consistent"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 48625000,
+    "duration": 2125000,
+    "text": "tie"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 50875000,
+    "duration": 3375000,
+    "text": "break"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 54375000,
+    "duration": 2875000,
+    "text": "still"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 57375000,
+    "duration": 2625000,
+    "text": "gives"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 60125000,
+    "duration": 2250000,
+    "text": "two"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 62500000,
+    "duration": 5625000,
+    "text": "groups"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 72125000,
+    "duration": 1000000,
+    "text": "The"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 73250000,
+    "duration": 2875000,
+    "text": "cut"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 76250000,
+    "duration": 3250000,
+    "text": "line"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 79625000,
+    "duration": 1875000,
+    "text": "can"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 81625000,
+    "duration": 3625000,
+    "text": "pass"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 85375000,
+    "duration": 1875000,
+    "text": "through"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 87375000,
+    "duration": 625000,
+    "text": "a"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 88125000,
+    "duration": 5125000,
+    "text": "sink"
+  }
+]

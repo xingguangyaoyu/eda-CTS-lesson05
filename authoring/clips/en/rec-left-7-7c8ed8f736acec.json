@@ -1,0 +1,50 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1125000,
+    "duration": 1000000,
+    "text": "A"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 2250000,
+    "duration": 2875000,
+    "text": "group"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 5250000,
+    "duration": 1375000,
+    "text": "of"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 6750000,
+    "duration": 3250000,
+    "text": "one"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 10125000,
+    "duration": 3500000,
+    "text": "uses"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 13750000,
+    "duration": 1125000,
+    "text": "the"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 15000000,
+    "duration": 2875000,
+    "text": "sink"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 18000000,
+    "duration": 6625000,
+    "text": "itself"
+  }
+]

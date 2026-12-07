@@ -1,0 +1,146 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1000000,
+    "duration": 2875000,
+    "text": "先"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 3875000,
+    "duration": 1875000,
+    "text": "看"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 5875000,
+    "duration": 4375000,
+    "text": "布局"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 15875000,
+    "duration": 1750000,
+    "text": "A"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 17625000,
+    "duration": 1875000,
+    "text": "到"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 19625000,
+    "duration": 2625000,
+    "text": "D"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 23125000,
+    "duration": 2250000,
+    "text": "是"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 25500000,
+    "duration": 2625000,
+    "text": "四个"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 28250000,
+    "duration": 3750000,
+    "text": "时钟"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 32125000,
+    "duration": 3375000,
+    "text": "接收"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 35500000,
+    "duration": 2250000,
+    "text": "点"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 43375000,
+    "duration": 2750000,
+    "text": "时"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 46125000,
+    "duration": 3375000,
+    "text": "钟树"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 49625000,
+    "duration": 4750000,
+    "text": "综合"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 54500000,
+    "duration": 1500000,
+    "text": "要"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 56125000,
+    "duration": 4375000,
+    "text": "决定"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 61500000,
+    "duration": 3750000,
+    "text": "哪些"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 65375000,
+    "duration": 3375000,
+    "text": "接收"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 68750000,
+    "duration": 2250000,
+    "text": "点"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 71875000,
+    "duration": 1625000,
+    "text": "共"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 73500000,
+    "duration": 1500000,
+    "text": "用"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 75000000,
+    "duration": 2625000,
+    "text": "上"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 77750000,
+    "duration": 3250000,
+    "text": "一级"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 81125000,
+    "duration": 4750000,
+    "text": "分支"
+  }
+]

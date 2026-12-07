@@ -1,0 +1,50 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1375000,
+    "duration": 1750000,
+    "text": "Will"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 3250000,
+    "duration": 1125000,
+    "text": "the"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 4500000,
+    "duration": 2125000,
+    "text": "two"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 6750000,
+    "duration": 4625000,
+    "text": "paths"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 11500000,
+    "duration": 1875000,
+    "text": "have"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 13500000,
+    "duration": 1000000,
+    "text": "the"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 14625000,
+    "duration": 3125000,
+    "text": "same"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 17875000,
+    "duration": 5375000,
+    "text": "length"
+  }
+]

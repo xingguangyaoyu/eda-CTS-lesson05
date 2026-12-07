@@ -1,0 +1,116 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1000000,
+    "duration": 4375000,
+    "text": "两条"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 5375000,
+    "duration": 1875000,
+    "text": "根"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 7250000,
+    "duration": 2000000,
+    "text": "边"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 9375000,
+    "duration": 1375000,
+    "text": "都"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 10750000,
+    "duration": 4750000,
+    "text": "长六"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 21125000,
+    "duration": 2875000,
+    "text": "先"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 24000000,
+    "duration": 1500000,
+    "text": "想"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 25625000,
+    "duration": 1125000,
+    "text": "一"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 26750000,
+    "duration": 3000000,
+    "text": "想"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 31500000,
+    "duration": 3000000,
+    "text": "到"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 34625000,
+    "duration": 1625000,
+    "text": "A"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 36250000,
+    "duration": 4000000,
+    "text": "和到"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 40250000,
+    "duration": 1375000,
+    "text": "D"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 41625000,
+    "duration": 875000,
+    "text": "的"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 42625000,
+    "duration": 3625000,
+    "text": "完整"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 46375000,
+    "duration": 2875000,
+    "text": "路径"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 49375000,
+    "duration": 2625000,
+    "text": "一样"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 52125000,
+    "duration": 2000000,
+    "text": "长"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 54125000,
+    "duration": 2375000,
+    "text": "吗"
+  }
+]

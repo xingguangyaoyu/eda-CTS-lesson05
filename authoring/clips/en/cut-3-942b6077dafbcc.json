@@ -1,0 +1,62 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1375000,
+    "duration": 1000000,
+    "text": "The"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 2500000,
+    "duration": 3250000,
+    "text": "line"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 5875000,
+    "duration": 2500000,
+    "text": "goes"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 8500000,
+    "duration": 1250000,
+    "text": "at"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 9875000,
+    "duration": 4875000,
+    "text": "seven"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 17625000,
+    "duration": 4375000,
+    "text": "halfway"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 22125000,
+    "duration": 4000000,
+    "text": "between"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 26250000,
+    "duration": 2750000,
+    "text": "four"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 29125000,
+    "duration": 1125000,
+    "text": "and"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 30375000,
+    "duration": 4250000,
+    "text": "ten"
+  }
+]

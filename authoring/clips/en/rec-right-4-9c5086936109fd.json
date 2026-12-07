@@ -1,0 +1,26 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1375000,
+    "duration": 1000000,
+    "text": "The"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 2500000,
+    "duration": 6625000,
+    "text": "recursion"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 9250000,
+    "duration": 4250000,
+    "text": "stops"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 13625000,
+    "duration": 3750000,
+    "text": "here"
+  }
+]

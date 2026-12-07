@@ -1,0 +1,98 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1375000,
+    "duration": 1250000,
+    "text": "In"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 2750000,
+    "duration": 2000000,
+    "text": "this"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 4875000,
+    "duration": 6000000,
+    "text": "example"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 13125000,
+    "duration": 2125000,
+    "text": "C"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 15375000,
+    "duration": 1375000,
+    "text": "is"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 16875000,
+    "duration": 2625000,
+    "text": "lower"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 19625000,
+    "duration": 1875000,
+    "text": "than"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 21625000,
+    "duration": 3125000,
+    "text": "B"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 27875000,
+    "duration": 1500000,
+    "text": "so"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 29500000,
+    "duration": 2500000,
+    "text": "C"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 32125000,
+    "duration": 3500000,
+    "text": "ranks"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 35750000,
+    "duration": 4250000,
+    "text": "first"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 40125000,
+    "duration": 3125000,
+    "text": "between"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 43375000,
+    "duration": 875000,
+    "text": "the"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 44375000,
+    "duration": 3125000,
+    "text": "tied"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 47625000,
+    "duration": 5375000,
+    "text": "sinks"
+  }
+]

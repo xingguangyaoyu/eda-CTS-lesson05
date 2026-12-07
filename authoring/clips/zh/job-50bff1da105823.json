@@ -1,0 +1,122 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1000000,
+    "duration": 4500000,
+    "text": "均值"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 5625000,
+    "duration": 5250000,
+    "text": "中位数"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 10875000,
+    "duration": 3000000,
+    "text": "法"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 15625000,
+    "duration": 5750000,
+    "text": "简称"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 21500000,
+    "duration": 6750000,
+    "text": "MMM"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 33875000,
+    "duration": 1500000,
+    "text": "它"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 35500000,
+    "duration": 3500000,
+    "text": "自顶"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 39125000,
+    "duration": 3500000,
+    "text": "向下"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 42750000,
+    "duration": 4500000,
+    "text": "分组"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 49625000,
+    "duration": 1375000,
+    "text": "给"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 51125000,
+    "duration": 1750000,
+    "text": "每"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 52875000,
+    "duration": 1250000,
+    "text": "一"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 54125000,
+    "duration": 1750000,
+    "text": "组"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 56000000,
+    "duration": 1625000,
+    "text": "找"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 57625000,
+    "duration": 1750000,
+    "text": "一个"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 59500000,
+    "duration": 5500000,
+    "text": "分支点"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 66875000,
+    "duration": 1500000,
+    "text": "再"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 68500000,
+    "duration": 1500000,
+    "text": "递"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 70000000,
+    "duration": 1750000,
+    "text": "归"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 71750000,
+    "duration": 4250000,
+    "text": "下去"
+  }
+]

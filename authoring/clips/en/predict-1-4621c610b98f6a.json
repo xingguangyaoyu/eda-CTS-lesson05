@@ -1,0 +1,14 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1000000,
+    "duration": 4250000,
+    "text": "Pause"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 5375000,
+    "duration": 4250000,
+    "text": "here"
+  }
+]

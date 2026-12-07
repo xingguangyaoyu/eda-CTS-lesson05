@@ -1,0 +1,86 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1375000,
+    "duration": 1000000,
+    "text": "The"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 2500000,
+    "duration": 3875000,
+    "text": "groups"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 6500000,
+    "duration": 2000000,
+    "text": "have"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 8625000,
+    "duration": 1000000,
+    "text": "the"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 9750000,
+    "duration": 2625000,
+    "text": "same"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 12500000,
+    "duration": 2625000,
+    "text": "number"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 15250000,
+    "duration": 1000000,
+    "text": "of"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 16375000,
+    "duration": 4750000,
+    "text": "sinks"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 23750000,
+    "duration": 1250000,
+    "text": "so"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 25125000,
+    "duration": 1375000,
+    "text": "their"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 26625000,
+    "duration": 4000000,
+    "text": "means"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 30750000,
+    "duration": 3750000,
+    "text": "carry"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 34625000,
+    "duration": 4000000,
+    "text": "equal"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 38750000,
+    "duration": 4750000,
+    "text": "weight"
+  }
+]

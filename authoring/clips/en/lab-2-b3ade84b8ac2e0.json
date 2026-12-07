@@ -1,0 +1,50 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1125000,
+    "duration": 3750000,
+    "text": "Find"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 5000000,
+    "duration": 1000000,
+    "text": "the"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 6125000,
+    "duration": 4125000,
+    "text": "layer"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 10375000,
+    "duration": 1875000,
+    "text": "where"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 12375000,
+    "duration": 1750000,
+    "text": "the"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 14250000,
+    "duration": 3750000,
+    "text": "extra"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 18125000,
+    "duration": 3125000,
+    "text": "length"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 21375000,
+    "duration": 6125000,
+    "text": "appears"
+  }
+]

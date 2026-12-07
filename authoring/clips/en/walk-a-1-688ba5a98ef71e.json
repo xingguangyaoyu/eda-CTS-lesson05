@@ -1,0 +1,62 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1250000,
+    "duration": 3625000,
+    "text": "Follow"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 5000000,
+    "duration": 1375000,
+    "text": "the"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 6500000,
+    "duration": 2375000,
+    "text": "blue"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 9000000,
+    "duration": 4125000,
+    "text": "path"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 13250000,
+    "duration": 1875000,
+    "text": "from"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 15250000,
+    "duration": 1000000,
+    "text": "the"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 16375000,
+    "duration": 4000000,
+    "text": "root"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 20500000,
+    "duration": 1000000,
+    "text": "to"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 21625000,
+    "duration": 3250000,
+    "text": "sink"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 25000000,
+    "duration": 3875000,
+    "text": "A"
+  }
+]

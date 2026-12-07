@@ -1,0 +1,200 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1125000,
+    "duration": 3625000,
+    "text": "Nine"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 4875000,
+    "duration": 1250000,
+    "text": "and"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 6250000,
+    "duration": 4625000,
+    "text": "twelve"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 11000000,
+    "duration": 625000,
+    "text": "are"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 11750000,
+    "duration": 6000000,
+    "text": "lengths"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 21500000,
+    "duration": 3125000,
+    "text": "Real"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 24750000,
+    "duration": 3000000,
+    "text": "clock"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 27875000,
+    "duration": 4250000,
+    "text": "skew"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 32250000,
+    "duration": 1750000,
+    "text": "is"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 34125000,
+    "duration": 750000,
+    "text": "a"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 35000000,
+    "duration": 5250000,
+    "text": "difference"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 40375000,
+    "duration": 1125000,
+    "text": "in"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 41625000,
+    "duration": 4375000,
+    "text": "arrival"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 46125000,
+    "duration": 5750000,
+    "text": "times"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 55750000,
+    "duration": 7875000,
+    "text": "Resistance"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 66000000,
+    "duration": 8750000,
+    "text": "capacitance"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 77500000,
+    "duration": 5500000,
+    "text": "loads"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 85625000,
+    "duration": 5250000,
+    "text": "buffers"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 92875000,
+    "duration": 1625000,
+    "text": "and"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 94625000,
+    "duration": 3875000,
+    "text": "routing"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 98625000,
+    "duration": 4250000,
+    "text": "affect"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 103000000,
+    "duration": 2125000,
+    "text": "those"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 105250000,
+    "duration": 5500000,
+    "text": "times"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 114750000,
+    "duration": 1250000,
+    "text": "The"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 116125000,
+    "duration": 4625000,
+    "text": "paper"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 120875000,
+    "duration": 3750000,
+    "text": "also"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 124750000,
+    "duration": 4125000,
+    "text": "uses"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 129000000,
+    "duration": 3750000,
+    "text": "delay"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 132875000,
+    "duration": 6000000,
+    "text": "estimates"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 139000000,
+    "duration": 1125000,
+    "text": "to"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 140250000,
+    "duration": 4500000,
+    "text": "compare"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 144875000,
+    "duration": 2750000,
+    "text": "cut"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 147750000,
+    "duration": 8000000,
+    "text": "directions"
+  }
+]

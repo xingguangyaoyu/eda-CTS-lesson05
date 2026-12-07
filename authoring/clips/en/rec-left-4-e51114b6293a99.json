@@ -1,0 +1,44 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1125000,
+    "duration": 5125000,
+    "text": "Switching"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 6375000,
+    "duration": 1250000,
+    "text": "to"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 7750000,
+    "duration": 2625000,
+    "text": "y"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 10500000,
+    "duration": 6500000,
+    "text": "separates"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 17125000,
+    "duration": 2250000,
+    "text": "those"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 19500000,
+    "duration": 3750000,
+    "text": "sinks"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 23375000,
+    "duration": 6250000,
+    "text": "instead"
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1375000,
+    "duration": 1000000,
+    "text": "The"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 2500000,
+    "duration": 3875000,
+    "text": "next"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 6500000,
+    "duration": 3000000,
+    "text": "edge"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 9625000,
+    "duration": 2750000,
+    "text": "adds"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 12500000,
+    "duration": 3125000,
+    "text": "another"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 15750000,
+    "duration": 4625000,
+    "text": "six"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 23000000,
+    "duration": 1250000,
+    "text": "so"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 24375000,
+    "duration": 1125000,
+    "text": "the"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 25625000,
+    "duration": 4125000,
+    "text": "total"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 29875000,
+    "duration": 1375000,
+    "text": "is"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 31375000,
+    "duration": 5375000,
+    "text": "twelve"
+  }
+]

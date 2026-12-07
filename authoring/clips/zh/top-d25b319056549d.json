@@ -1,0 +1,134 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1000000,
+    "duration": 2125000,
+    "text": "用"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 3250000,
+    "duration": 3625000,
+    "text": "横竖"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 7000000,
+    "duration": 2000000,
+    "text": "两"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 9000000,
+    "duration": 1875000,
+    "text": "段"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 11000000,
+    "duration": 1625000,
+    "text": "连"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 12750000,
+    "duration": 4250000,
+    "text": "过去"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 19875000,
+    "duration": 5125000,
+    "text": "曼哈顿"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 25125000,
+    "duration": 3875000,
+    "text": "长度"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 29125000,
+    "duration": 1500000,
+    "text": "都"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 30625000,
+    "duration": 1500000,
+    "text": "是"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 32250000,
+    "duration": 2250000,
+    "text": "六"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 40125000,
+    "duration": 3000000,
+    "text": "这个"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 43250000,
+    "duration": 1625000,
+    "text": "等"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 44875000,
+    "duration": 2125000,
+    "text": "长"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 47125000,
+    "duration": 4000000,
+    "text": "结论"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 52250000,
+    "duration": 1625000,
+    "text": "只"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 53875000,
+    "duration": 1375000,
+    "text": "用"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 55250000,
+    "duration": 1250000,
+    "text": "在"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 56625000,
+    "duration": 1375000,
+    "text": "这"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 58000000,
+    "duration": 1125000,
+    "text": "对"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 59250000,
+    "duration": 3000000,
+    "text": "兄弟"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 62375000,
+    "duration": 4875000,
+    "text": "边上"
+  }
+]

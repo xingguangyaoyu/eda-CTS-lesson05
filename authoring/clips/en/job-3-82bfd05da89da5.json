@@ -1,0 +1,62 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1375000,
+    "duration": 1125000,
+    "text": "The"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 2625000,
+    "duration": 2750000,
+    "text": "mean"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 5500000,
+    "duration": 3125000,
+    "text": "tells"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 8750000,
+    "duration": 1750000,
+    "text": "us"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 10625000,
+    "duration": 2125000,
+    "text": "where"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 12875000,
+    "duration": 1375000,
+    "text": "to"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 14375000,
+    "duration": 2750000,
+    "text": "put"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 17250000,
+    "duration": 2375000,
+    "text": "each"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 19750000,
+    "duration": 3500000,
+    "text": "branch"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 23375000,
+    "duration": 5375000,
+    "text": "point"
+  }
+]

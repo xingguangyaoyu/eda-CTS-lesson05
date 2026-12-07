@@ -1,0 +1,38 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1125000,
+    "duration": 3000000,
+    "text": "Both"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 4250000,
+    "duration": 2875000,
+    "text": "root"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 7250000,
+    "duration": 4375000,
+    "text": "edges"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 11750000,
+    "duration": 2125000,
+    "text": "have"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 14000000,
+    "duration": 3625000,
+    "text": "length"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 17750000,
+    "duration": 5500000,
+    "text": "six"
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1375000,
+    "duration": 1375000,
+    "text": "If"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 2875000,
+    "duration": 1000000,
+    "text": "the"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 4000000,
+    "duration": 3125000,
+    "text": "clock"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 7250000,
+    "duration": 4375000,
+    "text": "starts"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 11750000,
+    "duration": 1250000,
+    "text": "at"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 13125000,
+    "duration": 2625000,
+    "text": "one"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 15875000,
+    "duration": 3750000,
+    "text": "root"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 22375000,
+    "duration": 2875000,
+    "text": "which"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 25375000,
+    "duration": 3000000,
+    "text": "sinks"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 28500000,
+    "duration": 1625000,
+    "text": "should"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 30250000,
+    "duration": 2250000,
+    "text": "share"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 32625000,
+    "duration": 1000000,
+    "text": "a"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 33750000,
+    "duration": 6000000,
+    "text": "branch"
+  }
+]

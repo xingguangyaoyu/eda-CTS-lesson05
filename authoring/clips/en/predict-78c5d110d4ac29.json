@@ -1,0 +1,128 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1000000,
+    "duration": 3375000,
+    "text": "Both"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 4500000,
+    "duration": 2875000,
+    "text": "root"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 7500000,
+    "duration": 4500000,
+    "text": "edges"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 12125000,
+    "duration": 2125000,
+    "text": "have"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 14375000,
+    "duration": 3500000,
+    "text": "length"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 18000000,
+    "duration": 5750000,
+    "text": "six"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 27375000,
+    "duration": 2750000,
+    "text": "Take"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 30250000,
+    "duration": 500000,
+    "text": "a"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 30875000,
+    "duration": 6500000,
+    "text": "moment"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 41000000,
+    "duration": 1875000,
+    "text": "Do"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 43000000,
+    "duration": 1000000,
+    "text": "the"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 44125000,
+    "duration": 4750000,
+    "text": "complete"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 49000000,
+    "duration": 4500000,
+    "text": "paths"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 53625000,
+    "duration": 1875000,
+    "text": "to"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 55625000,
+    "duration": 2125000,
+    "text": "A"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 57875000,
+    "duration": 1250000,
+    "text": "and"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 59250000,
+    "duration": 3000000,
+    "text": "D"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 62375000,
+    "duration": 1875000,
+    "text": "have"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 64375000,
+    "duration": 1000000,
+    "text": "the"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 65500000,
+    "duration": 2750000,
+    "text": "same"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 68375000,
+    "duration": 4750000,
+    "text": "length"
+  }
+]

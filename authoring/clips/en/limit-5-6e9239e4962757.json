@@ -1,0 +1,104 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1375000,
+    "duration": 1125000,
+    "text": "The"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 2625000,
+    "duration": 4500000,
+    "text": "input"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 7250000,
+    "duration": 4625000,
+    "text": "switches"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 12000000,
+    "duration": 1000000,
+    "text": "at"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 13125000,
+    "duration": 875000,
+    "text": "the"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 14125000,
+    "duration": 2875000,
+    "text": "same"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 17125000,
+    "duration": 4250000,
+    "text": "time"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 24625000,
+    "duration": 750000,
+    "text": "and"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 25500000,
+    "duration": 875000,
+    "text": "the"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 26500000,
+    "duration": 3625000,
+    "text": "lower"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 30250000,
+    "duration": 4750000,
+    "text": "arrival"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 35125000,
+    "duration": 2875000,
+    "text": "edge"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 38125000,
+    "duration": 1500000,
+    "text": "is"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 39750000,
+    "duration": 3625000,
+    "text": "later"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 43500000,
+    "duration": 1125000,
+    "text": "in"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 44750000,
+    "duration": 1750000,
+    "text": "this"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 46625000,
+    "duration": 7750000,
+    "text": "illustration"
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1375000,
+    "duration": 2750000,
+    "text": "One"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 4250000,
+    "duration": 5500000,
+    "text": "subtree"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 9875000,
+    "duration": 2000000,
+    "text": "can"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 12000000,
+    "duration": 3000000,
+    "text": "still"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 15125000,
+    "duration": 2250000,
+    "text": "have"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 17500000,
+    "duration": 4000000,
+    "text": "tightly"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 21625000,
+    "duration": 4500000,
+    "text": "clustered"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 26250000,
+    "duration": 4750000,
+    "text": "sinks"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 31125000,
+    "duration": 2250000,
+    "text": "while"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 33500000,
+    "duration": 3375000,
+    "text": "another"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 37000000,
+    "duration": 3750000,
+    "text": "covers"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 40875000,
+    "duration": 1750000,
+    "text": "more"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 42750000,
+    "duration": 5750000,
+    "text": "ground"
+  }
+]

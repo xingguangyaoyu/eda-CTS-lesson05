@@ -1,0 +1,32 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1000000,
+    "duration": 7250000,
+    "text": "Alternating"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 8375000,
+    "duration": 5375000,
+    "text": "axes"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 13875000,
+    "duration": 6625000,
+    "text": "addresses"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 20625000,
+    "duration": 3000000,
+    "text": "both"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 23750000,
+    "duration": 8875000,
+    "text": "dimensions"
+  }
+]

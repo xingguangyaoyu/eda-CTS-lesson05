@@ -1,0 +1,1150 @@
+{
+  "voice": "en-GB-SoniaNeural",
+  "rate": "+0%",
+  "duration": 210.88129166666667,
+  "audioSha256": "d9f703559fba40c9f96a680841ed7bf4a83b21707c2b6987f5702cc8cbd64f62",
+  "scenes": [
+    {
+      "key": "problem",
+      "chapter": 1,
+      "title": "From placement to a tree",
+      "start": 0.0,
+      "cues": {
+        "placement": {
+          "start": 0.039999999999999994,
+          "end": 7.029999999999999,
+          "marks": {
+            "question": 6.08
+          }
+        },
+        "job": {
+          "start": 7.5060416666666665,
+          "end": 19.862458333333333,
+          "marks": {
+            "split": 12.534458333333333,
+            "mean": 15.134958333333332,
+            "repeat": 18.112458333333333
+          }
+        }
+      },
+      "params": {
+        "allowTrial": true
+      },
+      "end": 20.33395833333333
+    },
+    {
+      "key": "median",
+      "chapter": 2,
+      "title": "Split by rank",
+      "start": 20.33395833333333,
+      "cues": {
+        "project": {
+          "start": 22.76225,
+          "end": 30.042916666666663,
+          "marks": {}
+        },
+        "cut": {
+          "start": 30.407916666666665,
+          "end": 46.557,
+          "marks": {
+            "height": 45.207
+          }
+        },
+        "rank": {
+          "start": 47.897,
+          "end": 60.760666666666665,
+          "marks": {
+            "tie": 49.82450000000001,
+            "order": 56.276
+          }
+        }
+      },
+      "params": {
+        "allowTrial": true
+      },
+      "end": 61.22141666666667
+    },
+    {
+      "key": "mean",
+      "chapter": 3,
+      "title": "Connect the group means",
+      "start": 61.22141666666667,
+      "cues": {
+        "means": {
+          "start": 61.59891666666667,
+          "end": 74.55670833333335,
+          "marks": {
+            "left": 64.86220833333334,
+            "right": 67.85541666666667,
+            "root": 72.68170833333335
+          }
+        },
+        "midpoint": {
+          "start": 75.90583333333333,
+          "end": 86.82620833333334,
+          "marks": {}
+        },
+        "top": {
+          "start": 88.52079166666668,
+          "end": 96.26079166666666,
+          "marks": {
+            "horizontal": 88.52079166666668,
+            "vertical": 90.25829166666668,
+            "total": 95.16079166666667
+          }
+        }
+      },
+      "params": {
+        "allowTrial": true
+      },
+      "end": 96.73620833333334
+    },
+    {
+      "key": "recurse",
+      "chapter": 4,
+      "title": "Alternate the axis",
+      "start": 96.73620833333334,
+      "cues": {
+        "rec-left": {
+          "start": 96.77620833333334,
+          "end": 120.03979166666666,
+          "marks": {
+            "repeat": 100.41220833333333,
+            "switch": 106.38133333333333,
+            "cut": 113.13420833333333,
+            "length": 119.25229166666666
+          }
+        },
+        "rec-right": {
+          "start": 120.40479166666667,
+          "end": 132.08608333333333,
+          "marks": {
+            "cut": 120.40479166666667,
+            "length": 126.811875
+          }
+        },
+        "predict": {
+          "start": 136.58558333333332,
+          "end": 142.17558333333332,
+          "marks": {}
+        }
+      },
+      "params": {
+        "allowTrial": true
+      },
+      "question": {
+        "prompt": "Are the complete paths from R to A and D equal?",
+        "choices": [
+          "They are equal",
+          "The path to D is longer"
+        ],
+        "answer": 1,
+        "replies": [
+          "The first edges match. The second edges are 3 and 6, so D is farther by 3.",
+          "Correct. Both first edges are 6, and D adds 3 more on its second edge."
+        ]
+      },
+      "end": 142.63058333333333
+    },
+    {
+      "key": "measure",
+      "chapter": 5,
+      "title": "Add up each path",
+      "start": 142.63058333333333,
+      "cues": {
+        "walk-a": {
+          "start": 143.19558333333333,
+          "end": 153.437875,
+          "marks": {
+            "first": 145.80491666666668,
+            "second": 147.91283333333334,
+            "total": 149.62533333333334
+          }
+        },
+        "walk-d": {
+          "start": 154.52191666666667,
+          "end": 164.9727916666667,
+          "marks": {
+            "first": 156.53691666666668,
+            "second": 158.94616666666667,
+            "total": 161.24616666666668
+          }
+        },
+        "spread": {
+          "start": 165.34554166666666,
+          "end": 180.98154166666666,
+          "marks": {}
+        }
+      },
+      "params": {
+        "allowTrial": true
+      },
+      "end": 181.44425
+    },
+    {
+      "key": "scope",
+      "chapter": 6,
+      "title": "From length to timing",
+      "start": 181.44425,
+      "cues": {
+        "limit": {
+          "start": 183.67350000000002,
+          "end": 201.2062083333333,
+          "marks": {
+            "wires": 187.14195833333335,
+            "load": 190.300125,
+            "launch": 191.77870833333333,
+            "late": 194.54120833333334
+          }
+        },
+        "lab": {
+          "start": 202.77658333333335,
+          "end": 210.42179166666668,
+          "marks": {}
+        }
+      },
+      "params": {
+        "allowTrial": true
+      },
+      "end": 210.88129166666667
+    }
+  ],
+  "utterances": [
+    {
+      "id": "placement",
+      "speech": "Four clock sinks are waiting for the same signal. If the clock starts at one root, which sinks should share a branch?",
+      "cue": "Four clock sinks",
+      "speechStart": 0.039999999999999994,
+      "speechEnd": 7.029999999999999,
+      "anchor": 0.039999999999999994,
+      "marks": {
+        "question": 6.08
+      },
+      "parts": [
+        {
+          "clip": "authoring/clips/en/placement-1-77847bbbba2a20.mp3",
+          "sha256": "cabed416d68bb2aa6a45f37b5aa5b1eb512fba5540b95685313a05fb888d56a5",
+          "clipStart": 0.0,
+          "clipEnd": 2.8725,
+          "wordTimeBase": -0.085,
+          "speechStart": 0.039999999999999994,
+          "speechEnd": 2.8275,
+          "wordEnd": 2.8275,
+          "wordBoundaries": 9
+        },
+        {
+          "clip": "authoring/clips/en/placement-2-c1839ae31c3b8f.mp3",
+          "sha256": "8f1829915c138021f7be9fa6f9f5b979efb3cf0bdeee49ba9802b0dfcb83ca24",
+          "clipStart": 3.1525,
+          "clipEnd": 7.086041666666667,
+          "wordTimeBase": 3.0549999999999997,
+          "speechStart": 3.1925,
+          "speechEnd": 7.029999999999999,
+          "wordEnd": 7.029999999999999,
+          "wordBoundaries": 13
+        }
+      ],
+      "wordBoundaries": 22
+    },
+    {
+      "id": "job",
+      "speech": "The Method of Means and Medians, or M M M, answers that in two steps. The median tells us who goes together. The mean tells us where to put each branch point. Repeat inside each group.",
+      "cue": "Method of Means and Medians",
+      "speechStart": 7.406041666666667,
+      "speechEnd": 19.862458333333333,
+      "anchor": 7.5060416666666665,
+      "marks": {
+        "split": 12.534458333333333,
+        "mean": 15.134958333333332,
+        "repeat": 18.112458333333333
+      },
+      "parts": [
+        {
+          "clip": "authoring/clips/en/job-1-04c4fd8fee90de.mp3",
+          "sha256": "cb0141ec155220ede2ef2ea81a3d8aeec16447aa12cdc8cef03de7f8bb6e90a6",
+          "clipStart": 7.366041666666667,
+          "clipEnd": 12.089458333333333,
+          "wordTimeBase": 7.268541666666667,
+          "speechStart": 7.406041666666667,
+          "speechEnd": 12.031041666666667,
+          "wordEnd": 12.031041666666667,
+          "wordBoundaries": 15
+        },
+        {
+          "clip": "authoring/clips/en/job-2-243bfb31550def.mp3",
+          "sha256": "3500d1c6f6c006bed8bd4fe6bda452e38514bec3958a305a8dd385b1fa674121",
+          "clipStart": 12.369458333333334,
+          "clipEnd": 14.689958333333333,
+          "wordTimeBase": 12.271958333333334,
+          "speechStart": 12.409458333333333,
+          "speechEnd": 14.634458333333335,
+          "wordEnd": 14.634458333333335,
+          "wordBoundaries": 7
+        },
+        {
+          "clip": "authoring/clips/en/job-3-82bfd05da89da5.mp3",
+          "sha256": "2a64447a6498aa6db631d26195020d2d6d516760619bc1f155413662cf66efb0",
+          "clipStart": 14.969958333333333,
+          "clipEnd": 17.792458333333332,
+          "wordTimeBase": 14.872458333333332,
+          "speechStart": 15.009958333333332,
+          "speechEnd": 17.747458333333334,
+          "wordEnd": 17.747458333333334,
+          "wordBoundaries": 10
+        },
+        {
+          "clip": "authoring/clips/en/job-4-75b1251d2218cb.mp3",
+          "sha256": "9814b43864cf178d68ac6c62d53dbcdd7e880664be52f2242a336e40cd37393b",
+          "clipStart": 18.072458333333334,
+          "clipEnd": 19.923958333333335,
+          "wordTimeBase": 17.974958333333333,
+          "speechStart": 18.112458333333333,
+          "speechEnd": 19.862458333333333,
+          "wordEnd": 19.862458333333333,
+          "wordBoundaries": 4
+        }
+      ],
+      "wordBoundaries": 36
+    },
+    {
+      "id": "project",
+      "speech": "Start with the x coordinates. Project all four sinks onto the x axis. Read them from left to right: A, B, C, D.",
+      "cue": "Project all four",
+      "speechStart": 20.37395833333333,
+      "speechEnd": 30.042916666666663,
+      "anchor": 22.76225,
+      "marks": {},
+      "parts": [
+        {
+          "clip": "authoring/clips/en/project-1-1805e79bcf65b2.mp3",
+          "sha256": "319f21a988fec6cef162c9db132263a104a10a546148adfdbb5ae61b2e7d4b10",
+          "clipStart": 20.33395833333333,
+          "clipEnd": 22.442249999999998,
+          "wordTimeBase": 20.26145833333333,
+          "speechStart": 20.37395833333333,
+          "speechEnd": 22.38645833333333,
+          "wordEnd": 22.38645833333333,
+          "wordBoundaries": 5
+        },
+        {
+          "clip": "authoring/clips/en/project-2-0ff8428697adfe.mp3",
+          "sha256": "e26925a128ad59b69730c43eafd95bddee416eec8eec29839ed7c1777c0ff467",
+          "clipStart": 22.72225,
+          "clipEnd": 25.760416666666664,
+          "wordTimeBase": 22.66225,
+          "speechStart": 22.76225,
+          "speechEnd": 25.71225,
+          "wordEnd": 25.71225,
+          "wordBoundaries": 8
+        },
+        {
+          "clip": "authoring/clips/en/project-3-26d61beddd4b08.mp3",
+          "sha256": "7d7f9c4a2f6c7b6fd5694b55f6ebcaa02269b2e84107b3f56f55962843fb02fc",
+          "clipStart": 26.040416666666665,
+          "clipEnd": 30.087916666666665,
+          "wordTimeBase": 25.955416666666665,
+          "speechStart": 26.080416666666665,
+          "speechEnd": 30.042916666666663,
+          "wordEnd": 30.042916666666663,
+          "wordBoundaries": 10
+        }
+      ],
+      "wordBoundaries": 23
+    },
+    {
+      "id": "cut",
+      "speech": "Split between the two middle ranks. That is the median split. The line goes at seven, halfway between four and ten. Each side has two sinks, so one more split per side reaches the leaves. Halving keeps this binary tree as shallow as possible.",
+      "cue": "Split between",
+      "speechStart": 30.407916666666665,
+      "speechEnd": 46.557,
+      "anchor": 30.407916666666665,
+      "marks": {
+        "height": 45.207
+      },
+      "parts": [
+        {
+          "clip": "authoring/clips/en/cut-1-03f6ff3d669f4c.mp3",
+          "sha256": "d60d879a684840683b3ea1ea1fad378840345e1d695781f199605fa08a5d7288",
+          "clipStart": 30.367916666666666,
+          "clipEnd": 32.599583333333335,
+          "wordTimeBase": 30.270416666666666,
+          "speechStart": 30.407916666666665,
+          "speechEnd": 32.54541666666667,
+          "wordEnd": 32.54541666666667,
+          "wordBoundaries": 6
+        },
+        {
+          "clip": "authoring/clips/en/cut-2-8929e96b02f946.mp3",
+          "sha256": "72a6638cd1b34cf8aef3991258360637f7da1678ae97eb2ecca06148a5f80987",
+          "clipStart": 32.879583333333336,
+          "clipEnd": 34.553583333333336,
+          "wordTimeBase": 32.78208333333334,
+          "speechStart": 32.91958333333334,
+          "speechEnd": 34.50708333333334,
+          "wordEnd": 34.50708333333334,
+          "wordBoundaries": 5
+        },
+        {
+          "clip": "authoring/clips/en/cut-3-942b6077dafbcc.mp3",
+          "sha256": "b282f6debdd08d6ea8f57d82f396435bc09c5c8c8c1ad852e6724e07ea428054",
+          "clipStart": 34.83358333333333,
+          "clipEnd": 38.256541666666664,
+          "wordTimeBase": 34.73608333333333,
+          "speechStart": 34.873583333333336,
+          "speechEnd": 38.19858333333333,
+          "wordEnd": 38.19858333333333,
+          "wordBoundaries": 10
+        },
+        {
+          "clip": "authoring/clips/en/cut-4-85bf699b10397b.mp3",
+          "sha256": "ac04cea43ad97a64b8137dbefcf7343cd9817e5c4c614846c2623635001510fa",
+          "clipStart": 38.536541666666665,
+          "clipEnd": 42.9995,
+          "wordTimeBase": 38.46404166666667,
+          "speechStart": 38.576541666666664,
+          "speechEnd": 42.93904166666667,
+          "wordEnd": 42.93904166666667,
+          "wordBoundaries": 14
+        },
+        {
+          "clip": "authoring/clips/en/cut-5-29e1bc6be4a109.mp3",
+          "sha256": "a06b0992b3adf35ad70e860ae29b355be16ee71bcbcc5a7168ccc556507cfac7",
+          "clipStart": 43.2795,
+          "clipEnd": 46.602,
+          "wordTimeBase": 43.182,
+          "speechStart": 43.319500000000005,
+          "speechEnd": 46.557,
+          "wordEnd": 46.557,
+          "wordBoundaries": 9
+        }
+      ],
+      "wordBoundaries": 44
+    },
+    {
+      "id": "rank",
+      "speech": "Group membership comes from rank. When two x coordinates tie, compare their y coordinates. In this example, C is lower than B, so C ranks first between the tied sinks. They land in different groups.",
+      "cue": "comes from rank",
+      "speechStart": 46.922,
+      "speechEnd": 60.760666666666665,
+      "anchor": 47.897,
+      "marks": {
+        "tie": 49.82450000000001,
+        "order": 56.276
+      },
+      "parts": [
+        {
+          "clip": "authoring/clips/en/rank-1-93590562d48d3b.mp3",
+          "sha256": "661200c37244fa8d945e4e228cdc0de09d82a27cfb4871fa2a504801049b1d6c",
+          "clipStart": 46.882,
+          "clipEnd": 49.0045,
+          "wordTimeBase": 46.8095,
+          "speechStart": 46.922,
+          "speechEnd": 48.9595,
+          "wordEnd": 48.9595,
+          "wordBoundaries": 5
+        },
+        {
+          "clip": "authoring/clips/en/rank-2-19e6836bacc559.mp3",
+          "sha256": "98eaef99d7529e6d9e6a1f985aa8964ca1f4379bb1ea13143ad29a36f6634a5e",
+          "clipStart": 49.2845,
+          "clipEnd": 53.1435,
+          "wordTimeBase": 49.187000000000005,
+          "speechStart": 49.32450000000001,
+          "speechEnd": 53.087,
+          "wordEnd": 53.087,
+          "wordBoundaries": 9
+        },
+        {
+          "clip": "authoring/clips/en/rank-3-e2d6620d0ac90e.mp3",
+          "sha256": "06dad0c485e9f98c75067bca4890a26086e6eb951e2a34b140824e6b48dc2081",
+          "clipStart": 53.4235,
+          "clipEnd": 58.67816666666666,
+          "wordTimeBase": 53.326,
+          "speechStart": 53.4635,
+          "speechEnd": 58.626,
+          "wordEnd": 58.626,
+          "wordBoundaries": 16
+        },
+        {
+          "clip": "authoring/clips/en/rank-4-59a9479934126e.mp3",
+          "sha256": "e4aafbb4900e85d9d640722e56e67fee320bb7e43c6647eeef40ef0de3a51903",
+          "clipStart": 58.95816666666666,
+          "clipEnd": 60.811416666666666,
+          "wordTimeBase": 58.86066666666667,
+          "speechStart": 58.99816666666667,
+          "speechEnd": 60.760666666666665,
+          "wordEnd": 60.760666666666665,
+          "wordBoundaries": 5
+        }
+      ],
+      "wordBoundaries": 35
+    },
+    {
+      "id": "means",
+      "speech": "Now average x and y separately within each group. The left group mean is at three, four. The right group mean is at thirteen, six. Average all four sinks and the root is at eight, five.",
+      "cue": "average x and y",
+      "speechStart": 61.26141666666667,
+      "speechEnd": 74.55670833333335,
+      "anchor": 61.59891666666667,
+      "marks": {
+        "left": 64.86220833333334,
+        "right": 67.85541666666667,
+        "root": 72.68170833333335
+      },
+      "parts": [
+        {
+          "clip": "authoring/clips/en/means-1-389b4fca3300cf.mp3",
+          "sha256": "c3f241fd42fd0db4e0c781eee3e88ac79db649e42ab9da06efa56283eb318fb6",
+          "clipStart": 61.22141666666667,
+          "clipEnd": 64.54220833333333,
+          "wordTimeBase": 61.13641666666667,
+          "speechStart": 61.26141666666667,
+          "speechEnd": 64.48641666666667,
+          "wordEnd": 64.48641666666667,
+          "wordBoundaries": 9
+        },
+        {
+          "clip": "authoring/clips/en/means-2-cc6bbcb28d45a6.mp3",
+          "sha256": "e21b9d25189726673db925018451bb1b31b58510d72ebb86b9d24a8117b21f8a",
+          "clipStart": 64.82220833333334,
+          "clipEnd": 67.53541666666666,
+          "wordTimeBase": 64.72470833333334,
+          "speechStart": 64.86220833333334,
+          "speechEnd": 67.44970833333333,
+          "wordEnd": 67.44970833333333,
+          "wordBoundaries": 8
+        },
+        {
+          "clip": "authoring/clips/en/means-3-4dcb2d8d933c9d.mp3",
+          "sha256": "73695b03483341d3d33a7c9499140a53dce42c46f51c820d5b580bbc5977d2c6",
+          "clipStart": 67.81541666666666,
+          "clipEnd": 70.78670833333334,
+          "wordTimeBase": 67.71791666666667,
+          "speechStart": 67.85541666666667,
+          "speechEnd": 70.73041666666667,
+          "wordEnd": 70.73041666666667,
+          "wordBoundaries": 8
+        },
+        {
+          "clip": "authoring/clips/en/means-4-4c7e1ed627e7f0.mp3",
+          "sha256": "190513b85d9b2f21e1fabeb8b258e4b599bc256669234bf8a0c4ee571940fca9",
+          "clipStart": 71.06670833333334,
+          "clipEnd": 74.62333333333333,
+          "wordTimeBase": 70.96920833333334,
+          "speechStart": 71.10670833333334,
+          "speechEnd": 74.55670833333335,
+          "wordEnd": 74.55670833333335,
+          "wordBoundaries": 11
+        }
+      ],
+      "wordBoundaries": 36
+    },
+    {
+      "id": "midpoint",
+      "speech": "Why is the root exactly halfway between the group means? The groups have the same number of sinks, so their means carry equal weight. With unequal groups, the root shifts toward the larger one.",
+      "cue": "exactly halfway",
+      "speechStart": 74.94333333333334,
+      "speechEnd": 86.82620833333334,
+      "anchor": 75.90583333333333,
+      "marks": {},
+      "parts": [
+        {
+          "clip": "authoring/clips/en/midpoint-1-245e1f3e6c8ec9.mp3",
+          "sha256": "86779dede678dee2b640182fc32f150af7af52ea61a9a18e34398ce4ba42df85",
+          "clipStart": 74.90333333333334,
+          "clipEnd": 78.36620833333333,
+          "wordTimeBase": 74.80583333333334,
+          "speechStart": 74.94333333333334,
+          "speechEnd": 78.31833333333334,
+          "wordEnd": 78.31833333333334,
+          "wordBoundaries": 10
+        },
+        {
+          "clip": "authoring/clips/en/midpoint-2-1b7c9674394066.mp3",
+          "sha256": "65f4411ad15538b107fefb3f942c787cfb1a347bc295eee7d2b945b3af3a11e2",
+          "clipStart": 78.64620833333333,
+          "clipEnd": 82.94370833333333,
+          "wordTimeBase": 78.54870833333334,
+          "speechStart": 78.68620833333334,
+          "speechEnd": 82.89870833333333,
+          "wordEnd": 82.89870833333333,
+          "wordBoundaries": 14
+        },
+        {
+          "clip": "authoring/clips/en/midpoint-3-6b81f192236b5a.mp3",
+          "sha256": "2ad1f2db09d0a473dbadf08f3f615728426820186567d08929b1b141d347caa5",
+          "clipStart": 83.22370833333333,
+          "clipEnd": 86.87579166666667,
+          "wordTimeBase": 83.12620833333334,
+          "speechStart": 83.26370833333334,
+          "speechEnd": 86.82620833333334,
+          "wordEnd": 86.82620833333334,
+          "wordBoundaries": 10
+        }
+      ],
+      "wordBoundaries": 34
+    },
+    {
+      "id": "top",
+      "speech": "From the root, move five units horizontally and one unit vertically on each side. Add the two pieces and each root edge is six units long.",
+      "cue": "five units horizontally",
+      "speechStart": 87.19579166666668,
+      "speechEnd": 96.26079166666666,
+      "anchor": 88.52079166666668,
+      "marks": {
+        "horizontal": 88.52079166666668,
+        "vertical": 90.25829166666668,
+        "total": 95.16079166666667
+      },
+      "parts": [
+        {
+          "clip": "authoring/clips/en/top-1-a13a5f34d2a649.mp3",
+          "sha256": "2f033ac608518c905a3c2750a25696e589369fb6e55101dc909bf9a99dc7e7ab",
+          "clipStart": 87.15579166666667,
+          "clipEnd": 92.36579166666667,
+          "wordTimeBase": 87.05829166666668,
+          "speechStart": 87.19579166666668,
+          "speechEnd": 92.32079166666668,
+          "wordEnd": 92.32079166666668,
+          "wordBoundaries": 14
+        },
+        {
+          "clip": "authoring/clips/en/top-2-97ec84a0337a7d.mp3",
+          "sha256": "3fa443dfa3f07da08decc7b94ac72c41131a390c6cd69acab64af474a9a0d3d6",
+          "clipStart": 92.64579166666667,
+          "clipEnd": 96.32620833333334,
+          "wordTimeBase": 92.57329166666666,
+          "speechStart": 92.68579166666666,
+          "speechEnd": 96.26079166666666,
+          "wordEnd": 96.26079166666666,
+          "wordBoundaries": 12
+        }
+      ],
+      "wordBoundaries": 26
+    },
+    {
+      "id": "rec-left",
+      "speech": "The first cut separated left from right. Imagine cutting by x again. A narrower strip can still contain sinks far apart vertically. Switching to y separates those sinks instead. Alternating axes addresses both dimensions. Split the left group by y. A group of one uses the sink itself. Each new edge has length three.",
+      "cue": "The first cut",
+      "speechStart": 96.77620833333334,
+      "speechEnd": 120.03979166666666,
+      "anchor": 96.77620833333334,
+      "marks": {
+        "repeat": 100.41220833333333,
+        "switch": 106.38133333333333,
+        "cut": 113.13420833333333,
+        "length": 119.25229166666666
+      },
+      "parts": [
+        {
+          "clip": "authoring/clips/en/rec-left-1-5027218adefb8d.mp3",
+          "sha256": "ef351d8374d35cbdfc8691e04f6993557453b8ef084496146d2ef8ed8b719745",
+          "clipStart": 96.73620833333334,
+          "clipEnd": 99.47970833333333,
+          "wordTimeBase": 96.63870833333334,
+          "speechStart": 96.77620833333334,
+          "speechEnd": 99.42620833333334,
+          "wordEnd": 99.42620833333334,
+          "wordBoundaries": 7
+        },
+        {
+          "clip": "authoring/clips/en/rec-left-2-7f6afa06339090.mp3",
+          "sha256": "9e3092ba9a70bad676c69ba7294cf552f19aa8c726b0f1af9b460a035f2f5d77",
+          "clipStart": 99.75970833333334,
+          "clipEnd": 101.93141666666666,
+          "wordTimeBase": 99.68720833333333,
+          "speechStart": 99.79970833333333,
+          "speechEnd": 101.86220833333333,
+          "wordEnd": 101.86220833333333,
+          "wordBoundaries": 5
+        },
+        {
+          "clip": "authoring/clips/en/rec-left-3-005667fdf60997.mp3",
+          "sha256": "140281d229ccfc4bc23b10ed087ee9775756b13f9dfd0431c7976bbdb4db1248",
+          "clipStart": 102.21141666666666,
+          "clipEnd": 106.06133333333334,
+          "wordTimeBase": 102.15141666666666,
+          "speechStart": 102.25141666666666,
+          "speechEnd": 105.98891666666667,
+          "wordEnd": 105.98891666666667,
+          "wordBoundaries": 10
+        },
+        {
+          "clip": "authoring/clips/en/rec-left-4-e51114b6293a99.mp3",
+          "sha256": "36a22309de8375c2db9a7c35a4c6ebcc55d8bb72dcd24244a90dec025c2eaed2",
+          "clipStart": 106.34133333333334,
+          "clipEnd": 109.276875,
+          "wordTimeBase": 106.26883333333333,
+          "speechStart": 106.38133333333333,
+          "speechEnd": 109.23133333333334,
+          "wordEnd": 109.23133333333334,
+          "wordBoundaries": 7
+        },
+        {
+          "clip": "authoring/clips/en/rec-left-5-c8fad395bd7553.mp3",
+          "sha256": "efbe4948802cebfc44e5bf021126d12b10c1637ad62778466a126056b64344ce",
+          "clipStart": 109.556875,
+          "clipEnd": 112.81420833333334,
+          "wordTimeBase": 109.496875,
+          "speechStart": 109.596875,
+          "speechEnd": 112.759375,
+          "wordEnd": 112.759375,
+          "wordBoundaries": 5
+        },
+        {
+          "clip": "authoring/clips/en/rec-left-6-6a3b46a3ea0811.mp3",
+          "sha256": "365cfe95acaa930d4c8a02eca3430ed7a71feb5636bc245699e8c4cc5dcd22e0",
+          "clipStart": 113.09420833333333,
+          "clipEnd": 115.10633333333332,
+          "wordTimeBase": 113.00920833333333,
+          "speechStart": 113.13420833333333,
+          "speechEnd": 115.03420833333334,
+          "wordEnd": 115.03420833333334,
+          "wordBoundaries": 6
+        },
+        {
+          "clip": "authoring/clips/en/rec-left-7-7c8ed8f736acec.mp3",
+          "sha256": "e2ecfed67f7f9fd1768b648358a937ea69ac14a4ea4c00301db1edde8350cfbd",
+          "clipStart": 115.38633333333334,
+          "clipEnd": 117.83229166666668,
+          "wordTimeBase": 115.31383333333333,
+          "speechStart": 115.42633333333333,
+          "speechEnd": 117.77633333333334,
+          "wordEnd": 117.77633333333334,
+          "wordBoundaries": 8
+        },
+        {
+          "clip": "authoring/clips/en/rec-left-8-8cfc53a8dce21b.mp3",
+          "sha256": "a3ae30681dd810781f07f44c261c5b13744fe301391133a275ec3263959a6650",
+          "clipStart": 118.11229166666666,
+          "clipEnd": 120.08479166666666,
+          "wordTimeBase": 118.03979166666666,
+          "speechStart": 118.15229166666666,
+          "speechEnd": 120.03979166666666,
+          "wordEnd": 120.03979166666666,
+          "wordBoundaries": 6
+        }
+      ],
+      "wordBoundaries": 54
+    },
+    {
+      "id": "rec-right",
+      "speech": "The right group uses its own y coordinates. These two sinks are farther apart, and each new edge has length six. Every group is down to one sink. The recursion stops here.",
+      "cue": "The right group",
+      "speechStart": 120.40479166666667,
+      "speechEnd": 132.08608333333333,
+      "anchor": 120.40479166666667,
+      "marks": {
+        "cut": 120.40479166666667,
+        "length": 126.811875
+      },
+      "parts": [
+        {
+          "clip": "authoring/clips/en/rec-right-1-21f008e8224169.mp3",
+          "sha256": "08121ad8b7dd8b0c0fc0029cc0da44bd74e17cdf46f8aa1dbfe025ce42961ef4",
+          "clipStart": 120.36479166666666,
+          "clipEnd": 123.204375,
+          "wordTimeBase": 120.26729166666667,
+          "speechStart": 120.40479166666667,
+          "speechEnd": 123.15479166666667,
+          "wordEnd": 123.15479166666667,
+          "wordBoundaries": 8
+        },
+        {
+          "clip": "authoring/clips/en/rec-right-2-8a11df369be0d4.mp3",
+          "sha256": "cdfc3953fee176c9a83b304b75435411689b1fddca3b27534472b28588a2841d",
+          "clipStart": 123.484375,
+          "clipEnd": 127.71358333333333,
+          "wordTimeBase": 123.386875,
+          "speechStart": 123.524375,
+          "speechEnd": 127.66187500000001,
+          "wordEnd": 127.66187500000001,
+          "wordBoundaries": 13
+        },
+        {
+          "clip": "authoring/clips/en/rec-right-3-c130f114039b84.mp3",
+          "sha256": "0261fd69a3d95ed42c8e6afeb4e91f59b82733cd84c8418d89d7b27a32e0dcf1",
+          "clipStart": 127.99358333333333,
+          "clipEnd": 130.16608333333335,
+          "wordTimeBase": 127.92108333333333,
+          "speechStart": 128.03358333333333,
+          "speechEnd": 130.12108333333333,
+          "wordEnd": 130.12108333333333,
+          "wordBoundaries": 7
+        },
+        {
+          "clip": "authoring/clips/en/rec-right-4-9c5086936109fd.mp3",
+          "sha256": "11597b41a5ca5a5b127db6708687eb51b6c20d055b3f4e5f9756050a6c272c8d",
+          "clipStart": 130.44608333333332,
+          "clipEnd": 132.14966666666666,
+          "wordTimeBase": 130.34858333333332,
+          "speechStart": 130.4860833333333,
+          "speechEnd": 132.08608333333333,
+          "wordEnd": 132.08608333333333,
+          "wordBoundaries": 4
+        }
+      ],
+      "wordBoundaries": 32
+    },
+    {
+      "id": "predict",
+      "speech": "Pause here. Both root edges have length six. Now follow the full paths from the root to A and to D. Will the two paths have the same length?",
+      "cue": "follow the full paths",
+      "speechStart": 132.46966666666665,
+      "speechEnd": 142.17558333333332,
+      "anchor": 136.58558333333332,
+      "marks": {},
+      "parts": [
+        {
+          "clip": "authoring/clips/en/predict-1-4621c610b98f6a.mp3",
+          "sha256": "5ce8e5530f5695373761d309adc20855460a1892f05519ec419e409f8cc6b252",
+          "clipStart": 132.42966666666666,
+          "clipEnd": 133.39625,
+          "wordTimeBase": 132.36966666666666,
+          "speechStart": 132.46966666666665,
+          "speechEnd": 133.33216666666667,
+          "wordEnd": 133.33216666666667,
+          "wordBoundaries": 2
+        },
+        {
+          "clip": "authoring/clips/en/predict-2-bbdc3d27afe95e.mp3",
+          "sha256": "64715ef00b3ef50d63972d91580168b4e43799049b44dcbfa9e4e22547869b75",
+          "clipStart": 133.67625,
+          "clipEnd": 135.97808333333333,
+          "wordTimeBase": 133.60375000000002,
+          "speechStart": 133.71625000000003,
+          "speechEnd": 135.92875,
+          "wordEnd": 135.92875,
+          "wordBoundaries": 6
+        },
+        {
+          "clip": "authoring/clips/en/predict-3-63c70ae6ba18a5.mp3",
+          "sha256": "9255a4815d1579ddba76570faa783467ca657cb7ab6d7f6604a826c7da6e1249",
+          "clipStart": 136.25808333333333,
+          "clipEnd": 139.66808333333333,
+          "wordTimeBase": 136.17308333333332,
+          "speechStart": 136.29808333333332,
+          "speechEnd": 139.6230833333333,
+          "wordEnd": 139.6230833333333,
+          "wordBoundaries": 13
+        },
+        {
+          "clip": "authoring/clips/en/predict-4-bac5cb24cbfbc5.mp3",
+          "sha256": "78d29c73766fa96c49883357cdcb9232b3341e4c3c5ad672d19fc10f6d9a9ffe",
+          "clipStart": 139.94808333333333,
+          "clipEnd": 142.22058333333334,
+          "wordTimeBase": 139.85058333333333,
+          "speechStart": 139.98808333333332,
+          "speechEnd": 142.17558333333332,
+          "wordEnd": 142.17558333333332,
+          "wordBoundaries": 8
+        }
+      ],
+      "wordBoundaries": 29
+    },
+    {
+      "id": "walk-a",
+      "speech": "Follow the blue path from the root to sink A. The first edge adds six. The second adds three, so the total is nine. The path to B also totals nine.",
+      "cue": "blue path",
+      "speechStart": 142.67058333333333,
+      "speechEnd": 153.437875,
+      "anchor": 143.19558333333333,
+      "marks": {
+        "first": 145.80491666666668,
+        "second": 147.91283333333334,
+        "total": 149.62533333333334
+      },
+      "parts": [
+        {
+          "clip": "authoring/clips/en/walk-a-1-688ba5a98ef71e.mp3",
+          "sha256": "b83e6962786c04772f1931bb2147573772601186ceba57c0a0b2e46247d10116",
+          "clipStart": 142.63058333333333,
+          "clipEnd": 145.48491666666666,
+          "wordTimeBase": 142.54558333333333,
+          "speechStart": 142.67058333333333,
+          "speechEnd": 145.43308333333331,
+          "wordEnd": 145.43308333333331,
+          "wordBoundaries": 10
+        },
+        {
+          "clip": "authoring/clips/en/walk-a-2-73ef6731e55dc6.mp3",
+          "sha256": "aba69e45591906bba68533deb1bc7babd3d915a656dd4699e54e6dee4b26689e",
+          "clipStart": 145.76491666666666,
+          "clipEnd": 147.59283333333332,
+          "wordTimeBase": 145.69241666666667,
+          "speechStart": 145.80491666666668,
+          "speechEnd": 147.54241666666667,
+          "wordEnd": 147.54241666666667,
+          "wordBoundaries": 5
+        },
+        {
+          "clip": "authoring/clips/en/walk-a-3-98be7581abe7d4.mp3",
+          "sha256": "149ae51a92c82be5856d25a5d1d1145cedf3f11f2ce93cee3ae7d2869482a4c5",
+          "clipStart": 147.87283333333335,
+          "clipEnd": 150.84287500000002,
+          "wordTimeBase": 147.77533333333335,
+          "speechStart": 147.91283333333334,
+          "speechEnd": 150.77533333333335,
+          "wordEnd": 150.77533333333335,
+          "wordBoundaries": 9
+        },
+        {
+          "clip": "authoring/clips/en/walk-a-4-8f32d1740895c3.mp3",
+          "sha256": "567a1854a555f72555f039c39dcf8c2b5084788ac8799f22fe83f092bc1a96ba",
+          "clipStart": 151.122875,
+          "clipEnd": 153.51441666666665,
+          "wordTimeBase": 151.025375,
+          "speechStart": 151.16287499999999,
+          "speechEnd": 153.437875,
+          "wordEnd": 153.437875,
+          "wordBoundaries": 7
+        }
+      ],
+      "wordBoundaries": 31
+    },
+    {
+      "id": "walk-d",
+      "speech": "Now take the orange path to sink D. The first edge still adds six. The next edge adds another six, so the total is twelve. The path to C has the same length.",
+      "cue": "orange path",
+      "speechStart": 153.83441666666667,
+      "speechEnd": 164.9727916666667,
+      "anchor": 154.52191666666667,
+      "marks": {
+        "first": 156.53691666666668,
+        "second": 158.94616666666667,
+        "total": 161.24616666666668
+      },
+      "parts": [
+        {
+          "clip": "authoring/clips/en/walk-d-1-2b31264f2ffda0.mp3",
+          "sha256": "a78f33040c359301facf613682ee6cd61cc99cfb78f04c0c71c1cdf3d040e1c7",
+          "clipStart": 153.79441666666668,
+          "clipEnd": 156.2169166666667,
+          "wordTimeBase": 153.70941666666667,
+          "speechStart": 153.83441666666667,
+          "speechEnd": 156.17191666666668,
+          "wordEnd": 156.17191666666668,
+          "wordBoundaries": 8
+        },
+        {
+          "clip": "authoring/clips/en/walk-d-2-e011828a4d50fc.mp3",
+          "sha256": "e07dac23876cb2ce104a7717a9c41e83f399b27eb990860631df429f3c19088b",
+          "clipStart": 156.49691666666666,
+          "clipEnd": 158.62616666666668,
+          "wordTimeBase": 156.42441666666667,
+          "speechStart": 156.53691666666668,
+          "speechEnd": 158.57441666666668,
+          "wordEnd": 158.57441666666668,
+          "wordBoundaries": 6
+        },
+        {
+          "clip": "authoring/clips/en/walk-d-3-bef71184724adc.mp3",
+          "sha256": "b849a8d12cc03653d4ce5b36a721cf6f72ff4ee61d9b5a4201c59bc7c22ef7ff",
+          "clipStart": 158.90616666666668,
+          "clipEnd": 162.55279166666668,
+          "wordTimeBase": 158.80866666666668,
+          "speechStart": 158.94616666666667,
+          "speechEnd": 162.4836666666667,
+          "wordEnd": 162.4836666666667,
+          "wordBoundaries": 11
+        },
+        {
+          "clip": "authoring/clips/en/walk-d-4-85a4e93776965c.mp3",
+          "sha256": "604f66a2a1c6492304fd901d4d132b7e3aaaefdada4b7e6ab4ee1577a7bc954a",
+          "clipStart": 162.83279166666668,
+          "clipEnd": 165.02554166666667,
+          "wordTimeBase": 162.73529166666668,
+          "speechStart": 162.87279166666667,
+          "speechEnd": 164.9727916666667,
+          "wordEnd": 164.9727916666667,
+          "wordBoundaries": 8
+        }
+      ],
+      "wordBoundaries": 33
+    },
+    {
+      "id": "spread",
+      "speech": "Twelve minus nine gives a spread of three. Equal-sized splits balance the two edges from a single parent. One subtree can still have tightly clustered sinks while another covers more ground. Those different contributions add up along the full paths.",
+      "cue": "Twelve minus nine",
+      "speechStart": 165.34554166666666,
+      "speechEnd": 180.98154166666666,
+      "anchor": 165.34554166666666,
+      "marks": {},
+      "parts": [
+        {
+          "clip": "authoring/clips/en/spread-1-a559eeb4ded0d0.mp3",
+          "sha256": "7a2fa0ee81ed544a322c2c94b75dc20d5216168fadd36b7b6ea0d70f47285501",
+          "clipStart": 165.30554166666667,
+          "clipEnd": 167.90304166666667,
+          "wordTimeBase": 165.24554166666667,
+          "speechStart": 165.34554166666666,
+          "speechEnd": 167.85804166666668,
+          "wordEnd": 167.85804166666668,
+          "wordBoundaries": 8
+        },
+        {
+          "clip": "authoring/clips/en/spread-2-a12aa3d6865b9c.mp3",
+          "sha256": "4c35fbf5b399cae82edca5814f15ee4fa9147fd1f8532f6512551cabd843cc3f",
+          "clipStart": 168.18304166666667,
+          "clipEnd": 172.18054166666667,
+          "wordTimeBase": 168.12304166666667,
+          "speechStart": 168.22304166666666,
+          "speechEnd": 172.13554166666665,
+          "wordEnd": 172.13554166666665,
+          "wordBoundaries": 10
+        },
+        {
+          "clip": "authoring/clips/en/spread-3-131794c644385f.mp3",
+          "sha256": "c334a35224dee72c58b8ff011e1d43d199c976f0d055c8145b6b5e93d1715fe7",
+          "clipStart": 172.46054166666667,
+          "clipEnd": 177.26154166666666,
+          "wordTimeBase": 172.36304166666667,
+          "speechStart": 172.50054166666666,
+          "speechEnd": 177.21304166666667,
+          "wordEnd": 177.21304166666667,
+          "wordBoundaries": 13
+        },
+        {
+          "clip": "authoring/clips/en/spread-4-21cfd846b727ee.mp3",
+          "sha256": "6b99f8e8e99cf8c7ff94d2cb612b11d6a5a75b0f0b4e1912db1985239ba5f1b1",
+          "clipStart": 177.54154166666666,
+          "clipEnd": 181.03425,
+          "wordTimeBase": 177.45654166666665,
+          "speechStart": 177.58154166666665,
+          "speechEnd": 180.98154166666666,
+          "wordEnd": 180.98154166666666,
+          "wordBoundaries": 9
+        }
+      ],
+      "wordBoundaries": 40
+    },
+    {
+      "id": "limit",
+      "speech": "We just measured path length. Clock skew compares signal arrival times. Here are two equal-length wires. Give the lower branch a larger load. The input switches at the same time, and the lower arrival edge is later in this illustration. Real delay estimates need the loads, wiring, and buffers.",
+      "cue": "Clock skew",
+      "speechStart": 181.48425000000003,
+      "speechEnd": 201.2062083333333,
+      "anchor": 183.67350000000002,
+      "marks": {
+        "wires": 187.14195833333335,
+        "load": 190.300125,
+        "launch": 191.77870833333333,
+        "late": 194.54120833333334
+      },
+      "parts": [
+        {
+          "clip": "authoring/clips/en/limit-1-feaff55465d842.mp3",
+          "sha256": "2a35b08fa3494122d094dbc192c1d88aed36bd351ae036cf3ca4c431bdc70554",
+          "clipStart": 181.44425,
+          "clipEnd": 183.3535,
+          "wordTimeBase": 181.37175000000002,
+          "speechStart": 181.48425000000003,
+          "speechEnd": 183.29675000000003,
+          "wordEnd": 183.29675000000003,
+          "wordBoundaries": 5
+        },
+        {
+          "clip": "authoring/clips/en/limit-2-5b5a863f58cdc9.mp3",
+          "sha256": "3abe92175b0b764fbcb5081e0606fc6ad0a48fa5792b3aec578ce73271caec79",
+          "clipStart": 183.6335,
+          "clipEnd": 186.45945833333334,
+          "wordTimeBase": 183.561,
+          "speechStart": 183.67350000000002,
+          "speechEnd": 186.3985,
+          "wordEnd": 186.3985,
+          "wordBoundaries": 6
+        },
+        {
+          "clip": "authoring/clips/en/limit-3-33ea7e9d506d77.mp3",
+          "sha256": "ed7928478d93175b6b97ca653764efffe90f2f57ffb805f921001e96dd9be242",
+          "clipStart": 186.73945833333335,
+          "clipEnd": 188.85512500000002,
+          "wordTimeBase": 186.64195833333335,
+          "speechStart": 186.77945833333334,
+          "speechEnd": 188.80445833333334,
+          "wordEnd": 188.80445833333334,
+          "wordBoundaries": 5
+        },
+        {
+          "clip": "authoring/clips/en/limit-4-43c8a58b954ca3.mp3",
+          "sha256": "7f5ee3d64927e09ba5b0e614cf59d3f4096c2e17d46aafd929344ecc6f53a3ef",
+          "clipStart": 189.135125,
+          "clipEnd": 191.33370833333333,
+          "wordTimeBase": 189.062625,
+          "speechStart": 189.175125,
+          "speechEnd": 191.287625,
+          "wordEnd": 191.287625,
+          "wordBoundaries": 7
+        },
+        {
+          "clip": "authoring/clips/en/limit-5-6e9239e4962757.mp3",
+          "sha256": "f5f24a67701a611c9e2dc3dacd287abcc1f6c345658b01eba5dd1b2ec499592c",
+          "clipStart": 191.61370833333334,
+          "clipEnd": 196.99870833333333,
+          "wordTimeBase": 191.51620833333334,
+          "speechStart": 191.65370833333333,
+          "speechEnd": 196.95370833333334,
+          "wordEnd": 196.95370833333334,
+          "wordBoundaries": 17
+        },
+        {
+          "clip": "authoring/clips/en/limit-6-6e404dff1f30e8.mp3",
+          "sha256": "912d7d78f485364fc86f4025cb6f929414e6697a7bd471c60da9f58e3f314977",
+          "clipStart": 197.27870833333333,
+          "clipEnd": 201.25658333333334,
+          "wordTimeBase": 197.19370833333332,
+          "speechStart": 197.31870833333332,
+          "speechEnd": 201.2062083333333,
+          "wordEnd": 201.2062083333333,
+          "wordBoundaries": 9
+        }
+      ],
+      "wordBoundaries": 49
+    },
+    {
+      "id": "lab",
+      "speech": "In the lab, just one sink moves. Find the layer where the extra length appears. Then find a nearby position that meets both limits.",
+      "cue": "one sink moves",
+      "speechStart": 201.57658333333333,
+      "speechEnd": 210.42179166666668,
+      "anchor": 202.77658333333335,
+      "marks": {},
+      "parts": [
+        {
+          "clip": "authoring/clips/en/lab-1-fa715f60bc92e6.mp3",
+          "sha256": "6b2fd64726c8a7baa0a043dcb4854c92fcb6a4037ae00d3c65418c944db22875",
+          "clipStart": 201.53658333333334,
+          "clipEnd": 203.98629166666666,
+          "wordTimeBase": 201.43908333333334,
+          "speechStart": 201.57658333333333,
+          "speechEnd": 203.92658333333335,
+          "wordEnd": 203.92658333333335,
+          "wordBoundaries": 7
+        },
+        {
+          "clip": "authoring/clips/en/lab-2-b3ade84b8ac2e0.mp3",
+          "sha256": "445dad3d6dc3dfc7f5830ce32112412aa1226e2714cc4cf91c69ef855f2009ab",
+          "clipStart": 204.26629166666666,
+          "clipEnd": 207.00179166666666,
+          "wordTimeBase": 204.19379166666667,
+          "speechStart": 204.30629166666668,
+          "speechEnd": 206.94379166666667,
+          "wordEnd": 206.94379166666667,
+          "wordBoundaries": 8
+        },
+        {
+          "clip": "authoring/clips/en/lab-3-7f4ed27dbdda19.mp3",
+          "sha256": "8a838bab55f8f5df469e21f33ad1c7b2aa09ff395044293e40cd7c33ca9464fe",
+          "clipStart": 207.28179166666666,
+          "clipEnd": 210.47129166666667,
+          "wordTimeBase": 207.18429166666667,
+          "speechStart": 207.32179166666666,
+          "speechEnd": 210.42179166666668,
+          "wordEnd": 210.42179166666668,
+          "wordBoundaries": 9
+        }
+      ],
+      "wordBoundaries": 24
+    }
+  ]
+}

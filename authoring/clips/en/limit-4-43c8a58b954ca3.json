@@ -1,0 +1,44 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1125000,
+    "duration": 2125000,
+    "text": "Give"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 3375000,
+    "duration": 1000000,
+    "text": "the"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 4500000,
+    "duration": 3250000,
+    "text": "lower"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 7875000,
+    "duration": 4375000,
+    "text": "branch"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 12375000,
+    "duration": 750000,
+    "text": "a"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 13250000,
+    "duration": 4125000,
+    "text": "larger"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 17500000,
+    "duration": 4750000,
+    "text": "load"
+  }
+]

@@ -1,0 +1,194 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1375000,
+    "duration": 1750000,
+    "text": "Your"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 3250000,
+    "duration": 5500000,
+    "text": "turn"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 12500000,
+    "duration": 3250000,
+    "text": "Move"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 15875000,
+    "duration": 1125000,
+    "text": "the"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 17125000,
+    "duration": 2375000,
+    "text": "two"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 19625000,
+    "duration": 5500000,
+    "text": "right-hand"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 25250000,
+    "duration": 4125000,
+    "text": "sinks"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 29500000,
+    "duration": 7750000,
+    "text": "symmetrically"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 37375000,
+    "duration": 2250000,
+    "text": "so"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 39750000,
+    "duration": 1375000,
+    "text": "their"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 41250000,
+    "duration": 3125000,
+    "text": "mean"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 44500000,
+    "duration": 4000000,
+    "text": "stays"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 48625000,
+    "duration": 5500000,
+    "text": "fixed"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 57750000,
+    "duration": 2375000,
+    "text": "Can"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 60250000,
+    "duration": 1250000,
+    "text": "you"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 61625000,
+    "duration": 2875000,
+    "text": "keep"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 64625000,
+    "duration": 2875000,
+    "text": "both"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 67625000,
+    "duration": 2750000,
+    "text": "root"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 70500000,
+    "duration": 4250000,
+    "text": "edges"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 74875000,
+    "duration": 1625000,
+    "text": "at"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 76625000,
+    "duration": 1125000,
+    "text": "their"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 77875000,
+    "duration": 5000000,
+    "text": "original"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 83000000,
+    "duration": 4875000,
+    "text": "lengths"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 88000000,
+    "duration": 1375000,
+    "text": "and"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 89500000,
+    "duration": 4000000,
+    "text": "produce"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 93625000,
+    "duration": 750000,
+    "text": "a"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 94500000,
+    "duration": 3500000,
+    "text": "path"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 98125000,
+    "duration": 3375000,
+    "text": "spread"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 101625000,
+    "duration": 875000,
+    "text": "in"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 102625000,
+    "duration": 875000,
+    "text": "the"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 103625000,
+    "duration": 4000000,
+    "text": "target"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 107750000,
+    "duration": 5000000,
+    "text": "range"
+  }
+]

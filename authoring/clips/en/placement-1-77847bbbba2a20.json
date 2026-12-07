@@ -1,0 +1,56 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1250000,
+    "duration": 2750000,
+    "text": "Four"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 4125000,
+    "duration": 3250000,
+    "text": "clock"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 7500000,
+    "duration": 4500000,
+    "text": "sinks"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 12125000,
+    "duration": 1125000,
+    "text": "are"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 13375000,
+    "duration": 4875000,
+    "text": "waiting"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 18375000,
+    "duration": 1125000,
+    "text": "for"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 19625000,
+    "duration": 1000000,
+    "text": "the"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 20750000,
+    "duration": 2875000,
+    "text": "same"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 23750000,
+    "duration": 5375000,
+    "text": "signal"
+  }
+]

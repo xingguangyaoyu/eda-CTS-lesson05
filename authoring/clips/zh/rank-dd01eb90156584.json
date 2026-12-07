@@ -1,0 +1,134 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1000000,
+    "duration": 4000000,
+    "text": "切分"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 5125000,
+    "duration": 2375000,
+    "text": "按"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 7625000,
+    "duration": 3500000,
+    "text": "排序"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 11250000,
+    "duration": 4625000,
+    "text": "名次"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 21500000,
+    "duration": 4250000,
+    "text": "就算"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 25875000,
+    "duration": 1750000,
+    "text": "两"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 27625000,
+    "duration": 875000,
+    "text": "个"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 28625000,
+    "duration": 5000000,
+    "text": "中间"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 34500000,
+    "duration": 3500000,
+    "text": "坐标"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 38125000,
+    "duration": 6375000,
+    "text": "重合"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 46625000,
+    "duration": 1375000,
+    "text": "也"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 48125000,
+    "duration": 2750000,
+    "text": "可以"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 50875000,
+    "duration": 1500000,
+    "text": "用"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 52500000,
+    "duration": 3750000,
+    "text": "稳定"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 56250000,
+    "duration": 875000,
+    "text": "的"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 57250000,
+    "duration": 3125000,
+    "text": "顺序"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 60500000,
+    "duration": 4500000,
+    "text": "分组"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 67375000,
+    "duration": 4875000,
+    "text": "此时"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 72375000,
+    "duration": 4125000,
+    "text": "切线"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 76625000,
+    "duration": 1250000,
+    "text": "会"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 78000000,
+    "duration": 3500000,
+    "text": "穿过"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 81500000,
+    "duration": 2375000,
+    "text": "点"
+  }
+]

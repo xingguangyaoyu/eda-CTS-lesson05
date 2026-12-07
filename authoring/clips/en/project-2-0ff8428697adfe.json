@@ -1,0 +1,50 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1000000,
+    "duration": 5875000,
+    "text": "Project"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 7000000,
+    "duration": 2250000,
+    "text": "all"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 9375000,
+    "duration": 2500000,
+    "text": "four"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 12000000,
+    "duration": 4875000,
+    "text": "sinks"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 17000000,
+    "duration": 2750000,
+    "text": "onto"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 19875000,
+    "duration": 1375000,
+    "text": "the"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 21375000,
+    "duration": 2500000,
+    "text": "x"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 24000000,
+    "duration": 6500000,
+    "text": "axis"
+  }
+]

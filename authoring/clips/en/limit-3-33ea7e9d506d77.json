@@ -1,0 +1,32 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1375000,
+    "duration": 2500000,
+    "text": "Here"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 4000000,
+    "duration": 875000,
+    "text": "are"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 5000000,
+    "duration": 3500000,
+    "text": "two"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 8625000,
+    "duration": 6500000,
+    "text": "equal-length"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 15250000,
+    "duration": 6375000,
+    "text": "wires"
+  }
+]

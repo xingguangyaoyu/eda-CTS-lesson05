@@ -1,0 +1,164 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1250000,
+    "duration": 6250000,
+    "text": "Subtract"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 7625000,
+    "duration": 1000000,
+    "text": "the"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 8750000,
+    "duration": 5125000,
+    "text": "shortest"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 14000000,
+    "duration": 4375000,
+    "text": "path"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 20625000,
+    "duration": 4500000,
+    "text": "nine"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 28000000,
+    "duration": 1625000,
+    "text": "from"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 29750000,
+    "duration": 875000,
+    "text": "the"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 30750000,
+    "duration": 4500000,
+    "text": "longest"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 35375000,
+    "duration": 4000000,
+    "text": "path"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 41500000,
+    "duration": 5125000,
+    "text": "twelve"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 50250000,
+    "duration": 1875000,
+    "text": "The"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 52250000,
+    "duration": 3875000,
+    "text": "spread"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 56250000,
+    "duration": 2000000,
+    "text": "is"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 58375000,
+    "duration": 5125000,
+    "text": "three"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 67500000,
+    "duration": 1875000,
+    "text": "With"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 69500000,
+    "duration": 3625000,
+    "text": "equal"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 73250000,
+    "duration": 3750000,
+    "text": "first"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 77125000,
+    "duration": 4750000,
+    "text": "edges"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 84500000,
+    "duration": 3250000,
+    "text": "equal"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 87875000,
+    "duration": 3875000,
+    "text": "total"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 91875000,
+    "duration": 4000000,
+    "text": "lengths"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 96000000,
+    "duration": 2625000,
+    "text": "still"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 98750000,
+    "duration": 4750000,
+    "text": "require"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 103625000,
+    "duration": 3625000,
+    "text": "equal"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 107375000,
+    "duration": 3750000,
+    "text": "lengths"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 111250000,
+    "duration": 3125000,
+    "text": "farther"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 114500000,
+    "duration": 4375000,
+    "text": "down"
+  }
+]

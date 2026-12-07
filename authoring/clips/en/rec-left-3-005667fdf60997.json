@@ -1,0 +1,62 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1000000,
+    "duration": 875000,
+    "text": "A"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 2000000,
+    "duration": 4250000,
+    "text": "narrower"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 6375000,
+    "duration": 4250000,
+    "text": "strip"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 10750000,
+    "duration": 1875000,
+    "text": "can"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 12750000,
+    "duration": 2875000,
+    "text": "still"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 15750000,
+    "duration": 4625000,
+    "text": "contain"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 20500000,
+    "duration": 3500000,
+    "text": "sinks"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 24125000,
+    "duration": 3125000,
+    "text": "far"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 27375000,
+    "duration": 4375000,
+    "text": "apart"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 31875000,
+    "duration": 6500000,
+    "text": "vertically"
+  }
+]

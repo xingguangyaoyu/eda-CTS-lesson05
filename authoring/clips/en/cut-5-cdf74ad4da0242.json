@@ -1,0 +1,98 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1375000,
+    "duration": 4625000,
+    "text": "Balanced"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 6125000,
+    "duration": 4375000,
+    "text": "halving"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 10625000,
+    "duration": 2375000,
+    "text": "gives"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 13125000,
+    "duration": 1000000,
+    "text": "the"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 14250000,
+    "duration": 5250000,
+    "text": "smallest"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 19625000,
+    "duration": 4125000,
+    "text": "possible"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 23875000,
+    "duration": 3875000,
+    "text": "height"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 27875000,
+    "duration": 1500000,
+    "text": "for"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 29500000,
+    "duration": 875000,
+    "text": "a"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 30500000,
+    "duration": 4250000,
+    "text": "binary"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 34875000,
+    "duration": 3375000,
+    "text": "tree"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 38375000,
+    "duration": 1750000,
+    "text": "with"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 40250000,
+    "duration": 2750000,
+    "text": "one"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 43125000,
+    "duration": 3250000,
+    "text": "sink"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 46500000,
+    "duration": 1375000,
+    "text": "per"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 48000000,
+    "duration": 4625000,
+    "text": "leaf"
+  }
+]

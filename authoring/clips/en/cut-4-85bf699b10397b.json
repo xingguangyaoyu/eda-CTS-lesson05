@@ -1,0 +1,86 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1125000,
+    "duration": 2750000,
+    "text": "Each"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 4000000,
+    "duration": 3250000,
+    "text": "side"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 7375000,
+    "duration": 2125000,
+    "text": "has"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 9625000,
+    "duration": 2125000,
+    "text": "two"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 11875000,
+    "duration": 4750000,
+    "text": "sinks"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 19250000,
+    "duration": 1625000,
+    "text": "so"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 21000000,
+    "duration": 2250000,
+    "text": "one"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 23375000,
+    "duration": 1875000,
+    "text": "more"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 25375000,
+    "duration": 3500000,
+    "text": "split"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 29000000,
+    "duration": 1125000,
+    "text": "per"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 30250000,
+    "duration": 3875000,
+    "text": "side"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 34250000,
+    "duration": 4000000,
+    "text": "reaches"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 38375000,
+    "duration": 1000000,
+    "text": "the"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 39500000,
+    "duration": 5250000,
+    "text": "leaves"
+  }
+]

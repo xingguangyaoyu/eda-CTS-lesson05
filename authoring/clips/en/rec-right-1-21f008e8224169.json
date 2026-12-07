@@ -1,0 +1,50 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1375000,
+    "duration": 1000000,
+    "text": "The"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 2500000,
+    "duration": 3000000,
+    "text": "right"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 5625000,
+    "duration": 3250000,
+    "text": "group"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 9000000,
+    "duration": 3625000,
+    "text": "uses"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 12750000,
+    "duration": 1875000,
+    "text": "its"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 14750000,
+    "duration": 2750000,
+    "text": "own"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 17625000,
+    "duration": 2000000,
+    "text": "y"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 19750000,
+    "duration": 9125000,
+    "text": "coordinates"
+  }
+]

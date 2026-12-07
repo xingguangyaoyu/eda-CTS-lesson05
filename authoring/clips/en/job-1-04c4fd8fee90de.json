@@ -1,0 +1,92 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1375000,
+    "duration": 875000,
+    "text": "The"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 2375000,
+    "duration": 3500000,
+    "text": "Method"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 6000000,
+    "duration": 1125000,
+    "text": "of"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 7250000,
+    "duration": 3750000,
+    "text": "Means"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 11125000,
+    "duration": 875000,
+    "text": "and"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 12125000,
+    "duration": 6375000,
+    "text": "Medians"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 20375000,
+    "duration": 1625000,
+    "text": "or"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 22125000,
+    "duration": 1500000,
+    "text": "M"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 23750000,
+    "duration": 1250000,
+    "text": "M"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 25125000,
+    "duration": 3000000,
+    "text": "M"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 31625000,
+    "duration": 4125000,
+    "text": "answers"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 35875000,
+    "duration": 1750000,
+    "text": "that"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 37750000,
+    "duration": 1250000,
+    "text": "in"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 39125000,
+    "duration": 2250000,
+    "text": "two"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 41500000,
+    "duration": 6125000,
+    "text": "steps"
+  }
+]

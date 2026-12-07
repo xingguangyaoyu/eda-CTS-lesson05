@@ -1,0 +1,38 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1250000,
+    "duration": 4500000,
+    "text": "Split"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 5875000,
+    "duration": 1000000,
+    "text": "the"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 7000000,
+    "duration": 3250000,
+    "text": "left"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 10375000,
+    "duration": 3375000,
+    "text": "group"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 13875000,
+    "duration": 1750000,
+    "text": "by"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 15750000,
+    "duration": 4500000,
+    "text": "y"
+  }
+]

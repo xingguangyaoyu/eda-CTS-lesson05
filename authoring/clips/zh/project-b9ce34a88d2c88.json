@@ -1,0 +1,92 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1000000,
+    "duration": 2625000,
+    "text": "第一"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 3625000,
+    "duration": 2125000,
+    "text": "刀"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 5875000,
+    "duration": 1375000,
+    "text": "按"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 7375000,
+    "duration": 6000000,
+    "text": "横坐标"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 19000000,
+    "duration": 1375000,
+    "text": "把"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 20500000,
+    "duration": 4750000,
+    "text": "四个点"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 25375000,
+    "duration": 3375000,
+    "text": "投影"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 28750000,
+    "duration": 1250000,
+    "text": "到"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 30125000,
+    "duration": 5375000,
+    "text": "横轴"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 37625000,
+    "duration": 3500000,
+    "text": "依次"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 41125000,
+    "duration": 2750000,
+    "text": "是"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 43875000,
+    "duration": 3250000,
+    "text": "A"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 49500000,
+    "duration": 3000000,
+    "text": "B"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 54250000,
+    "duration": 3875000,
+    "text": "C"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 61000000,
+    "duration": 2625000,
+    "text": "D"
+  }
+]

@@ -1,0 +1,482 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1000000,
+    "duration": 3875000,
+    "text": "刚才"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 5000000,
+    "duration": 1875000,
+    "text": "量"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 6875000,
+    "duration": 1250000,
+    "text": "的"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 8250000,
+    "duration": 1500000,
+    "text": "是"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 9875000,
+    "duration": 3000000,
+    "text": "路径"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 13000000,
+    "duration": 4875000,
+    "text": "长度"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 23500000,
+    "duration": 4250000,
+    "text": "时钟"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 27875000,
+    "duration": 5750000,
+    "text": "偏斜"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 34625000,
+    "duration": 1500000,
+    "text": "要"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 36125000,
+    "duration": 1250000,
+    "text": "比"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 37500000,
+    "duration": 3500000,
+    "text": "信号"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 41125000,
+    "duration": 5000000,
+    "text": "什么时候"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 46125000,
+    "duration": 2250000,
+    "text": "到"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 54000000,
+    "duration": 1875000,
+    "text": "看"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 56000000,
+    "duration": 1750000,
+    "text": "两"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 57750000,
+    "duration": 1750000,
+    "text": "条"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 59500000,
+    "duration": 1375000,
+    "text": "等"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 61000000,
+    "duration": 3625000,
+    "text": "长导"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 64625000,
+    "duration": 3000000,
+    "text": "线"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 70375000,
+    "duration": 5375000,
+    "text": "下支路"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 75875000,
+    "duration": 3375000,
+    "text": "挂上"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 79375000,
+    "duration": 1875000,
+    "text": "更"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 81250000,
+    "duration": 1375000,
+    "text": "大"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 82625000,
+    "duration": 875000,
+    "text": "的"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 83625000,
+    "duration": 3750000,
+    "text": "负载"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 93000000,
+    "duration": 4500000,
+    "text": "输入"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 97625000,
+    "duration": 3375000,
+    "text": "同时"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 101125000,
+    "duration": 4875000,
+    "text": "翻转"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 109000000,
+    "duration": 1750000,
+    "text": "但"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 110750000,
+    "duration": 1375000,
+    "text": "用"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 112250000,
+    "duration": 2125000,
+    "text": "这个"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 114500000,
+    "duration": 2625000,
+    "text": "示意"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 117250000,
+    "duration": 3750000,
+    "text": "模型"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 121000000,
+    "duration": 2750000,
+    "text": "看"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 126250000,
+    "duration": 5250000,
+    "text": "下支路"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 131500000,
+    "duration": 875000,
+    "text": "的"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 132500000,
+    "duration": 2625000,
+    "text": "到达"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 135250000,
+    "duration": 3250000,
+    "text": "沿会"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 138500000,
+    "duration": 1875000,
+    "text": "晚"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 140500000,
+    "duration": 4000000,
+    "text": "一些"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 150125000,
+    "duration": 3750000,
+    "text": "实际"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 154000000,
+    "duration": 4750000,
+    "text": "电路"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 159875000,
+    "duration": 1375000,
+    "text": "要"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 161375000,
+    "duration": 3625000,
+    "text": "结合"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 165125000,
+    "duration": 4375000,
+    "text": "负载"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 172000000,
+    "duration": 4875000,
+    "text": "布线"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 177875000,
+    "duration": 1625000,
+    "text": "和"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 179625000,
+    "duration": 5375000,
+    "text": "缓冲"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 185125000,
+    "duration": 3500000,
+    "text": "估算"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 188750000,
+    "duration": 5250000,
+    "text": "延迟"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 199625000,
+    "duration": 6125000,
+    "text": "接下来"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 208000000,
+    "duration": 3625000,
+    "text": "布局"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 211625000,
+    "duration": 2125000,
+    "text": "里"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 213875000,
+    "duration": 1500000,
+    "text": "只"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 215500000,
+    "duration": 2750000,
+    "text": "移动"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 218375000,
+    "duration": 2125000,
+    "text": "一个"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 220500000,
+    "duration": 2625000,
+    "text": "点"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 228750000,
+    "duration": 2875000,
+    "text": "先"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 231625000,
+    "duration": 4000000,
+    "text": "查线"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 235625000,
+    "duration": 3875000,
+    "text": "长"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 240625000,
+    "duration": 1625000,
+    "text": "是"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 242250000,
+    "duration": 1375000,
+    "text": "在"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 243750000,
+    "duration": 1625000,
+    "text": "哪"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 245375000,
+    "duration": 1125000,
+    "text": "一"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 246500000,
+    "duration": 2000000,
+    "text": "层"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 248625000,
+    "duration": 2000000,
+    "text": "长"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 250625000,
+    "duration": 3125000,
+    "text": "出来"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 253750000,
+    "duration": 1875000,
+    "text": "的"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 258500000,
+    "duration": 1750000,
+    "text": "再"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 260250000,
+    "duration": 1375000,
+    "text": "在"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 261750000,
+    "duration": 3750000,
+    "text": "局部"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 265625000,
+    "duration": 1625000,
+    "text": "试"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 267250000,
+    "duration": 1250000,
+    "text": "着"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 268625000,
+    "duration": 3625000,
+    "text": "搬回"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 272375000,
+    "duration": 3375000,
+    "text": "一个"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 276750000,
+    "duration": 3625000,
+    "text": "满足"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 280500000,
+    "duration": 3875000,
+    "text": "两项"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 284500000,
+    "duration": 3375000,
+    "text": "预算"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 287875000,
+    "duration": 750000,
+    "text": "的"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 288750000,
+    "duration": 4375000,
+    "text": "位置"
+  }
+]

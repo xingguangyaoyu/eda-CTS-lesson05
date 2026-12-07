@@ -1,0 +1,38 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1375000,
+    "duration": 4625000,
+    "text": "Split"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 6125000,
+    "duration": 4000000,
+    "text": "between"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 10250000,
+    "duration": 1125000,
+    "text": "the"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 11500000,
+    "duration": 2500000,
+    "text": "two"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 14125000,
+    "duration": 3000000,
+    "text": "middle"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 17250000,
+    "duration": 5500000,
+    "text": "ranks"
+  }
+]

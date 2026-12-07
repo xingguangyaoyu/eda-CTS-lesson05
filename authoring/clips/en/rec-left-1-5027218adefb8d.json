@@ -1,0 +1,44 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1375000,
+    "duration": 1250000,
+    "text": "The"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 2750000,
+    "duration": 3750000,
+    "text": "first"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 6625000,
+    "duration": 3500000,
+    "text": "cut"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 10250000,
+    "duration": 6750000,
+    "text": "separated"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 17125000,
+    "duration": 3625000,
+    "text": "left"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 20875000,
+    "duration": 2125000,
+    "text": "from"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 23125000,
+    "duration": 4750000,
+    "text": "right"
+  }
+]

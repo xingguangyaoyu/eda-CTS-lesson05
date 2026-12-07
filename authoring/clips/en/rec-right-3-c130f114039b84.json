@@ -1,0 +1,44 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1125000,
+    "duration": 2875000,
+    "text": "Every"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 4125000,
+    "duration": 3250000,
+    "text": "group"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 7500000,
+    "duration": 1375000,
+    "text": "is"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 9000000,
+    "duration": 3250000,
+    "text": "down"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 12375000,
+    "duration": 1250000,
+    "text": "to"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 13750000,
+    "duration": 2750000,
+    "text": "one"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 16625000,
+    "duration": 5375000,
+    "text": "sink"
+  }
+]

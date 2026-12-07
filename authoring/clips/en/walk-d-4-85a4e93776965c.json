@@ -1,0 +1,50 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1375000,
+    "duration": 1125000,
+    "text": "The"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 2625000,
+    "duration": 3250000,
+    "text": "path"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 6000000,
+    "duration": 1125000,
+    "text": "to"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 7250000,
+    "duration": 3375000,
+    "text": "C"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 10750000,
+    "duration": 2125000,
+    "text": "has"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 13000000,
+    "duration": 1125000,
+    "text": "the"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 14250000,
+    "duration": 3000000,
+    "text": "same"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 17375000,
+    "duration": 5000000,
+    "text": "length"
+  }
+]

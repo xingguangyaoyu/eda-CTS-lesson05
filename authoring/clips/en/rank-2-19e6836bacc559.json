@@ -1,0 +1,56 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1375000,
+    "duration": 2625000,
+    "text": "When"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 4125000,
+    "duration": 2125000,
+    "text": "two"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 6375000,
+    "duration": 2125000,
+    "text": "x"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 8625000,
+    "duration": 6375000,
+    "text": "coordinates"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 15125000,
+    "duration": 3750000,
+    "text": "tie"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 21875000,
+    "duration": 4125000,
+    "text": "compare"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 26125000,
+    "duration": 1625000,
+    "text": "their"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 27875000,
+    "duration": 2375000,
+    "text": "y"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 30375000,
+    "duration": 8625000,
+    "text": "coordinates"
+  }
+]

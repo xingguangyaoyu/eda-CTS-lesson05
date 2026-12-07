@@ -1,0 +1,158 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1000000,
+    "duration": 4500000,
+    "text": "右组"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 5625000,
+    "duration": 1875000,
+    "text": "用"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 7625000,
+    "duration": 2875000,
+    "text": "自己"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 10500000,
+    "duration": 875000,
+    "text": "的"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 11500000,
+    "duration": 4750000,
+    "text": "纵坐标"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 16375000,
+    "duration": 4875000,
+    "text": "来切"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 26875000,
+    "duration": 3250000,
+    "text": "这里"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 30250000,
+    "duration": 1875000,
+    "text": "两"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 32125000,
+    "duration": 1750000,
+    "text": "条"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 34000000,
+    "duration": 4250000,
+    "text": "新边"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 38375000,
+    "duration": 1375000,
+    "text": "各"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 39750000,
+    "duration": 2250000,
+    "text": "长"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 42000000,
+    "duration": 2375000,
+    "text": "六"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 50000000,
+    "duration": 2125000,
+    "text": "每"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 52125000,
+    "duration": 1500000,
+    "text": "一"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 53625000,
+    "duration": 2250000,
+    "text": "组"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 56000000,
+    "duration": 1500000,
+    "text": "都"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 57500000,
+    "duration": 2750000,
+    "text": "已经"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 60375000,
+    "duration": 3125000,
+    "text": "切到"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 63500000,
+    "duration": 1000000,
+    "text": "了"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 64625000,
+    "duration": 3000000,
+    "text": "单个"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 67750000,
+    "duration": 3750000,
+    "text": "接收"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 71500000,
+    "duration": 2375000,
+    "text": "点"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 76375000,
+    "duration": 1500000,
+    "text": "递"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 77875000,
+    "duration": 1750000,
+    "text": "归"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 79750000,
+    "duration": 4625000,
+    "text": "结束"
+  }
+]

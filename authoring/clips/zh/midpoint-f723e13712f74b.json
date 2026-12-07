@@ -1,0 +1,140 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1000000,
+    "duration": 2875000,
+    "text": "两"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 3875000,
+    "duration": 1625000,
+    "text": "组"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 5625000,
+    "duration": 3375000,
+    "text": "人数"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 9125000,
+    "duration": 5500000,
+    "text": "相同"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 17500000,
+    "duration": 4500000,
+    "text": "所以"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 23000000,
+    "duration": 3875000,
+    "text": "全组"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 27000000,
+    "duration": 5250000,
+    "text": "均值"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 33250000,
+    "duration": 3750000,
+    "text": "正好"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 37125000,
+    "duration": 1250000,
+    "text": "是"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 38500000,
+    "duration": 1875000,
+    "text": "两"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 40375000,
+    "duration": 1375000,
+    "text": "个"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 41750000,
+    "duration": 1500000,
+    "text": "组"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 43375000,
+    "duration": 3375000,
+    "text": "均值"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 46750000,
+    "duration": 875000,
+    "text": "的"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 47750000,
+    "duration": 4375000,
+    "text": "中点"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 57750000,
+    "duration": 5000000,
+    "text": "横向"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 62875000,
+    "duration": 1375000,
+    "text": "各"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 64250000,
+    "duration": 2375000,
+    "text": "差"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 66750000,
+    "duration": 2500000,
+    "text": "五"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 71375000,
+    "duration": 4375000,
+    "text": "纵向"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 75875000,
+    "duration": 1375000,
+    "text": "各"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 77250000,
+    "duration": 2375000,
+    "text": "差"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 79625000,
+    "duration": 2375000,
+    "text": "一"
+  }
+]

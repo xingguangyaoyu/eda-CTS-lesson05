@@ -1,0 +1,50 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1250000,
+    "duration": 2500000,
+    "text": "Now"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 3875000,
+    "duration": 2875000,
+    "text": "take"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 6875000,
+    "duration": 1125000,
+    "text": "the"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 8125000,
+    "duration": 3625000,
+    "text": "orange"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 11875000,
+    "duration": 4125000,
+    "text": "path"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 16125000,
+    "duration": 1125000,
+    "text": "to"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 17375000,
+    "duration": 3250000,
+    "text": "sink"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 20750000,
+    "duration": 3875000,
+    "text": "D"
+  }
+]

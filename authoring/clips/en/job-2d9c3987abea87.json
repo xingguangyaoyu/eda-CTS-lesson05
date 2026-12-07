@@ -1,0 +1,164 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1125000,
+    "duration": 1250000,
+    "text": "In"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 2500000,
+    "duration": 875000,
+    "text": "the"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 3500000,
+    "duration": 3500000,
+    "text": "Method"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 7125000,
+    "duration": 1125000,
+    "text": "of"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 8375000,
+    "duration": 3500000,
+    "text": "Means"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 12000000,
+    "duration": 875000,
+    "text": "and"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 13000000,
+    "duration": 6375000,
+    "text": "Medians"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 21375000,
+    "duration": 1625000,
+    "text": "or"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 23125000,
+    "duration": 1500000,
+    "text": "M"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 24750000,
+    "duration": 1250000,
+    "text": "M"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 26125000,
+    "duration": 3000000,
+    "text": "M"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 32125000,
+    "duration": 1125000,
+    "text": "we"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 33375000,
+    "duration": 3375000,
+    "text": "work"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 36875000,
+    "duration": 2500000,
+    "text": "top"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 39500000,
+    "duration": 4500000,
+    "text": "down"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 48000000,
+    "duration": 4000000,
+    "text": "Split"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 52125000,
+    "duration": 1000000,
+    "text": "the"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 53250000,
+    "duration": 3875000,
+    "text": "sinks"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 57250000,
+    "duration": 3000000,
+    "text": "into"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 60375000,
+    "duration": 5000000,
+    "text": "groups"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 68250000,
+    "duration": 3000000,
+    "text": "find"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 71375000,
+    "duration": 2000000,
+    "text": "each"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 73500000,
+    "duration": 2875000,
+    "text": "group’s"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 76500000,
+    "duration": 3500000,
+    "text": "branch"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 80125000,
+    "duration": 3625000,
+    "text": "point"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 85875000,
+    "duration": 875000,
+    "text": "and"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 86875000,
+    "duration": 6125000,
+    "text": "repeat"
+  }
+]

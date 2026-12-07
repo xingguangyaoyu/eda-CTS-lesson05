@@ -1,0 +1,910 @@
+{
+  "schema": "course-design/v2",
+  "brief": {
+    "audience": "学过布局和时钟偏斜的数字设计或 EDA 学生",
+    "prior": [
+      "读取布局坐标",
+      "计算曼哈顿距离",
+      "偏斜是到达时间之差"
+    ],
+    "engineering": {
+      "where": "时钟树综合（CTS）的初始拓扑构造",
+      "input": "布局后的一组时钟接收点坐标",
+      "constraint": "按秩平分，逐层换轴；边的长度取曼哈顿距离",
+      "output": "拓扑、组均值坐标、各根到叶长度",
+      "use": "供后续布线、缓冲和延迟分析使用"
+    },
+    "goal": "通过拖点、连枝和跟踪路径建立 MMM 机制理解，并在未知布局变更中选择符合两个约束的方案",
+    "algorithm": "Jackson 等的基础 MMM，先 x 后 y 按层交替，子集递归至单点",
+    "assumptions": [
+      "奇数时前组取 floor(n/2)，并列依次按另一轴与 ID",
+      "拓扑上的每条边独立计长，图上交叉不接通；实际偏斜需延迟估算"
+    ],
+    "sources": [
+      {
+        "ref": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/1990/1452.html",
+        "facts": [
+          "§4.1 中位秩分组、二维均值、逐层换轴",
+          "§5.1 等人数两组的兄弟边等长",
+          "§4.2 另用延迟估算做前瞻选轴"
+        ]
+      },
+      {
+        "ref": "https://yongfu-li.github.io/eda-learning/courses/learn_clock_tree/labs/mmm-tree/index.html",
+        "facts": [
+          "本地 catalog 指定本课题名",
+          "本地 clock-tree-core.js 的 mmmTree 贪心合并最近片段，本课基本算法以论文为准"
+        ]
+      }
+    ],
+    "durationPolicy": "derive-from-content"
+  },
+  "lecture": {
+    "caseFile": "authoring/lecture-case.json",
+    "operations": [
+      "坐标投影和秩分组",
+      "在当前画面拖动接收点",
+      "挑选根应连接的组均值",
+      "跟踪叶路径"
+    ],
+    "decisions": [
+      "跨边界拖动后怎样重新分组",
+      "根应连接两个子组的均值",
+      "路径差来自哪一级"
+    ],
+    "resultArtifact": "A–D 四叶树和 9/12 两组路径账本",
+    "outline": [
+      {
+        "id": "problem",
+        "question": "布局给了什么，拓扑要决定什么？",
+        "newLearning": "接收点只给位置，构造决定谁共用上级分支"
+      },
+      {
+        "id": "median",
+        "question": "第一刀切在哪里？",
+        "newLearning": "按排序的秩分组；切线与根坐标来源不同"
+      },
+      {
+        "id": "mean",
+        "question": "分支坐标从何而来？",
+        "newLearning": "二维均值；等人数使根恰为子均值中点"
+      },
+      {
+        "id": "recurse",
+        "question": "何时换轴，何时停止？",
+        "newLearning": "对子组独立按 y 分，单点停止"
+      },
+      {
+        "id": "measure",
+        "question": "第一层等长能保证整条路径等长吗？",
+        "newLearning": "左右下级长度不同，累加得到 9/12"
+      },
+      {
+        "id": "scope",
+        "question": "长度差能当作时间偏斜吗？",
+        "newLearning": "长度是几何量，实际偏斜需延迟估算，进入控制变量实验"
+      }
+    ]
+  },
+  "lab": {
+    "caseFile": "authoring/lab-case.json",
+    "operations": [
+      "记录四组原始量测",
+      "独立用两个硬约束淘汰候选",
+      "对照两棵 x 起始树定位增量层与跨组接收点",
+      "在受限区域提出单点布局变更并验算"
+    ],
+    "decisions": [
+      "选择起始轴及淘汰证据",
+      "定位边长增加的层和跨组端点",
+      "找出满足两项收紧约束的坐标与轴"
+    ],
+    "deliverable": "两个方案、两个淘汰量测证据、增量层与跨组点、修复坐标和分层边长",
+    "grading": {
+      "accepts": "按实际约束验证两种方案、淘汰证据和根因，将受限位置的 MMM 结果同时对照两个预算",
+      "rejects": "拒绝漏量测、错误超限推断、错误根因、重叠或越界或依然超限的修复"
+    },
+    "alternatives": [
+      {
+        "task": "给定错误树诊断错切层",
+        "evidence": "首个错分的成员键"
+      },
+      {
+        "task": "布局变更前后的几何方案评审",
+        "evidence": "固定策略反例和门槛收紧判断"
+      }
+    ],
+    "choiceReason": "要求权衡两个硬门槛且跨前后版本，需要读量测并解释两个不同的失败原因。",
+    "contrast": {
+      "newUnknown": "已发生跨组变化的工程根因与满足双重预算的局部布局修复",
+      "copyAttempt": "沿用视频的 x 轴并填写差 3",
+      "copyFailsBecause": "x 在变更后线长 41 超过 38，讲解差值不构成线长证据。",
+      "transferNeeded": "点的秩变化会改变子树成员，分层边长帮助定位代价，修复后必须重建整棵树核算"
+    },
+    "pageGuide": "先分别量测变更前后 x/y 候选并记录进度，按限额选方案并用独立示例解释超限指标，再从诊断步骤跳到并排树，最后局部修复并检查。指导位于操作当下。"
+  },
+  "beats": [
+    {
+      "id": "problem",
+      "outlineId": "problem",
+      "chapter": {
+        "zh": "从布局到树",
+        "en": "From placement to a tree"
+      },
+      "question": "布局给了什么，拓扑要决定什么？",
+      "newLearning": "接收点只给位置，构造决定谁共用上级分支",
+      "whyNeeded": "给出构造对象，才能读树上的分支",
+      "purpose": "context",
+      "narration": {
+        "zh": "布局上这四个点都在等时钟。时钟从一个根出发，哪些点该共走一段路？ 均值中位数法，简称 MMM。先用中位数把接收点分组，再用均值给每一组找分支点。然后在各组里重复这两步。",
+        "en": "Four clock sinks are waiting for the same signal. If the clock starts at one root, which sinks should share a branch? The Method of Means and Medians, or M M M, answers that in two steps. The median tells us who goes together. The mean tells us where to put each branch point. Repeat inside each group."
+      },
+      "utterances": [
+        {
+          "id": "placement",
+          "zh": {
+            "speechText": "布局上这四个点都在等时钟。时钟从一个根出发，哪些点该共走一段路？",
+            "displayText": "布局上这四个点都在等时钟。时钟从一个根出发，哪些点该共走一段路？",
+            "cue": "这四个点",
+            "marks": {
+              "question": "共走一段路"
+            }
+          },
+          "en": {
+            "speechText": "Four clock sinks are waiting for the same signal. If the clock starts at one root, which sinks should share a branch?",
+            "displayText": "Four clock sinks are waiting for the same signal. If the clock starts at one root, which sinks should share a branch?",
+            "cue": "Four clock sinks",
+            "marks": {
+              "question": "share a branch"
+            }
+          }
+        },
+        {
+          "id": "job",
+          "zh": {
+            "speechText": "均值中位数法，简称 MMM。先用中位数把接收点分组，再用均值给每一组找分支点。然后在各组里重复这两步。",
+            "displayText": "均值中位数法，简称 MMM。先用中位数把接收点分组，再用均值给每一组找分支点。然后在各组里重复这两步。",
+            "cue": "均值中位数法",
+            "marks": {
+              "split": "中位数把接收点分组",
+              "mean": "均值给每一组",
+              "repeat": "重复这两步"
+            }
+          },
+          "en": {
+            "speechText": "The Method of Means and Medians, or M M M, answers that in two steps. The median tells us who goes together. The mean tells us where to put each branch point. Repeat inside each group.",
+            "displayText": "The Method of Means and Medians, or MMM, answers that in two steps. The median tells us who goes together. The mean tells us where to put each branch point. Repeat inside each group.",
+            "cue": "Method of Means and Medians",
+            "marks": {
+              "split": "median tells",
+              "mean": "mean tells",
+              "repeat": "Repeat inside"
+            }
+          }
+        }
+      ],
+      "actions": [
+        {
+          "id": "placement",
+          "op": "transform",
+          "target": "四个点依次发亮",
+          "start": 0,
+          "end": 0.4,
+          "from": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "to": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "showsWhy": "把时钟接收点从静态位置转为待连接的对象",
+          "modelRef": "js/model.mjs"
+        },
+        {
+          "id": "job",
+          "op": "transform",
+          "target": "工程输入与下一步",
+          "start": 0.5,
+          "end": 0.9,
+          "from": "布局输入",
+          "to": "分组→连枝→递归",
+          "showsWhy": "建立算法操作顺序",
+          "modelRef": "js/model.mjs"
+        }
+      ],
+      "interaction": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "median",
+      "outlineId": "median",
+      "chapter": {
+        "zh": "按秩切分",
+        "en": "Split by rank"
+      },
+      "question": "第一刀切在哪里？",
+      "newLearning": "按排序的秩分组；切线与根坐标来源不同",
+      "whyNeeded": "解释组的来源，避免把均值当切线",
+      "purpose": "mechanism",
+      "narration": {
+        "zh": "先沿横坐标排。四个点投到横轴上，排出来就是 A、B、C、D。 从中间两个名次之间切开，就是中位数切分。图上的间隙在四和十之间，切线画在七。每边两个点，后面各切一次就到叶子；每层都对半分，整棵树就能尽量浅。 真正决定分组的是排序名次。要是两个横坐标并列，就比纵坐标。看这个临时例子，C 比 B 低，所以同横坐标时，C 排在 B 前面，刚好分到两组。",
+        "en": "Start with the x coordinates. Project all four sinks onto the x axis. Read them from left to right: A, B, C, D. Split between the two middle ranks. That is the median split. The line goes at seven, halfway between four and ten. Each side has two sinks, so one more split per side reaches the leaves. Halving keeps this binary tree as shallow as possible. Group membership comes from rank. When two x coordinates tie, compare their y coordinates. In this example, C is lower than B, so C ranks first between the tied sinks. They land in different groups."
+      },
+      "utterances": [
+        {
+          "id": "project",
+          "zh": {
+            "speechText": "先沿横坐标排。四个点投到横轴上，排出来就是 A、B、C、D。",
+            "displayText": "先沿横坐标排。四个点投到横轴上，排出来就是 A、B、C、D。",
+            "cue": "投到横轴"
+          },
+          "en": {
+            "speechText": "Start with the x coordinates. Project all four sinks onto the x axis. Read them from left to right: A, B, C, D.",
+            "displayText": "Start with the x coordinates. Project all four sinks onto the x axis. Read them from left to right: A, B, C, D.",
+            "cue": "Project all four"
+          }
+        },
+        {
+          "id": "cut",
+          "zh": {
+            "speechText": "从中间两个名次之间切开，就是中位数切分。图上的间隙在四和十之间，切线画在七。每边两个点，后面各切一次就到叶子；每层都对半分，整棵树就能尽量浅。",
+            "displayText": "从中间两个名次之间切开，就是中位数切分。图上的间隙在四和十之间，切线画在七。每边两个点，后面各切一次就到叶子；每层都对半分，整棵树就能尽量浅。",
+            "cue": "中位数切分",
+            "marks": {
+              "height": "整棵树就能尽量浅"
+            }
+          },
+          "en": {
+            "speechText": "Split between the two middle ranks. That is the median split. The line goes at seven, halfway between four and ten. Each side has two sinks, so one more split per side reaches the leaves. Halving keeps this binary tree as shallow as possible.",
+            "displayText": "Split between the two middle ranks. That is the median split. The line goes at seven, halfway between four and ten. Each side has two sinks, so one more split per side reaches the leaves. Halving keeps this binary tree as shallow as possible.",
+            "cue": "Split between",
+            "marks": {
+              "height": "as shallow as possible"
+            }
+          }
+        },
+        {
+          "id": "rank",
+          "zh": {
+            "speechText": "真正决定分组的是排序名次。要是两个横坐标并列，就比纵坐标。看这个临时例子，C 比 B 低，所以同横坐标时，C 排在 B 前面，刚好分到两组。",
+            "displayText": "真正决定分组的是排序名次。要是两个横坐标并列，就比纵坐标。看这个临时例子，C 比 B 低，所以同横坐标时，C 排在 B 前面，刚好分到两组。",
+            "cue": "排序名次",
+            "marks": {
+              "tie": "横坐标并列",
+              "order": "C 排在 B 前面"
+            }
+          },
+          "en": {
+            "speechText": "Group membership comes from rank. When two x coordinates tie, compare their y coordinates. In this example, C is lower than B, so C ranks first between the tied sinks. They land in different groups.",
+            "displayText": "Group membership comes from rank. When two x coordinates tie, compare their y coordinates. In this example, C is lower than B, so C ranks first between the tied sinks. They land in different groups.",
+            "cue": "comes from rank",
+            "marks": {
+              "tie": "x coordinates tie",
+              "order": "C ranks first"
+            }
+          }
+        }
+      ],
+      "actions": [
+        {
+          "id": "project",
+          "op": "move",
+          "target": "横轴秩投影",
+          "start": 0,
+          "end": 0.26666666666666666,
+          "from": [
+            2,
+            4,
+            10,
+            16
+          ],
+          "to": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "showsWhy": "几何问题变成一维排序",
+          "modelRef": "js/model.mjs"
+        },
+        {
+          "id": "cut",
+          "op": "sweep",
+          "target": "中位切线与成员",
+          "start": 0.3333333333333333,
+          "end": 0.6,
+          "from": [
+            4,
+            10
+          ],
+          "to": {
+            "cut": 7,
+            "groups": [
+              "AB",
+              "CD"
+            ]
+          },
+          "showsWhy": "位置只标示秩分割",
+          "modelRef": "js/model.mjs"
+        },
+        {
+          "id": "rank",
+          "op": "transform",
+          "target": "同 x 情形的排序",
+          "start": 0.6666666666666666,
+          "end": 0.9333333333333332,
+          "from": [
+            "B x=4",
+            "C x=10"
+          ],
+          "to": [
+            "C(7,3) 在 B(7,6) 前",
+            "AC | BD"
+          ],
+          "showsWhy": "并列时次轴决定秩和组",
+          "modelRef": "js/model.mjs"
+        }
+      ],
+      "interaction": {
+        "type": "try",
+        "decision": "拖过边界后成员与切线怎样变",
+        "continueWithoutInput": "旁白继续；点击图中的点可暂停试验，退出回到原时间。"
+      }
+    },
+    {
+      "id": "mean",
+      "outlineId": "mean",
+      "chapter": {
+        "zh": "从组均值连枝",
+        "en": "Connect the group means"
+      },
+      "question": "分支坐标从何而来？",
+      "newLearning": "二维均值；等人数使根恰为子均值中点",
+      "whyNeeded": "给出根位置和兄弟边等长的推导",
+      "purpose": "mechanism",
+      "narration": {
+        "zh": "分好组以后，两个坐标分别求平均。左组均值在坐标三、四。右组在坐标十三、六。全体一起平均，根在坐标八、五。 为什么根刚好在两个组均值的正中间？因为两组人数相等，权重也就一样。人数不等，根就会偏向人多的那组。 从根向两边走，水平方向各跨五格，竖直方向各跨一格。横竖两段加起来，每条根边都长六。",
+        "en": "Now average x and y separately within each group. The left group mean is at three, four. The right group mean is at thirteen, six. Average all four sinks and the root is at eight, five. Why is the root exactly halfway between the group means? The groups have the same number of sinks, so their means carry equal weight. With unequal groups, the root shifts toward the larger one. From the root, move five units horizontally and one unit vertically on each side. Add the two pieces and each root edge is six units long."
+      },
+      "utterances": [
+        {
+          "id": "means",
+          "zh": {
+            "speechText": "分好组以后，两个坐标分别求平均。左组均值在坐标三、四。右组在坐标十三、六。全体一起平均，根在坐标八、五。",
+            "displayText": "分好组以后，两个坐标分别求平均。左组均值在坐标三、四。右组在坐标十三、六。全体一起平均，根在坐标八、五。",
+            "cue": "分别求平均",
+            "marks": {
+              "left": "左组均值",
+              "right": "右组在",
+              "root": "根在坐标"
+            }
+          },
+          "en": {
+            "speechText": "Now average x and y separately within each group. The left group mean is at three, four. The right group mean is at thirteen, six. Average all four sinks and the root is at eight, five.",
+            "displayText": "Now average x and y separately within each group. The left group mean is at three, four. The right group mean is at thirteen, six. Average all four sinks and the root is at eight, five.",
+            "cue": "average x and y",
+            "marks": {
+              "left": "The left group",
+              "right": "The right group",
+              "root": "the root is"
+            }
+          }
+        },
+        {
+          "id": "midpoint",
+          "zh": {
+            "speechText": "为什么根刚好在两个组均值的正中间？因为两组人数相等，权重也就一样。人数不等，根就会偏向人多的那组。",
+            "displayText": "为什么根刚好在两个组均值的正中间？因为两组人数相等，权重也就一样。人数不等，根就会偏向人多的那组。",
+            "cue": "正中间"
+          },
+          "en": {
+            "speechText": "Why is the root exactly halfway between the group means? The groups have the same number of sinks, so their means carry equal weight. With unequal groups, the root shifts toward the larger one.",
+            "displayText": "Why is the root exactly halfway between the group means? The groups have the same number of sinks, so their means carry equal weight. With unequal groups, the root shifts toward the larger one.",
+            "cue": "exactly halfway"
+          }
+        },
+        {
+          "id": "top",
+          "zh": {
+            "speechText": "从根向两边走，水平方向各跨五格，竖直方向各跨一格。横竖两段加起来，每条根边都长六。",
+            "displayText": "从根向两边走，水平方向各跨五格，竖直方向各跨一格。横竖两段加起来，每条根边都长六。",
+            "cue": "水平方向",
+            "marks": {
+              "horizontal": "水平方向",
+              "vertical": "竖直方向",
+              "total": "都长六"
+            }
+          },
+          "en": {
+            "speechText": "From the root, move five units horizontally and one unit vertically on each side. Add the two pieces and each root edge is six units long.",
+            "displayText": "From the root, move five units horizontally and one unit vertically on each side. Add the two pieces and each root edge is six units long.",
+            "cue": "five units horizontally",
+            "marks": {
+              "horizontal": "five units horizontally",
+              "vertical": "one unit vertically",
+              "total": "six units long"
+            }
+          }
+        }
+      ],
+      "actions": [
+        {
+          "id": "means",
+          "op": "move",
+          "target": "组均值与根",
+          "start": 0,
+          "end": 0.26666666666666666,
+          "from": [
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              10,
+              3
+            ],
+            [
+              16,
+              9
+            ]
+          ],
+          "to": [
+            [
+              3,
+              4
+            ],
+            [
+              13,
+              6
+            ],
+            [
+              8,
+              5
+            ]
+          ],
+          "showsWhy": "坐标贡献收敛到各组中心",
+          "modelRef": "js/model.mjs"
+        },
+        {
+          "id": "midpoint",
+          "op": "derive",
+          "target": "根与两个组中心的中点关系",
+          "start": 0.3333333333333333,
+          "end": 0.6,
+          "from": [
+            [
+              3,
+              4
+            ],
+            [
+              13,
+              6
+            ]
+          ],
+          "to": [
+            8,
+            5
+          ],
+          "showsWhy": "人数相等使无权中点成立",
+          "modelRef": "js/model.mjs"
+        },
+        {
+          "id": "top",
+          "op": "transform",
+          "target": "根边各分两轴长度",
+          "start": 0.6666666666666666,
+          "end": 0.9333333333333332,
+          "from": [],
+          "to": [
+            5,
+            1,
+            6
+          ],
+          "showsWhy": "横向和纵向各有贡献，合并为曼哈顿边长",
+          "modelRef": "js/model.mjs"
+        }
+      ],
+      "interaction": {
+        "type": "try",
+        "decision": "根该连哪些点",
+        "continueWithoutInput": "旁白继续；点击图中的点可暂停试验，退出回到原时间。"
+      }
+    },
+    {
+      "id": "recurse",
+      "outlineId": "recurse",
+      "chapter": {
+        "zh": "换轴递归",
+        "en": "Alternate the axis"
+      },
+      "question": "何时换轴，何时停止？",
+      "newLearning": "对子组独立按 y 分，单点停止",
+      "whyNeeded": "解释换轴、不同下级长度与递归停止",
+      "purpose": "mechanism",
+      "narration": {
+        "zh": "第一刀已经分开左右。想象下一层还按横坐标切，窄条里的点可能仍然上下离得很远。改按纵坐标切，就能先把上下隔开。横纵轮换是在两个方向轮流收缩。左组先按纵坐标分开，剩下单点就用它自己的坐标。两条新边各长三。 右组也看自己的纵坐标。它的两个点隔得更远，新边各长六。所有组都只剩一个点，递归就到这儿。 先停一下。两条根边都是六。从根一路走到 A 和 D，完整路径会一样长吗？",
+        "en": "The first cut separated left from right. Imagine cutting by x again. A narrower strip can still contain sinks far apart vertically. Switching to y separates those sinks instead. Alternating axes addresses both dimensions. Split the left group by y. A group of one uses the sink itself. Each new edge has length three. The right group uses its own y coordinates. These two sinks are farther apart, and each new edge has length six. Every group is down to one sink. The recursion stops here. Pause here. Both root edges have length six. Now follow the full paths from the root to A and to D. Will the two paths have the same length?"
+      },
+      "utterances": [
+        {
+          "id": "rec-left",
+          "zh": {
+            "speechText": "第一刀已经分开左右。想象下一层还按横坐标切，窄条里的点可能仍然上下离得很远。改按纵坐标切，就能先把上下隔开。横纵轮换是在两个方向轮流收缩。左组先按纵坐标分开，剩下单点就用它自己的坐标。两条新边各长三。",
+            "displayText": "第一刀已经分开左右。想象下一层还按横坐标切，窄条里的点可能仍然上下离得很远。改按纵坐标切，就能先把上下隔开。横纵轮换是在两个方向轮流收缩。左组先按纵坐标分开，剩下单点就用它自己的坐标。两条新边各长三。",
+            "cue": "第一刀",
+            "marks": {
+              "repeat": "还按横坐标切",
+              "switch": "改按纵坐标切",
+              "cut": "左组先按纵坐标",
+              "length": "各长三"
+            }
+          },
+          "en": {
+            "speechText": "The first cut separated left from right. Imagine cutting by x again. A narrower strip can still contain sinks far apart vertically. Switching to y separates those sinks instead. Alternating axes addresses both dimensions. Split the left group by y. A group of one uses the sink itself. Each new edge has length three.",
+            "displayText": "The first cut separated left from right. Imagine cutting by x again. A narrower strip can still contain sinks far apart vertically. Switching to y separates those sinks instead. Alternating axes addresses both dimensions. Split the left group by y. A group of one uses the sink itself. Each new edge has length three.",
+            "cue": "The first cut",
+            "marks": {
+              "repeat": "cutting by x again",
+              "switch": "Switching to y",
+              "cut": "Split the left group",
+              "length": "length three"
+            }
+          }
+        },
+        {
+          "id": "rec-right",
+          "zh": {
+            "speechText": "右组也看自己的纵坐标。它的两个点隔得更远，新边各长六。所有组都只剩一个点，递归就到这儿。",
+            "displayText": "右组也看自己的纵坐标。它的两个点隔得更远，新边各长六。所有组都只剩一个点，递归就到这儿。",
+            "cue": "右组也看",
+            "marks": {
+              "cut": "右组也看",
+              "length": "各长六"
+            }
+          },
+          "en": {
+            "speechText": "The right group uses its own y coordinates. These two sinks are farther apart, and each new edge has length six. Every group is down to one sink. The recursion stops here.",
+            "displayText": "The right group uses its own y coordinates. These two sinks are farther apart, and each new edge has length six. Every group is down to one sink. The recursion stops here.",
+            "cue": "The right group",
+            "marks": {
+              "cut": "The right group",
+              "length": "length six"
+            }
+          }
+        },
+        {
+          "id": "predict",
+          "zh": {
+            "speechText": "先停一下。两条根边都是六。从根一路走到 A 和 D，完整路径会一样长吗？",
+            "displayText": "先停一下。两条根边都是六。从根一路走到 A 和 D，完整路径会一样长吗？",
+            "cue": "完整路径"
+          },
+          "en": {
+            "speechText": "Pause here. Both root edges have length six. Now follow the full paths from the root to A and to D. Will the two paths have the same length?",
+            "displayText": "Pause here. Both root edges have length six. Now follow the full paths from the root to A and to D. Will the two paths have the same length?",
+            "cue": "follow the full paths"
+          }
+        }
+      ],
+      "actions": [
+        {
+          "id": "rec-left",
+          "op": "transform",
+          "target": "两个方向的分割示意与左组叶边",
+          "start": 0,
+          "end": 0.26666666666666666,
+          "from": [
+            "重复 x，纵向跨度保留"
+          ],
+          "to": [
+            "改用 y",
+            "左组新边 3"
+          ],
+          "showsWhy": "区分交替轴的几何动机和本例实际走线",
+          "modelRef": "js/model.mjs"
+        },
+        {
+          "id": "rec-right",
+          "op": "trace",
+          "target": "右子树 y 切分",
+          "start": 0.3333333333333333,
+          "end": 0.6,
+          "from": [],
+          "to": {
+            "cut": 6,
+            "legs": [
+              6,
+              6
+            ]
+          },
+          "showsWhy": "同一规则在不同空间跨度下产生不同下级长度",
+          "modelRef": "js/model.mjs"
+        },
+        {
+          "id": "predict",
+          "op": "compare",
+          "target": "两段路径待比较",
+          "start": 0.6666666666666666,
+          "end": 0.9333333333333332,
+          "from": "只看第一段",
+          "to": "等待 A 与 D 的比较",
+          "showsWhy": "让学习者检验局部等长外推",
+          "modelRef": "js/model.mjs"
+        }
+      ],
+      "interaction": {
+        "type": "predict",
+        "decision": "先判断两个根到叶长度是否一样",
+        "continueWithoutInput": "10 秒思考后自动揭晓，再显示推导",
+        "question": {
+          "zh": {
+            "prompt": "从 R 到 A 和到 D 的路径一样长吗？",
+            "choices": [
+              "一样长",
+              "到 D 更长"
+            ],
+            "answer": 1,
+            "replies": [
+              "第一段相同，第二段分别是 3 和 6。到 D 多走 3。",
+              "对。两条路径第一段都是 6，而 D 的第二段多 3。"
+            ]
+          },
+          "en": {
+            "prompt": "Are the complete paths from R to A and D equal?",
+            "choices": [
+              "They are equal",
+              "The path to D is longer"
+            ],
+            "answer": 1,
+            "replies": [
+              "The first edges match. The second edges are 3 and 6, so D is farther by 3.",
+              "Correct. Both first edges are 6, and D adds 3 more on its second edge."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "measure",
+      "outlineId": "measure",
+      "chapter": {
+        "zh": "沿路径记账",
+        "en": "Add up each path"
+      },
+      "question": "第一层等长能保证整条路径等长吗？",
+      "newLearning": "左右下级长度不同，累加得到 9/12",
+      "whyNeeded": "把局部边长换算成全路径证据",
+      "purpose": "mechanism",
+      "narration": {
+        "zh": "先跟着蓝线，从根走到 A。第一段长六，第二段长三，所以一共九。B 的路径也是九。 再走橙线，到 D。第一段还是六，第二段多加了六，所以一共十二。C 的路径也是十二。 十二减九，差了三。等人数分组只能让同一个父节点的两条边等长。不同子树里的点可能一边紧、一边松。每层的这些长度一路加下来，根到叶还是会拉开。",
+        "en": "Follow the blue path from the root to sink A. The first edge adds six. The second adds three, so the total is nine. The path to B also totals nine. Now take the orange path to sink D. The first edge still adds six. The next edge adds another six, so the total is twelve. The path to C has the same length. Twelve minus nine gives a spread of three. Equal-sized splits balance the two edges from a single parent. One subtree can still have tightly clustered sinks while another covers more ground. Those different contributions add up along the full paths."
+      },
+      "utterances": [
+        {
+          "id": "walk-a",
+          "zh": {
+            "speechText": "先跟着蓝线，从根走到 A。第一段长六，第二段长三，所以一共九。B 的路径也是九。",
+            "displayText": "先跟着蓝线，从根走到 A。第一段长六，第二段长三，所以一共九。B 的路径也是九。",
+            "cue": "走到 A",
+            "marks": {
+              "first": "第一段长六",
+              "second": "第二段长三",
+              "total": "一共九"
+            }
+          },
+          "en": {
+            "speechText": "Follow the blue path from the root to sink A. The first edge adds six. The second adds three, so the total is nine. The path to B also totals nine.",
+            "displayText": "Follow the blue path from the root to sink A. The first edge adds six. The second adds three, so the total is nine. The path to B also totals nine.",
+            "cue": "blue path",
+            "marks": {
+              "first": "The first edge",
+              "second": "The second adds",
+              "total": "the total is"
+            }
+          }
+        },
+        {
+          "id": "walk-d",
+          "zh": {
+            "speechText": "再走橙线，到 D。第一段还是六，第二段多加了六，所以一共十二。C 的路径也是十二。",
+            "displayText": "再走橙线，到 D。第一段还是六，第二段多加了六，所以一共十二。C 的路径也是十二。",
+            "cue": "到 D",
+            "marks": {
+              "first": "第一段还是",
+              "second": "第二段多加",
+              "total": "一共十二"
+            }
+          },
+          "en": {
+            "speechText": "Now take the orange path to sink D. The first edge still adds six. The next edge adds another six, so the total is twelve. The path to C has the same length.",
+            "displayText": "Now take the orange path to sink D. The first edge still adds six. The next edge adds another six, so the total is twelve. The path to C has the same length.",
+            "cue": "orange path",
+            "marks": {
+              "first": "The first edge",
+              "second": "The next edge",
+              "total": "the total is"
+            }
+          }
+        },
+        {
+          "id": "spread",
+          "zh": {
+            "speechText": "十二减九，差了三。等人数分组只能让同一个父节点的两条边等长。不同子树里的点可能一边紧、一边松。每层的这些长度一路加下来，根到叶还是会拉开。",
+            "displayText": "十二减九，差了三。等人数分组只能让同一个父节点的两条边等长。不同子树里的点可能一边紧、一边松。每层的这些长度一路加下来，根到叶还是会拉开。",
+            "cue": "十二减九"
+          },
+          "en": {
+            "speechText": "Twelve minus nine gives a spread of three. Equal-sized splits balance the two edges from a single parent. One subtree can still have tightly clustered sinks while another covers more ground. Those different contributions add up along the full paths.",
+            "displayText": "Twelve minus nine gives a spread of three. Equal-sized splits balance the two edges from a single parent. One subtree can still have tightly clustered sinks while another covers more ground. Those different contributions add up along the full paths.",
+            "cue": "Twelve minus nine"
+          }
+        }
+      ],
+      "actions": [
+        {
+          "id": "walk-a",
+          "op": "accumulate",
+          "target": "A 的路径计数器",
+          "start": 0,
+          "end": 0.26666666666666666,
+          "from": 0,
+          "to": 9,
+          "showsWhy": "沿特定拓扑路径累加边长",
+          "modelRef": "js/model.mjs"
+        },
+        {
+          "id": "walk-d",
+          "op": "accumulate",
+          "target": "D 的路径计数器",
+          "start": 0.3333333333333333,
+          "end": 0.6,
+          "from": 0,
+          "to": 12,
+          "showsWhy": "相同第一段不能抵消组间第二段差",
+          "modelRef": "js/model.mjs"
+        },
+        {
+          "id": "spread",
+          "op": "compare",
+          "target": "四个叶极值",
+          "start": 0.6666666666666666,
+          "end": 0.9333333333333332,
+          "from": [
+            9,
+            9,
+            12,
+            12
+          ],
+          "to": {
+            "min": 9,
+            "max": 12,
+            "spread": 3
+          },
+          "showsWhy": "全局长度差读自全体叶而非第一层",
+          "modelRef": "js/model.mjs"
+        }
+      ],
+      "interaction": {
+        "type": "try",
+        "decision": "拖动后哪一段解释路径变化",
+        "continueWithoutInput": "旁白继续；点击图中的点可暂停试验，退出回到原时间。"
+      }
+    },
+    {
+      "id": "scope",
+      "outlineId": "scope",
+      "chapter": {
+        "zh": "从长度到时序",
+        "en": "From length to timing"
+      },
+      "question": "长度差能当作时间偏斜吗？",
+      "newLearning": "长度是几何量，实际偏斜需延迟估算，进入控制变量实验",
+      "whyNeeded": "限制结论适用范围，并交给学生新问题",
+      "purpose": "conclusion",
+      "narration": {
+        "zh": "刚才量的是路径长度。时钟偏斜要比信号什么时候到。看两条等长导线，下支路挂上更大的负载。输入同时翻转，但用这个示意模型看，下支路的到达沿会晚一些。实际电路要结合负载、布线和缓冲估算延迟。 接下来，布局里只移动一个点。先查线长是在哪一层长出来的，再在局部试着搬回一个满足两项预算的位置。",
+        "en": "We just measured path length. Clock skew compares signal arrival times. Here are two equal-length wires. Give the lower branch a larger load. The input switches at the same time, and the lower arrival edge is later in this illustration. Real delay estimates need the loads, wiring, and buffers. In the lab, just one sink moves. Find the layer where the extra length appears. Then find a nearby position that meets both limits."
+      },
+      "utterances": [
+        {
+          "id": "limit",
+          "zh": {
+            "speechText": "刚才量的是路径长度。时钟偏斜要比信号什么时候到。看两条等长导线，下支路挂上更大的负载。输入同时翻转，但用这个示意模型看，下支路的到达沿会晚一些。实际电路要结合负载、布线和缓冲估算延迟。",
+            "displayText": "刚才量的是路径长度。时钟偏斜要比信号什么时候到。看两条等长导线，下支路挂上更大的负载。输入同时翻转，但用这个示意模型看，下支路的到达沿会晚一些。实际电路要结合负载、布线和缓冲估算延迟。",
+            "cue": "时钟偏斜",
+            "marks": {
+              "wires": "两条等长导线",
+              "load": "更大的负载",
+              "launch": "输入同时翻转",
+              "late": "到达沿会晚"
+            }
+          },
+          "en": {
+            "speechText": "We just measured path length. Clock skew compares signal arrival times. Here are two equal-length wires. Give the lower branch a larger load. The input switches at the same time, and the lower arrival edge is later in this illustration. Real delay estimates need the loads, wiring, and buffers.",
+            "displayText": "We just measured path length. Clock skew compares signal arrival times. Here are two equal-length wires. Give the lower branch a larger load. The input switches at the same time, and the lower arrival edge is later in this illustration. Real delay estimates need the loads, wiring, and buffers.",
+            "cue": "Clock skew",
+            "marks": {
+              "wires": "two equal-length wires",
+              "load": "a larger load",
+              "launch": "input switches",
+              "late": "arrival edge is later"
+            }
+          }
+        },
+        {
+          "id": "lab",
+          "zh": {
+            "speechText": "接下来，布局里只移动一个点。先查线长是在哪一层长出来的，再在局部试着搬回一个满足两项预算的位置。",
+            "displayText": "接下来，布局里只移动一个点。先查线长是在哪一层长出来的，再在局部试着搬回一个满足两项预算的位置。",
+            "cue": "移动一个点"
+          },
+          "en": {
+            "speechText": "In the lab, just one sink moves. Find the layer where the extra length appears. Then find a nearby position that meets both limits.",
+            "displayText": "In the lab, just one sink moves. Find the layer where the extra length appears. Then find a nearby position that meets both limits.",
+            "cue": "one sink moves"
+          }
+        }
+      ],
+      "actions": [
+        {
+          "id": "limit",
+          "op": "transform",
+          "target": "等长支路的相对到达时间",
+          "start": 0,
+          "end": 0.4,
+          "from": [
+            "等长且同发"
+          ],
+          "to": [
+            "右支负载增加",
+            "到达沿错开"
+          ],
+          "showsWhy": "把路径长度差与到达时间差分开",
+          "modelRef": "js/model.mjs"
+        },
+        {
+          "id": "lab",
+          "op": "transform",
+          "target": "布局变更评审的移交",
+          "start": 0.5,
+          "end": 0.9,
+          "from": "四点讲解",
+          "to": "八点变更与两项硬约束",
+          "showsWhy": "把几何量变成跨版本的工程选择",
+          "modelRef": "js/model.mjs"
+        }
+      ],
+      "interaction": {
+        "type": "none"
+      }
+    }
+  ],
+  "evidence": {
+    "modelChecks": [
+      "evidence/v3.2/model.json"
+    ],
+    "browser": [
+      "evidence/v3.2/browser.json"
+    ],
+    "qualityReview": "evidence/v3.2/REVIEW.md"
+  },
+  "practice": {
+    "source": "js/practice.mjs",
+    "position": "实验之后",
+    "checks": [
+      "不等组均值与根边",
+      "达到上限与超过上限",
+      "到达时间之差与偏斜"
+    ]
+  }
+}

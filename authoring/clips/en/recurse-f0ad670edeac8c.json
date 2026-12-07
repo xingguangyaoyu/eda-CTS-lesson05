@@ -1,0 +1,560 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1375000,
+    "duration": 3625000,
+    "text": "Split"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 5125000,
+    "duration": 3625000,
+    "text": "again"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 8875000,
+    "duration": 4875000,
+    "text": "inside"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 13875000,
+    "duration": 2500000,
+    "text": "each"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 16500000,
+    "duration": 3750000,
+    "text": "group"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 22875000,
+    "duration": 2000000,
+    "text": "this"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 25000000,
+    "duration": 2875000,
+    "text": "time"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 28000000,
+    "duration": 1500000,
+    "text": "by"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 29625000,
+    "duration": 3500000,
+    "text": "y"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 33250000,
+    "duration": 3625000,
+    "text": "Start"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 37000000,
+    "duration": 1000000,
+    "text": "on"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 38125000,
+    "duration": 750000,
+    "text": "the"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 39000000,
+    "duration": 5000000,
+    "text": "left"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 47750000,
+    "duration": 2625000,
+    "text": "A"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 50500000,
+    "duration": 1375000,
+    "text": "and"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 52000000,
+    "duration": 1750000,
+    "text": "B"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 53875000,
+    "duration": 2750000,
+    "text": "each"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 56750000,
+    "duration": 1750000,
+    "text": "end"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 58625000,
+    "duration": 1250000,
+    "text": "up"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 60000000,
+    "duration": 4375000,
+    "text": "alone"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 67250000,
+    "duration": 1625000,
+    "text": "so"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 69000000,
+    "duration": 3125000,
+    "text": "each"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 72250000,
+    "duration": 3000000,
+    "text": "sink"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 75375000,
+    "duration": 1000000,
+    "text": "is"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 76500000,
+    "duration": 1625000,
+    "text": "its"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 78250000,
+    "duration": 1875000,
+    "text": "own"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 80250000,
+    "duration": 4125000,
+    "text": "mean"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 88125000,
+    "duration": 1375000,
+    "text": "The"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 89625000,
+    "duration": 2875000,
+    "text": "new"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 92625000,
+    "duration": 4000000,
+    "text": "edges"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 96750000,
+    "duration": 3875000,
+    "text": "measure"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 100750000,
+    "duration": 3375000,
+    "text": "three"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 104250000,
+    "duration": 5000000,
+    "text": "each"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 113250000,
+    "duration": 1250000,
+    "text": "On"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 114625000,
+    "duration": 1000000,
+    "text": "the"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 115750000,
+    "duration": 4125000,
+    "text": "right"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 120000000,
+    "duration": 1250000,
+    "text": "we"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 121375000,
+    "duration": 3125000,
+    "text": "use"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 124625000,
+    "duration": 1750000,
+    "text": "that"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 126500000,
+    "duration": 4000000,
+    "text": "group’s"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 130625000,
+    "duration": 1875000,
+    "text": "y"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 132625000,
+    "duration": 9250000,
+    "text": "coordinates"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 145875000,
+    "duration": 2875000,
+    "text": "Those"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 148875000,
+    "duration": 3625000,
+    "text": "sinks"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 152625000,
+    "duration": 625000,
+    "text": "are"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 153375000,
+    "duration": 3875000,
+    "text": "farther"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 157375000,
+    "duration": 4875000,
+    "text": "apart"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 165125000,
+    "duration": 1375000,
+    "text": "so"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 166625000,
+    "duration": 1250000,
+    "text": "the"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 168000000,
+    "duration": 2375000,
+    "text": "two"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 170500000,
+    "duration": 2125000,
+    "text": "new"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 172750000,
+    "duration": 3250000,
+    "text": "edges"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 176125000,
+    "duration": 3500000,
+    "text": "measure"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 179750000,
+    "duration": 3250000,
+    "text": "six"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 183125000,
+    "duration": 4500000,
+    "text": "each"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 191375000,
+    "duration": 2875000,
+    "text": "Every"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 194375000,
+    "duration": 3125000,
+    "text": "group"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 197625000,
+    "duration": 1250000,
+    "text": "is"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 199000000,
+    "duration": 3125000,
+    "text": "down"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 202250000,
+    "duration": 1125000,
+    "text": "to"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 203500000,
+    "duration": 2625000,
+    "text": "one"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 206250000,
+    "duration": 4375000,
+    "text": "sink"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 210750000,
+    "duration": 1375000,
+    "text": "and"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 212250000,
+    "duration": 5750000,
+    "text": "recursion"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 218125000,
+    "duration": 6125000,
+    "text": "stops"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 227875000,
+    "duration": 3500000,
+    "text": "Both"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 231500000,
+    "duration": 3500000,
+    "text": "root"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 235125000,
+    "duration": 3875000,
+    "text": "edges"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 239125000,
+    "duration": 3375000,
+    "text": "measure"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 242625000,
+    "duration": 6000000,
+    "text": "six"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 252500000,
+    "duration": 2375000,
+    "text": "Now"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 255000000,
+    "duration": 2625000,
+    "text": "think"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 257750000,
+    "duration": 3125000,
+    "text": "about"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 261000000,
+    "duration": 875000,
+    "text": "the"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 262000000,
+    "duration": 2625000,
+    "text": "full"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 264750000,
+    "duration": 6125000,
+    "text": "paths"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 274750000,
+    "duration": 2250000,
+    "text": "From"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 277125000,
+    "duration": 1000000,
+    "text": "the"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 278250000,
+    "duration": 3875000,
+    "text": "root"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 282250000,
+    "duration": 1750000,
+    "text": "all"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 284125000,
+    "duration": 875000,
+    "text": "the"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 285125000,
+    "duration": 2375000,
+    "text": "way"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 287625000,
+    "duration": 2125000,
+    "text": "to"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 289875000,
+    "duration": 2375000,
+    "text": "A"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 292375000,
+    "duration": 1125000,
+    "text": "and"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 293625000,
+    "duration": 1125000,
+    "text": "to"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 294875000,
+    "duration": 3625000,
+    "text": "D"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 301500000,
+    "duration": 875000,
+    "text": "do"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 302500000,
+    "duration": 875000,
+    "text": "you"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 303500000,
+    "duration": 2500000,
+    "text": "walk"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 306125000,
+    "duration": 875000,
+    "text": "the"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 307125000,
+    "duration": 2500000,
+    "text": "same"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 309750000,
+    "duration": 7000000,
+    "text": "distance"
+  }
+]

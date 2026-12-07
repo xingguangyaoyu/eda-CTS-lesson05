@@ -1,0 +1,62 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1250000,
+    "duration": 2750000,
+    "text": "Read"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 4125000,
+    "duration": 2250000,
+    "text": "them"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 6500000,
+    "duration": 1875000,
+    "text": "from"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 8500000,
+    "duration": 2625000,
+    "text": "left"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 11250000,
+    "duration": 1000000,
+    "text": "to"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 12375000,
+    "duration": 4125000,
+    "text": "right"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 19875000,
+    "duration": 2875000,
+    "text": "A"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 25000000,
+    "duration": 3375000,
+    "text": "B"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 30750000,
+    "duration": 4000000,
+    "text": "C"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 37000000,
+    "duration": 3875000,
+    "text": "D"
+  }
+]

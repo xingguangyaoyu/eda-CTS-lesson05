@@ -1,0 +1,146 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1250000,
+    "duration": 4000000,
+    "text": "Follow"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 5375000,
+    "duration": 1375000,
+    "text": "the"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 6875000,
+    "duration": 3500000,
+    "text": "path"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 10500000,
+    "duration": 1625000,
+    "text": "to"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 12250000,
+    "duration": 3750000,
+    "text": "A"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 19750000,
+    "duration": 1125000,
+    "text": "The"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 21000000,
+    "duration": 4000000,
+    "text": "first"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 25125000,
+    "duration": 3000000,
+    "text": "edge"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 28250000,
+    "duration": 3000000,
+    "text": "adds"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 31375000,
+    "duration": 5750000,
+    "text": "six"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 40875000,
+    "duration": 1375000,
+    "text": "The"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 42375000,
+    "duration": 4750000,
+    "text": "second"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 47250000,
+    "duration": 3250000,
+    "text": "adds"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 50625000,
+    "duration": 4125000,
+    "text": "three"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 57250000,
+    "duration": 1250000,
+    "text": "for"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 58625000,
+    "duration": 625000,
+    "text": "a"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 59375000,
+    "duration": 3625000,
+    "text": "total"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 63125000,
+    "duration": 1000000,
+    "text": "of"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 64250000,
+    "duration": 4500000,
+    "text": "nine"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 72375000,
+    "duration": 1875000,
+    "text": "B"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 74375000,
+    "duration": 2625000,
+    "text": "has"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 77125000,
+    "duration": 1250000,
+    "text": "the"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 78500000,
+    "duration": 3500000,
+    "text": "same"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 82125000,
+    "duration": 5750000,
+    "text": "total"
+  }
+]

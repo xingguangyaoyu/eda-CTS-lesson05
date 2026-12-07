@@ -1,0 +1,56 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1250000,
+    "duration": 3250000,
+    "text": "Now"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 4625000,
+    "duration": 4000000,
+    "text": "average"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 8750000,
+    "duration": 3375000,
+    "text": "x"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 12250000,
+    "duration": 1250000,
+    "text": "and"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 13625000,
+    "duration": 3125000,
+    "text": "y"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 16875000,
+    "duration": 6000000,
+    "text": "separately"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 23000000,
+    "duration": 3250000,
+    "text": "within"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 26375000,
+    "duration": 2500000,
+    "text": "each"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 29000000,
+    "duration": 4500000,
+    "text": "group"
+  }
+]

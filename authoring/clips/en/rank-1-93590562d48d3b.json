@@ -1,0 +1,32 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1125000,
+    "duration": 3250000,
+    "text": "Group"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 4500000,
+    "duration": 6250000,
+    "text": "membership"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 10875000,
+    "duration": 3375000,
+    "text": "comes"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 14375000,
+    "duration": 2000000,
+    "text": "from"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 16500000,
+    "duration": 5000000,
+    "text": "rank"
+  }
+]

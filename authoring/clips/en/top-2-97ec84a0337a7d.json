@@ -1,0 +1,74 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1125000,
+    "duration": 2250000,
+    "text": "Add"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 3500000,
+    "duration": 1125000,
+    "text": "the"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 4750000,
+    "duration": 2250000,
+    "text": "two"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 7125000,
+    "duration": 6000000,
+    "text": "pieces"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 13250000,
+    "duration": 2125000,
+    "text": "and"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 15500000,
+    "duration": 2375000,
+    "text": "each"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 18000000,
+    "duration": 2750000,
+    "text": "root"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 20875000,
+    "duration": 3000000,
+    "text": "edge"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 24000000,
+    "duration": 1750000,
+    "text": "is"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 25875000,
+    "duration": 3125000,
+    "text": "six"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 29125000,
+    "duration": 3625000,
+    "text": "units"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 32875000,
+    "duration": 4000000,
+    "text": "long"
+  }
+]

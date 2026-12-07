@@ -1,0 +1,134 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1000000,
+    "duration": 5125000,
+    "text": "Connect"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 6250000,
+    "duration": 2375000,
+    "text": "each"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 8750000,
+    "duration": 4625000,
+    "text": "branch"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 13500000,
+    "duration": 3625000,
+    "text": "using"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 17250000,
+    "duration": 8000000,
+    "text": "horizontal"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 25375000,
+    "duration": 1500000,
+    "text": "and"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 27000000,
+    "duration": 4625000,
+    "text": "vertical"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 31750000,
+    "duration": 7250000,
+    "text": "segments"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 42625000,
+    "duration": 3250000,
+    "text": "Both"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 46000000,
+    "duration": 6375000,
+    "text": "Manhattan"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 52500000,
+    "duration": 4250000,
+    "text": "lengths"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 56875000,
+    "duration": 750000,
+    "text": "are"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 57750000,
+    "duration": 6125000,
+    "text": "six"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 67625000,
+    "duration": 2375000,
+    "text": "This"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 70125000,
+    "duration": 6250000,
+    "text": "equality"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 76500000,
+    "duration": 5125000,
+    "text": "applies"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 81750000,
+    "duration": 1125000,
+    "text": "to"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 83000000,
+    "duration": 2125000,
+    "text": "this"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 85250000,
+    "duration": 3125000,
+    "text": "pair"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 88500000,
+    "duration": 2125000,
+    "text": "of"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 90750000,
+    "duration": 4375000,
+    "text": "sibling"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 95250000,
+    "duration": 5375000,
+    "text": "edges"
+  }
+]

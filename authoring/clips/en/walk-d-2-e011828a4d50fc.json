@@ -1,0 +1,38 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1125000,
+    "duration": 1125000,
+    "text": "The"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 2375000,
+    "duration": 4000000,
+    "text": "first"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 6500000,
+    "duration": 3125000,
+    "text": "edge"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 9750000,
+    "duration": 3125000,
+    "text": "still"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 13000000,
+    "duration": 2625000,
+    "text": "adds"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 15750000,
+    "duration": 5750000,
+    "text": "six"
+  }
+]

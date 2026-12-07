@@ -1,0 +1,44 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1375000,
+    "duration": 1125000,
+    "text": "The"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 2625000,
+    "duration": 5125000,
+    "text": "median"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 7875000,
+    "duration": 3500000,
+    "text": "tells"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 11500000,
+    "duration": 2000000,
+    "text": "us"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 13625000,
+    "duration": 1250000,
+    "text": "who"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 15000000,
+    "duration": 2875000,
+    "text": "goes"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 18000000,
+    "duration": 5625000,
+    "text": "together"
+  }
+]

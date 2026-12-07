@@ -1,0 +1,44 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1375000,
+    "duration": 1250000,
+    "text": "The"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 2750000,
+    "duration": 4125000,
+    "text": "path"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 7000000,
+    "duration": 1000000,
+    "text": "to"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 8125000,
+    "duration": 1750000,
+    "text": "B"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 10000000,
+    "duration": 4250000,
+    "text": "also"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 14375000,
+    "duration": 5000000,
+    "text": "totals"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 19500000,
+    "duration": 4625000,
+    "text": "nine"
+  }
+]

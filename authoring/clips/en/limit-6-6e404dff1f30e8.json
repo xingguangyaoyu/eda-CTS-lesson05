@@ -1,0 +1,56 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1250000,
+    "duration": 2875000,
+    "text": "Real"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 4250000,
+    "duration": 3875000,
+    "text": "delay"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 8250000,
+    "duration": 5875000,
+    "text": "estimates"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 14250000,
+    "duration": 2000000,
+    "text": "need"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 16375000,
+    "duration": 875000,
+    "text": "the"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 17375000,
+    "duration": 5250000,
+    "text": "loads"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 25125000,
+    "duration": 5625000,
+    "text": "wiring"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 32375000,
+    "duration": 1375000,
+    "text": "and"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 33875000,
+    "duration": 6250000,
+    "text": "buffers"
+  }
+]

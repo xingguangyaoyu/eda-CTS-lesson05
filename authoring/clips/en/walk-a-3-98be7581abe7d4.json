@@ -1,0 +1,56 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1375000,
+    "duration": 1125000,
+    "text": "The"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 2625000,
+    "duration": 4500000,
+    "text": "second"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 7250000,
+    "duration": 3125000,
+    "text": "adds"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 10500000,
+    "duration": 4000000,
+    "text": "three"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 17125000,
+    "duration": 1250000,
+    "text": "so"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 18500000,
+    "duration": 1125000,
+    "text": "the"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 19750000,
+    "duration": 4125000,
+    "text": "total"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 24000000,
+    "duration": 1250000,
+    "text": "is"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 25375000,
+    "duration": 4625000,
+    "text": "nine"
+  }
+]

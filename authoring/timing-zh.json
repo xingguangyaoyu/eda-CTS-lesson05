@@ -1,0 +1,1007 @@
+{
+  "voice": "zh-CN-XiaoyiNeural",
+  "rate": "+0%",
+  "duration": 192.516,
+  "audioSha256": "d6135ba2f549511b0d41621d907157fd669ac0ba183d8721fb88cf255e43c318",
+  "scenes": [
+    {
+      "key": "problem",
+      "chapter": 1,
+      "title": "从布局到树",
+      "start": 0.0,
+      "cues": {
+        "placement": {
+          "start": 0.6375,
+          "end": 6.5375,
+          "marks": {
+            "question": 5.6875
+          }
+        },
+        "job": {
+          "start": 7.1,
+          "end": 17.95,
+          "marks": {
+            "split": 10.875,
+            "mean": 13.2875,
+            "repeat": 17.05
+          }
+        }
+      },
+      "params": {
+        "allowTrial": true
+      },
+      "end": 19.226
+    },
+    {
+      "key": "median",
+      "chapter": 2,
+      "title": "按秩切分",
+      "start": 19.226,
+      "cues": {
+        "project": {
+          "start": 21.851,
+          "end": 26.076,
+          "marks": {}
+        },
+        "cut": {
+          "start": 29.351,
+          "end": 41.2385,
+          "marks": {
+            "height": 39.6135
+          }
+        },
+        "rank": {
+          "start": 43.4135,
+          "end": 55.338499999999996,
+          "marks": {
+            "tie": 45.4885,
+            "order": 52.650999999999996
+          }
+        }
+      },
+      "params": {
+        "allowTrial": true
+      },
+      "end": 56.62
+    },
+    {
+      "key": "mean",
+      "chapter": 3,
+      "title": "从组均值连枝",
+      "start": 56.62,
+      "cues": {
+        "means": {
+          "start": 58.707499999999996,
+          "end": 68.9075,
+          "marks": {
+            "left": 60.2825,
+            "right": 63.332499999999996,
+            "root": 67.4575
+          }
+        },
+        "midpoint": {
+          "start": 71.7325,
+          "end": 78.9325,
+          "marks": {}
+        },
+        "top": {
+          "start": 81.1075,
+          "end": 88.37,
+          "marks": {
+            "horizontal": 81.1075,
+            "vertical": 83.045,
+            "total": 87.7325
+          }
+        }
+      },
+      "params": {
+        "allowTrial": true
+      },
+      "end": 89.646
+    },
+    {
+      "key": "recurse",
+      "chapter": 4,
+      "title": "换轴递归",
+      "start": 89.646,
+      "cues": {
+        "rec-left": {
+          "start": 89.746,
+          "end": 110.946,
+          "marks": {
+            "repeat": 92.8585,
+            "switch": 97.696,
+            "cut": 104.5085,
+            "length": 110.3335
+          }
+        },
+        "rec-right": {
+          "start": 111.5085,
+          "end": 120.04599999999999,
+          "marks": {
+            "cut": 111.5085,
+            "length": 116.05850000000001
+          }
+        },
+        "predict": {
+          "start": 126.18350000000001,
+          "end": 127.92099999999999,
+          "marks": {}
+        }
+      },
+      "params": {
+        "allowTrial": true
+      },
+      "question": {
+        "prompt": "从 R 到 A 和到 D 的路径一样长吗？",
+        "choices": [
+          "一样长",
+          "到 D 更长"
+        ],
+        "answer": 1,
+        "replies": [
+          "第一段相同，第二段分别是 3 和 6。到 D 多走 3。",
+          "对。两条路径第一段都是 6，而 D 的第二段多 3。"
+        ]
+      },
+      "end": 129.2
+    },
+    {
+      "key": "measure",
+      "chapter": 5,
+      "title": "沿路径记账",
+      "start": 129.2,
+      "cues": {
+        "walk-a": {
+          "start": 130.9375,
+          "end": 137.1,
+          "marks": {
+            "first": 132.0375,
+            "second": 133.1625,
+            "total": 134.67499999999998
+          }
+        },
+        "walk-d": {
+          "start": 138.73749999999998,
+          "end": 145.46249999999998,
+          "marks": {
+            "first": 139.7,
+            "second": 140.98749999999998,
+            "total": 142.7875
+          }
+        },
+        "spread": {
+          "start": 146.02499999999998,
+          "end": 160.6375,
+          "marks": {}
+        }
+      },
+      "params": {
+        "allowTrial": true
+      },
+      "end": 161.914
+    },
+    {
+      "key": "scope",
+      "chapter": 6,
+      "title": "从长度到时序",
+      "start": 161.914,
+      "cues": {
+        "limit": {
+          "start": 164.26399999999998,
+          "end": 181.314,
+          "marks": {
+            "wires": 167.51399999999998,
+            "load": 169.8515,
+            "launch": 171.214,
+            "late": 175.164
+          }
+        },
+        "lab": {
+          "start": 183.464,
+          "end": 191.2265,
+          "marks": {}
+        }
+      },
+      "params": {
+        "allowTrial": true
+      },
+      "end": 192.516
+    }
+  ],
+  "utterances": [
+    {
+      "id": "placement",
+      "speech": "布局上这四个点都在等时钟。时钟从一个根出发，哪些点该共走一段路？",
+      "cue": "这四个点",
+      "speechStart": 0.1,
+      "speechEnd": 6.5375,
+      "anchor": 0.6375,
+      "marks": {
+        "question": 5.6875
+      },
+      "parts": [
+        {
+          "clip": "authoring/clips/zh/problem-4c8eb83a5401f6.mp3",
+          "sha256": "c374546c59d955fba8ef730d6fbc97550531405ea2a4de0e637fc7313eb50028",
+          "clipStart": 0.0,
+          "clipEnd": 18.816,
+          "wordTimeBase": 0.0,
+          "speechStart": 0.1,
+          "speechEnd": 2.3375,
+          "wordEnd": 2.3375,
+          "wordBoundaries": 8
+        },
+        {
+          "clip": "authoring/clips/zh/problem-4c8eb83a5401f6.mp3",
+          "sha256": "c374546c59d955fba8ef730d6fbc97550531405ea2a4de0e637fc7313eb50028",
+          "clipStart": 0.0,
+          "clipEnd": 18.816,
+          "wordTimeBase": 0.0,
+          "speechStart": 2.9,
+          "speechEnd": 6.5375,
+          "wordEnd": 6.5375,
+          "wordBoundaries": 12
+        }
+      ],
+      "wordBoundaries": 20
+    },
+    {
+      "id": "job",
+      "speech": "均值中位数法，简称 MMM。先用中位数把接收点分组，再用均值给每一组找分支点。然后在各组里重复这两步。",
+      "cue": "均值中位数法",
+      "speechStart": 7.1,
+      "speechEnd": 17.95,
+      "anchor": 7.1,
+      "marks": {
+        "split": 10.875,
+        "mean": 13.2875,
+        "repeat": 17.05
+      },
+      "parts": [
+        {
+          "clip": "authoring/clips/zh/problem-4c8eb83a5401f6.mp3",
+          "sha256": "c374546c59d955fba8ef730d6fbc97550531405ea2a4de0e637fc7313eb50028",
+          "clipStart": 0.0,
+          "clipEnd": 18.816,
+          "wordTimeBase": 0.0,
+          "speechStart": 7.1,
+          "speechEnd": 9.825,
+          "wordEnd": 9.825,
+          "wordBoundaries": 5
+        },
+        {
+          "clip": "authoring/clips/zh/problem-4c8eb83a5401f6.mp3",
+          "sha256": "c374546c59d955fba8ef730d6fbc97550531405ea2a4de0e637fc7313eb50028",
+          "clipStart": 0.0,
+          "clipEnd": 18.816,
+          "wordTimeBase": 0.0,
+          "speechStart": 10.3875,
+          "speechEnd": 15.25,
+          "wordEnd": 15.25,
+          "wordBoundaries": 17
+        },
+        {
+          "clip": "authoring/clips/zh/problem-4c8eb83a5401f6.mp3",
+          "sha256": "c374546c59d955fba8ef730d6fbc97550531405ea2a4de0e637fc7313eb50028",
+          "clipStart": 0.0,
+          "clipEnd": 18.816,
+          "wordTimeBase": 0.0,
+          "speechStart": 15.8125,
+          "speechEnd": 17.95,
+          "wordEnd": 17.95,
+          "wordBoundaries": 9
+        }
+      ],
+      "wordBoundaries": 31
+    },
+    {
+      "id": "project",
+      "speech": "先沿横坐标排。四个点投到横轴上，排出来就是 A、B、C、D。",
+      "cue": "投到横轴",
+      "speechStart": 19.326,
+      "speechEnd": 26.076,
+      "anchor": 21.851,
+      "marks": {},
+      "parts": [
+        {
+          "clip": "authoring/clips/zh/median-5b3dd8b5d31c2f.mp3",
+          "sha256": "6db0d0228a0cd2d2814906ba063a8454c45172b78381b1f3ed71ceb658ad77cc",
+          "clipStart": 19.226,
+          "clipEnd": 56.21,
+          "wordTimeBase": 19.226,
+          "speechStart": 19.326,
+          "speechEnd": 20.7135,
+          "wordEnd": 20.7135,
+          "wordBoundaries": 3
+        },
+        {
+          "clip": "authoring/clips/zh/median-5b3dd8b5d31c2f.mp3",
+          "sha256": "6db0d0228a0cd2d2814906ba063a8454c45172b78381b1f3ed71ceb658ad77cc",
+          "clipStart": 19.226,
+          "clipEnd": 56.21,
+          "wordTimeBase": 19.226,
+          "speechStart": 21.276,
+          "speechEnd": 26.076,
+          "wordEnd": 26.076,
+          "wordBoundaries": 12
+        }
+      ],
+      "wordBoundaries": 15
+    },
+    {
+      "id": "cut",
+      "speech": "从中间两个名次之间切开，就是中位数切分。图上的间隙在四和十之间，切线画在七。每边两个点，后面各切一次就到叶子；每层都对半分，整棵树就能尽量浅。",
+      "cue": "中位数切分",
+      "speechStart": 26.6385,
+      "speechEnd": 41.2385,
+      "anchor": 29.351,
+      "marks": {
+        "height": 39.6135
+      },
+      "parts": [
+        {
+          "clip": "authoring/clips/zh/median-5b3dd8b5d31c2f.mp3",
+          "sha256": "6db0d0228a0cd2d2814906ba063a8454c45172b78381b1f3ed71ceb658ad77cc",
+          "clipStart": 19.226,
+          "clipEnd": 56.21,
+          "wordTimeBase": 19.226,
+          "speechStart": 26.6385,
+          "speechEnd": 30.326,
+          "wordEnd": 30.326,
+          "wordBoundaries": 10
+        },
+        {
+          "clip": "authoring/clips/zh/median-5b3dd8b5d31c2f.mp3",
+          "sha256": "6db0d0228a0cd2d2814906ba063a8454c45172b78381b1f3ed71ceb658ad77cc",
+          "clipStart": 19.226,
+          "clipEnd": 56.21,
+          "wordTimeBase": 19.226,
+          "speechStart": 30.8885,
+          "speechEnd": 34.551,
+          "wordEnd": 34.551,
+          "wordBoundaries": 12
+        },
+        {
+          "clip": "authoring/clips/zh/median-5b3dd8b5d31c2f.mp3",
+          "sha256": "6db0d0228a0cd2d2814906ba063a8454c45172b78381b1f3ed71ceb658ad77cc",
+          "clipStart": 19.226,
+          "clipEnd": 56.21,
+          "wordTimeBase": 19.226,
+          "speechStart": 35.1135,
+          "speechEnd": 41.2385,
+          "wordEnd": 41.2385,
+          "wordBoundaries": 22
+        }
+      ],
+      "wordBoundaries": 44
+    },
+    {
+      "id": "rank",
+      "speech": "真正决定分组的是排序名次。要是两个横坐标并列，就比纵坐标。看这个临时例子，C 比 B 低，所以同横坐标时，C 排在 B 前面，刚好分到两组。",
+      "cue": "排序名次",
+      "speechStart": 41.801,
+      "speechEnd": 55.338499999999996,
+      "anchor": 43.4135,
+      "marks": {
+        "tie": 45.4885,
+        "order": 52.650999999999996
+      },
+      "parts": [
+        {
+          "clip": "authoring/clips/zh/median-5b3dd8b5d31c2f.mp3",
+          "sha256": "6db0d0228a0cd2d2814906ba063a8454c45172b78381b1f3ed71ceb658ad77cc",
+          "clipStart": 19.226,
+          "clipEnd": 56.21,
+          "wordTimeBase": 19.226,
+          "speechStart": 41.801,
+          "speechEnd": 44.301,
+          "wordEnd": 44.301,
+          "wordBoundaries": 7
+        },
+        {
+          "clip": "authoring/clips/zh/median-5b3dd8b5d31c2f.mp3",
+          "sha256": "6db0d0228a0cd2d2814906ba063a8454c45172b78381b1f3ed71ceb658ad77cc",
+          "clipStart": 19.226,
+          "clipEnd": 56.21,
+          "wordTimeBase": 19.226,
+          "speechStart": 44.8635,
+          "speechEnd": 47.5635,
+          "wordEnd": 47.5635,
+          "wordBoundaries": 8
+        },
+        {
+          "clip": "authoring/clips/zh/median-5b3dd8b5d31c2f.mp3",
+          "sha256": "6db0d0228a0cd2d2814906ba063a8454c45172b78381b1f3ed71ceb658ad77cc",
+          "clipStart": 19.226,
+          "clipEnd": 56.21,
+          "wordTimeBase": 19.226,
+          "speechStart": 48.126,
+          "speechEnd": 55.338499999999996,
+          "wordEnd": 55.338499999999996,
+          "wordBoundaries": 22
+        }
+      ],
+      "wordBoundaries": 37
+    },
+    {
+      "id": "means",
+      "speech": "分好组以后，两个坐标分别求平均。左组均值在坐标三、四。右组在坐标十三、六。全体一起平均，根在坐标八、五。",
+      "cue": "分别求平均",
+      "speechStart": 56.72,
+      "speechEnd": 68.9075,
+      "anchor": 58.707499999999996,
+      "marks": {
+        "left": 60.2825,
+        "right": 63.332499999999996,
+        "root": 67.4575
+      },
+      "parts": [
+        {
+          "clip": "authoring/clips/zh/mean-81ca4f25ee3d63.mp3",
+          "sha256": "afb1c6c8c786c1dca1c46351964254fac6881afdc2ea0d6eb35150c374445c7e",
+          "clipStart": 56.62,
+          "clipEnd": 89.23599999999999,
+          "wordTimeBase": 56.62,
+          "speechStart": 56.72,
+          "speechEnd": 59.72,
+          "wordEnd": 59.72,
+          "wordBoundaries": 9
+        },
+        {
+          "clip": "authoring/clips/zh/mean-81ca4f25ee3d63.mp3",
+          "sha256": "afb1c6c8c786c1dca1c46351964254fac6881afdc2ea0d6eb35150c374445c7e",
+          "clipStart": 56.62,
+          "clipEnd": 89.23599999999999,
+          "wordTimeBase": 56.62,
+          "speechStart": 60.2825,
+          "speechEnd": 62.769999999999996,
+          "wordEnd": 62.769999999999996,
+          "wordBoundaries": 7
+        },
+        {
+          "clip": "authoring/clips/zh/mean-81ca4f25ee3d63.mp3",
+          "sha256": "afb1c6c8c786c1dca1c46351964254fac6881afdc2ea0d6eb35150c374445c7e",
+          "clipStart": 56.62,
+          "clipEnd": 89.23599999999999,
+          "wordTimeBase": 56.62,
+          "speechStart": 63.332499999999996,
+          "speechEnd": 65.395,
+          "wordEnd": 65.395,
+          "wordBoundaries": 5
+        },
+        {
+          "clip": "authoring/clips/zh/mean-81ca4f25ee3d63.mp3",
+          "sha256": "afb1c6c8c786c1dca1c46351964254fac6881afdc2ea0d6eb35150c374445c7e",
+          "clipStart": 56.62,
+          "clipEnd": 89.23599999999999,
+          "wordTimeBase": 56.62,
+          "speechStart": 65.9575,
+          "speechEnd": 68.9075,
+          "wordEnd": 68.9075,
+          "wordBoundaries": 8
+        }
+      ],
+      "wordBoundaries": 29
+    },
+    {
+      "id": "midpoint",
+      "speech": "为什么根刚好在两个组均值的正中间？因为两组人数相等，权重也就一样。人数不等，根就会偏向人多的那组。",
+      "cue": "正中间",
+      "speechStart": 69.47,
+      "speechEnd": 78.9325,
+      "anchor": 71.7325,
+      "marks": {},
+      "parts": [
+        {
+          "clip": "authoring/clips/zh/mean-81ca4f25ee3d63.mp3",
+          "sha256": "afb1c6c8c786c1dca1c46351964254fac6881afdc2ea0d6eb35150c374445c7e",
+          "clipStart": 56.62,
+          "clipEnd": 89.23599999999999,
+          "wordTimeBase": 56.62,
+          "speechStart": 69.47,
+          "speechEnd": 72.3825,
+          "wordEnd": 72.3825,
+          "wordBoundaries": 10
+        },
+        {
+          "clip": "authoring/clips/zh/mean-81ca4f25ee3d63.mp3",
+          "sha256": "afb1c6c8c786c1dca1c46351964254fac6881afdc2ea0d6eb35150c374445c7e",
+          "clipStart": 56.62,
+          "clipEnd": 89.23599999999999,
+          "wordTimeBase": 56.62,
+          "speechStart": 72.945,
+          "speechEnd": 75.7325,
+          "wordEnd": 75.7325,
+          "wordBoundaries": 9
+        },
+        {
+          "clip": "authoring/clips/zh/mean-81ca4f25ee3d63.mp3",
+          "sha256": "afb1c6c8c786c1dca1c46351964254fac6881afdc2ea0d6eb35150c374445c7e",
+          "clipStart": 56.62,
+          "clipEnd": 89.23599999999999,
+          "wordTimeBase": 56.62,
+          "speechStart": 76.295,
+          "speechEnd": 78.9325,
+          "wordEnd": 78.9325,
+          "wordBoundaries": 11
+        }
+      ],
+      "wordBoundaries": 30
+    },
+    {
+      "id": "top",
+      "speech": "从根向两边走，水平方向各跨五格，竖直方向各跨一格。横竖两段加起来，每条根边都长六。",
+      "cue": "水平方向",
+      "speechStart": 79.495,
+      "speechEnd": 88.37,
+      "anchor": 81.1075,
+      "marks": {
+        "horizontal": 81.1075,
+        "vertical": 83.045,
+        "total": 87.7325
+      },
+      "parts": [
+        {
+          "clip": "authoring/clips/zh/mean-81ca4f25ee3d63.mp3",
+          "sha256": "afb1c6c8c786c1dca1c46351964254fac6881afdc2ea0d6eb35150c374445c7e",
+          "clipStart": 56.62,
+          "clipEnd": 89.23599999999999,
+          "wordTimeBase": 56.62,
+          "speechStart": 79.495,
+          "speechEnd": 84.745,
+          "wordEnd": 84.745,
+          "wordBoundaries": 14
+        },
+        {
+          "clip": "authoring/clips/zh/mean-81ca4f25ee3d63.mp3",
+          "sha256": "afb1c6c8c786c1dca1c46351964254fac6881afdc2ea0d6eb35150c374445c7e",
+          "clipStart": 56.62,
+          "clipEnd": 89.23599999999999,
+          "wordTimeBase": 56.62,
+          "speechStart": 85.3075,
+          "speechEnd": 88.37,
+          "wordEnd": 88.37,
+          "wordBoundaries": 11
+        }
+      ],
+      "wordBoundaries": 25
+    },
+    {
+      "id": "rec-left",
+      "speech": "第一刀已经分开左右。想象下一层还按横坐标切，窄条里的点可能仍然上下离得很远。改按纵坐标切，就能先把上下隔开。横纵轮换是在两个方向轮流收缩。左组先按纵坐标分开，剩下单点就用它自己的坐标。两条新边各长三。",
+      "cue": "第一刀",
+      "speechStart": 89.746,
+      "speechEnd": 110.946,
+      "anchor": 89.746,
+      "marks": {
+        "repeat": 92.8585,
+        "switch": 97.696,
+        "cut": 104.5085,
+        "length": 110.3335
+      },
+      "parts": [
+        {
+          "clip": "authoring/clips/zh/recurse-93d64e96652d8a.mp3",
+          "sha256": "f63e598caad5d6cc4f0a4f4d28291377b16476a2e627b134dbd9aa39935bd78a",
+          "clipStart": 89.646,
+          "clipEnd": 128.79,
+          "wordTimeBase": 89.646,
+          "speechStart": 89.746,
+          "speechEnd": 91.271,
+          "wordEnd": 91.271,
+          "wordBoundaries": 5
+        },
+        {
+          "clip": "authoring/clips/zh/recurse-93d64e96652d8a.mp3",
+          "sha256": "f63e598caad5d6cc4f0a4f4d28291377b16476a2e627b134dbd9aa39935bd78a",
+          "clipStart": 89.646,
+          "clipEnd": 128.79,
+          "wordTimeBase": 89.646,
+          "speechStart": 91.8335,
+          "speechEnd": 97.1335,
+          "wordEnd": 97.1335,
+          "wordBoundaries": 20
+        },
+        {
+          "clip": "authoring/clips/zh/recurse-93d64e96652d8a.mp3",
+          "sha256": "f63e598caad5d6cc4f0a4f4d28291377b16476a2e627b134dbd9aa39935bd78a",
+          "clipStart": 89.646,
+          "clipEnd": 128.79,
+          "wordTimeBase": 89.646,
+          "speechStart": 97.696,
+          "speechEnd": 100.496,
+          "wordEnd": 100.496,
+          "wordBoundaries": 9
+        },
+        {
+          "clip": "authoring/clips/zh/recurse-93d64e96652d8a.mp3",
+          "sha256": "f63e598caad5d6cc4f0a4f4d28291377b16476a2e627b134dbd9aa39935bd78a",
+          "clipStart": 89.646,
+          "clipEnd": 128.79,
+          "wordTimeBase": 89.646,
+          "speechStart": 101.0585,
+          "speechEnd": 103.946,
+          "wordEnd": 103.946,
+          "wordBoundaries": 8
+        },
+        {
+          "clip": "authoring/clips/zh/recurse-93d64e96652d8a.mp3",
+          "sha256": "f63e598caad5d6cc4f0a4f4d28291377b16476a2e627b134dbd9aa39935bd78a",
+          "clipStart": 89.646,
+          "clipEnd": 128.79,
+          "wordTimeBase": 89.646,
+          "speechStart": 104.5085,
+          "speechEnd": 108.8835,
+          "wordEnd": 108.8835,
+          "wordBoundaries": 14
+        },
+        {
+          "clip": "authoring/clips/zh/recurse-93d64e96652d8a.mp3",
+          "sha256": "f63e598caad5d6cc4f0a4f4d28291377b16476a2e627b134dbd9aa39935bd78a",
+          "clipStart": 89.646,
+          "clipEnd": 128.79,
+          "wordTimeBase": 89.646,
+          "speechStart": 109.446,
+          "speechEnd": 110.946,
+          "wordEnd": 110.946,
+          "wordBoundaries": 6
+        }
+      ],
+      "wordBoundaries": 62
+    },
+    {
+      "id": "rec-right",
+      "speech": "右组也看自己的纵坐标。它的两个点隔得更远，新边各长六。所有组都只剩一个点，递归就到这儿。",
+      "cue": "右组也看",
+      "speechStart": 111.5085,
+      "speechEnd": 120.04599999999999,
+      "anchor": 111.5085,
+      "marks": {
+        "cut": 111.5085,
+        "length": 116.05850000000001
+      },
+      "parts": [
+        {
+          "clip": "authoring/clips/zh/recurse-93d64e96652d8a.mp3",
+          "sha256": "f63e598caad5d6cc4f0a4f4d28291377b16476a2e627b134dbd9aa39935bd78a",
+          "clipStart": 89.646,
+          "clipEnd": 128.79,
+          "wordTimeBase": 89.646,
+          "speechStart": 111.5085,
+          "speechEnd": 113.30850000000001,
+          "wordEnd": 113.30850000000001,
+          "wordBoundaries": 6
+        },
+        {
+          "clip": "authoring/clips/zh/recurse-93d64e96652d8a.mp3",
+          "sha256": "f63e598caad5d6cc4f0a4f4d28291377b16476a2e627b134dbd9aa39935bd78a",
+          "clipStart": 89.646,
+          "clipEnd": 128.79,
+          "wordTimeBase": 89.646,
+          "speechStart": 113.87100000000001,
+          "speechEnd": 116.7085,
+          "wordEnd": 116.7085,
+          "wordBoundaries": 13
+        },
+        {
+          "clip": "authoring/clips/zh/recurse-93d64e96652d8a.mp3",
+          "sha256": "f63e598caad5d6cc4f0a4f4d28291377b16476a2e627b134dbd9aa39935bd78a",
+          "clipStart": 89.646,
+          "clipEnd": 128.79,
+          "wordTimeBase": 89.646,
+          "speechStart": 117.271,
+          "speechEnd": 120.04599999999999,
+          "wordEnd": 120.04599999999999,
+          "wordBoundaries": 12
+        }
+      ],
+      "wordBoundaries": 31
+    },
+    {
+      "id": "predict",
+      "speech": "先停一下。两条根边都是六。从根一路走到 A 和 D，完整路径会一样长吗？",
+      "cue": "完整路径",
+      "speechStart": 120.60849999999999,
+      "speechEnd": 127.92099999999999,
+      "anchor": 126.18350000000001,
+      "marks": {},
+      "parts": [
+        {
+          "clip": "authoring/clips/zh/recurse-93d64e96652d8a.mp3",
+          "sha256": "f63e598caad5d6cc4f0a4f4d28291377b16476a2e627b134dbd9aa39935bd78a",
+          "clipStart": 89.646,
+          "clipEnd": 128.79,
+          "wordTimeBase": 89.646,
+          "speechStart": 120.60849999999999,
+          "speechEnd": 121.42099999999999,
+          "wordEnd": 121.42099999999999,
+          "wordBoundaries": 3
+        },
+        {
+          "clip": "authoring/clips/zh/recurse-93d64e96652d8a.mp3",
+          "sha256": "f63e598caad5d6cc4f0a4f4d28291377b16476a2e627b134dbd9aa39935bd78a",
+          "clipStart": 89.646,
+          "clipEnd": 128.79,
+          "wordTimeBase": 89.646,
+          "speechStart": 121.98349999999999,
+          "speechEnd": 123.43350000000001,
+          "wordEnd": 123.43350000000001,
+          "wordBoundaries": 7
+        },
+        {
+          "clip": "authoring/clips/zh/recurse-93d64e96652d8a.mp3",
+          "sha256": "f63e598caad5d6cc4f0a4f4d28291377b16476a2e627b134dbd9aa39935bd78a",
+          "clipStart": 89.646,
+          "clipEnd": 128.79,
+          "wordTimeBase": 89.646,
+          "speechStart": 123.99600000000001,
+          "speechEnd": 127.92099999999999,
+          "wordEnd": 127.92099999999999,
+          "wordBoundaries": 14
+        }
+      ],
+      "wordBoundaries": 24
+    },
+    {
+      "id": "walk-a",
+      "speech": "先跟着蓝线，从根走到 A。第一段长六，第二段长三，所以一共九。B 的路径也是九。",
+      "cue": "走到 A",
+      "speechStart": 129.29999999999998,
+      "speechEnd": 137.1,
+      "anchor": 130.9375,
+      "marks": {
+        "first": 132.0375,
+        "second": 133.1625,
+        "total": 134.67499999999998
+      },
+      "parts": [
+        {
+          "clip": "authoring/clips/zh/measure-9701c87bfb7020.mp3",
+          "sha256": "190804ed54fd98f6be42e3c2e99eb1768e575eb1df98b16f3f64f8e33802ac5f",
+          "clipStart": 129.2,
+          "clipEnd": 161.504,
+          "wordTimeBase": 129.2,
+          "speechStart": 129.29999999999998,
+          "speechEnd": 131.475,
+          "wordEnd": 131.475,
+          "wordBoundaries": 8
+        },
+        {
+          "clip": "authoring/clips/zh/measure-9701c87bfb7020.mp3",
+          "sha256": "190804ed54fd98f6be42e3c2e99eb1768e575eb1df98b16f3f64f8e33802ac5f",
+          "clipStart": 129.2,
+          "clipEnd": 161.504,
+          "wordTimeBase": 129.2,
+          "speechStart": 132.0375,
+          "speechEnd": 135.27499999999998,
+          "wordEnd": 135.27499999999998,
+          "wordBoundaries": 8
+        },
+        {
+          "clip": "authoring/clips/zh/measure-9701c87bfb7020.mp3",
+          "sha256": "190804ed54fd98f6be42e3c2e99eb1768e575eb1df98b16f3f64f8e33802ac5f",
+          "clipStart": 129.2,
+          "clipEnd": 161.504,
+          "wordTimeBase": 129.2,
+          "speechStart": 135.83749999999998,
+          "speechEnd": 137.1,
+          "wordEnd": 137.1,
+          "wordBoundaries": 6
+        }
+      ],
+      "wordBoundaries": 22
+    },
+    {
+      "id": "walk-d",
+      "speech": "再走橙线，到 D。第一段还是六，第二段多加了六，所以一共十二。C 的路径也是十二。",
+      "cue": "到 D",
+      "speechStart": 137.6625,
+      "speechEnd": 145.46249999999998,
+      "anchor": 138.73749999999998,
+      "marks": {
+        "first": 139.7,
+        "second": 140.98749999999998,
+        "total": 142.7875
+      },
+      "parts": [
+        {
+          "clip": "authoring/clips/zh/measure-9701c87bfb7020.mp3",
+          "sha256": "190804ed54fd98f6be42e3c2e99eb1768e575eb1df98b16f3f64f8e33802ac5f",
+          "clipStart": 129.2,
+          "clipEnd": 161.504,
+          "wordTimeBase": 129.2,
+          "speechStart": 137.6625,
+          "speechEnd": 139.1375,
+          "wordEnd": 139.1375,
+          "wordBoundaries": 5
+        },
+        {
+          "clip": "authoring/clips/zh/measure-9701c87bfb7020.mp3",
+          "sha256": "190804ed54fd98f6be42e3c2e99eb1768e575eb1df98b16f3f64f8e33802ac5f",
+          "clipStart": 129.2,
+          "clipEnd": 161.504,
+          "wordTimeBase": 129.2,
+          "speechStart": 139.7,
+          "speechEnd": 143.4375,
+          "wordEnd": 143.4375,
+          "wordBoundaries": 12
+        },
+        {
+          "clip": "authoring/clips/zh/measure-9701c87bfb7020.mp3",
+          "sha256": "190804ed54fd98f6be42e3c2e99eb1768e575eb1df98b16f3f64f8e33802ac5f",
+          "clipStart": 129.2,
+          "clipEnd": 161.504,
+          "wordTimeBase": 129.2,
+          "speechStart": 144.0,
+          "speechEnd": 145.46249999999998,
+          "wordEnd": 145.46249999999998,
+          "wordBoundaries": 6
+        }
+      ],
+      "wordBoundaries": 23
+    },
+    {
+      "id": "spread",
+      "speech": "十二减九，差了三。等人数分组只能让同一个父节点的两条边等长。不同子树里的点可能一边紧、一边松。每层的这些长度一路加下来，根到叶还是会拉开。",
+      "cue": "十二减九",
+      "speechStart": 146.02499999999998,
+      "speechEnd": 160.6375,
+      "anchor": 146.02499999999998,
+      "marks": {},
+      "parts": [
+        {
+          "clip": "authoring/clips/zh/measure-9701c87bfb7020.mp3",
+          "sha256": "190804ed54fd98f6be42e3c2e99eb1768e575eb1df98b16f3f64f8e33802ac5f",
+          "clipStart": 129.2,
+          "clipEnd": 161.504,
+          "wordTimeBase": 129.2,
+          "speechStart": 146.02499999999998,
+          "speechEnd": 147.75,
+          "wordEnd": 147.75,
+          "wordBoundaries": 5
+        },
+        {
+          "clip": "authoring/clips/zh/measure-9701c87bfb7020.mp3",
+          "sha256": "190804ed54fd98f6be42e3c2e99eb1768e575eb1df98b16f3f64f8e33802ac5f",
+          "clipStart": 129.2,
+          "clipEnd": 161.504,
+          "wordTimeBase": 129.2,
+          "speechStart": 148.3125,
+          "speechEnd": 152.125,
+          "wordEnd": 152.125,
+          "wordBoundaries": 14
+        },
+        {
+          "clip": "authoring/clips/zh/measure-9701c87bfb7020.mp3",
+          "sha256": "190804ed54fd98f6be42e3c2e99eb1768e575eb1df98b16f3f64f8e33802ac5f",
+          "clipStart": 129.2,
+          "clipEnd": 161.504,
+          "wordTimeBase": 129.2,
+          "speechStart": 152.6875,
+          "speechEnd": 155.75,
+          "wordEnd": 155.75,
+          "wordBoundaries": 10
+        },
+        {
+          "clip": "authoring/clips/zh/measure-9701c87bfb7020.mp3",
+          "sha256": "190804ed54fd98f6be42e3c2e99eb1768e575eb1df98b16f3f64f8e33802ac5f",
+          "clipStart": 129.2,
+          "clipEnd": 161.504,
+          "wordTimeBase": 129.2,
+          "speechStart": 156.3125,
+          "speechEnd": 160.6375,
+          "wordEnd": 160.6375,
+          "wordBoundaries": 13
+        }
+      ],
+      "wordBoundaries": 42
+    },
+    {
+      "id": "limit",
+      "speech": "刚才量的是路径长度。时钟偏斜要比信号什么时候到。看两条等长导线，下支路挂上更大的负载。输入同时翻转，但用这个示意模型看，下支路的到达沿会晚一些。实际电路要结合负载、布线和缓冲估算延迟。",
+      "cue": "时钟偏斜",
+      "speechStart": 162.01399999999998,
+      "speechEnd": 181.314,
+      "anchor": 164.26399999999998,
+      "marks": {
+        "wires": 167.51399999999998,
+        "load": 169.8515,
+        "launch": 171.214,
+        "late": 175.164
+      },
+      "parts": [
+        {
+          "clip": "authoring/clips/zh/scope-1d4d8c617b1c72.mp3",
+          "sha256": "14cd2ca0feedaab5bb2776ab6588d750b14c2385941c6428bc0f4941cd727033",
+          "clipStart": 161.914,
+          "clipEnd": 192.106,
+          "wordTimeBase": 161.914,
+          "speechStart": 162.01399999999998,
+          "speechEnd": 163.70149999999998,
+          "wordEnd": 163.70149999999998,
+          "wordBoundaries": 6
+        },
+        {
+          "clip": "authoring/clips/zh/scope-1d4d8c617b1c72.mp3",
+          "sha256": "14cd2ca0feedaab5bb2776ab6588d750b14c2385941c6428bc0f4941cd727033",
+          "clipStart": 161.914,
+          "clipEnd": 192.106,
+          "wordTimeBase": 161.914,
+          "speechStart": 164.26399999999998,
+          "speechEnd": 166.7515,
+          "wordEnd": 166.7515,
+          "wordBoundaries": 7
+        },
+        {
+          "clip": "authoring/clips/zh/scope-1d4d8c617b1c72.mp3",
+          "sha256": "14cd2ca0feedaab5bb2776ab6588d750b14c2385941c6428bc0f4941cd727033",
+          "clipStart": 161.914,
+          "clipEnd": 192.106,
+          "wordTimeBase": 161.914,
+          "speechStart": 167.314,
+          "speechEnd": 170.6515,
+          "wordEnd": 170.6515,
+          "wordBoundaries": 12
+        },
+        {
+          "clip": "authoring/clips/zh/scope-1d4d8c617b1c72.mp3",
+          "sha256": "14cd2ca0feedaab5bb2776ab6588d750b14c2385941c6428bc0f4941cd727033",
+          "clipStart": 161.914,
+          "clipEnd": 192.106,
+          "wordTimeBase": 161.914,
+          "speechStart": 171.214,
+          "speechEnd": 176.36399999999998,
+          "wordEnd": 176.36399999999998,
+          "wordBoundaries": 15
+        },
+        {
+          "clip": "authoring/clips/zh/scope-1d4d8c617b1c72.mp3",
+          "sha256": "14cd2ca0feedaab5bb2776ab6588d750b14c2385941c6428bc0f4941cd727033",
+          "clipStart": 161.914,
+          "clipEnd": 192.106,
+          "wordTimeBase": 161.914,
+          "speechStart": 176.92649999999998,
+          "speechEnd": 181.314,
+          "wordEnd": 181.314,
+          "wordBoundaries": 10
+        }
+      ],
+      "wordBoundaries": 50
+    },
+    {
+      "id": "lab",
+      "speech": "接下来，布局里只移动一个点。先查线长是在哪一层长出来的，再在局部试着搬回一个满足两项预算的位置。",
+      "cue": "移动一个点",
+      "speechStart": 181.8765,
+      "speechEnd": 191.2265,
+      "anchor": 183.464,
+      "marks": {},
+      "parts": [
+        {
+          "clip": "authoring/clips/zh/scope-1d4d8c617b1c72.mp3",
+          "sha256": "14cd2ca0feedaab5bb2776ab6588d750b14c2385941c6428bc0f4941cd727033",
+          "clipStart": 161.914,
+          "clipEnd": 192.106,
+          "wordTimeBase": 161.914,
+          "speechStart": 181.8765,
+          "speechEnd": 184.2265,
+          "wordEnd": 184.2265,
+          "wordBoundaries": 7
+        },
+        {
+          "clip": "authoring/clips/zh/scope-1d4d8c617b1c72.mp3",
+          "sha256": "14cd2ca0feedaab5bb2776ab6588d750b14c2385941c6428bc0f4941cd727033",
+          "clipStart": 161.914,
+          "clipEnd": 192.106,
+          "wordTimeBase": 161.914,
+          "speechStart": 184.789,
+          "speechEnd": 191.2265,
+          "wordEnd": 191.2265,
+          "wordBoundaries": 23
+        }
+      ],
+      "wordBoundaries": 30
+    }
+  ]
+}
