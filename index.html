@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f6f0">
+  <title>均值中位数法 · CTS Lesson 05</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="lesson.css">
+  <script type="module" src="js/main.mjs?v=3.2"></script>
+</head>
+<body>
+  <a class="skip" href="#main" data-copy="skip">跳至内容</a>
+  <header class="top">
+    <div class="shell top-inner">
+      <a class="brand" href="#main">
+        <span class="brand-mark" aria-hidden="true">↳</span><span data-copy="brand">时钟树综合</span>
+      </a>
+      <nav aria-label="课程内容" id="nav">
+        <a href="#lecture" data-copy="watch">互动讲解</a>
+        <a href="#lab" data-copy="lab">动手实验</a>
+        <a href="#practice" data-copy="practiceTitle">课后练习</a>
+      </nav>
+      <div class="languages" role="group" aria-label="Language / 语言">
+        <button type="button" data-lang="zh" lang="zh-CN" aria-pressed="true">中文</button>
+        <button type="button" data-lang="en" lang="en" aria-pressed="false">English</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="shell">
+    <div class="hero">
+      <p class="kicker" data-copy="lesson">CTS · 第 05 课</p>
+      <h1 data-copy="headline">均值中位数法</h1>
+      <p class="hero-deck" data-copy="deck">按中位数分组，用均值连枝。然后沿整棵树看看：兄弟边等长，时钟路径就等长吗？</p>
+    </div>
+
+    <section id="lecture" aria-label="互动讲解">
+      <div class="player">
+        <header class="player-head">
+          <div><p class="stage-kicker" data-copy="watch">互动讲解</p><h2 id="scene-title"></h2></div>
+          <span id="clock" class="clock"></span>
+        </header>
+        <div class="controls">
+          <button id="play" class="primary" type="button" disabled>播放</button>
+          <input id="seek" type="range" min="0" max="1" value="0" step="0.05" aria-label="定位讲解">
+          <select id="speed" aria-label="播放速度"><option value="0.75">0.75×</option><option value="1" selected>1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option><option value="2">2×</option></select>
+          <button id="cc" type="button" aria-pressed="true" data-copy="cc">字幕</button>
+          <button id="mute" type="button" data-copy="mute">静音</button>
+          <button id="fullscreen" type="button" data-copy="fullscreen">全屏</button>
+        </div>
+        <div class="stage-tools" role="group" id="stage-tools">
+          <button id="try-drag" type="button" data-copy="drag">拖点试试</button>
+          <button id="try-connect" type="button" data-copy="connect">自己连枝</button>
+          <button id="open-quiz" type="button" data-copy="quiz">随堂题</button>
+          <button id="return" type="button" hidden data-copy="return">返回原画面</button>
+          <span id="stage-instruction"></span>
+        </div>
+        <div class="player-body">
+          <div class="plot">
+            <svg id="stage" viewBox="0 0 640 340" role="group" aria-label="时钟树动画"></svg>
+          </div>
+          <aside class="readout" aria-labelledby="readout-title">
+            <h3 id="readout-title" class="stage-kicker" data-copy="readout">读图</h3>
+            <div id="readout-content"></div>
+            <div id="trial-controls" hidden>
+              <div class="button-row">
+                <button type="button" id="axis-x">x</button><button type="button" id="axis-y">y</button>
+                <button type="button" id="undo" data-copy="undo">撤销</button>
+                <button type="button" id="reset" data-copy="resetTrial">复原</button>
+                <button type="button" id="next-branch" hidden data-copy="nextBranch">继续连第二层</button>
+              </div>
+              <div id="preset-tools" class="button-row">
+                <button type="button" data-preset="base" data-copy="presetBase">四点原例</button>
+                <button type="button" data-preset="odd" data-copy="presetOdd">奇数 3 点</button>
+                <button type="button" data-preset="tie" data-copy="presetTie">同 x 并列</button>
+              </div>
+            </div>
+            <div id="question" class="prediction" hidden>
+              <h3 id="question-title"></h3>
+              <div id="choices" class="button-row"></div>
+              <p id="answer" role="status"></p>
+              <div class="button-row">
+                <button type="button" id="hold" data-copy="hold">留在本题</button>
+                <button type="button" id="continue" data-copy="continue">继续讲解</button>
+                <span id="countdown"></span>
+              </div>
+            </div>
+            <div id="quiz-panel" hidden></div>
+          </aside>
+        </div>
+        <div id="caption-frame"><div id="caption"></div></div>
+        <div id="metrics" role="status"></div>
+        <div id="trial-banner" hidden><span id="trial-description"></span></div>
+      </div>
+      <div id="chapters" class="chapters" role="group" aria-label="章节定位"></div>
+    </section>
+
+    <section id="lab" aria-labelledby="lab-title">
+      <header class="section-head">
+        <p class="kicker" data-copy="lab">动手实验</p>
+        <h2 id="lab-title" data-copy="labTitle">布局变更后，原切法还能用吗？</h2>
+        <p data-copy="labBrief"></p>
+        <a class="lab-start" href="#measure-candidates" data-copy="labStart">从量测开始 ↓</a>
+      </header>
+      <div class="lab-grid">
+        <div class="lab-map">
+          <div class="lab-map-head" id="measure-candidates">
+            <h3 data-copy="labMeasureTitle">先量测四个候选</h3>
+            <p data-copy="labMeasureHow"></p>
+            <div class="button-row" id="versions"></div>
+            <div id="bench-runs" class="button-row" role="group"></div>
+            <p id="measure-count" class="grid-note" role="status"></p>
+            <p id="lab-invariant"></p>
+          </div>
+          <svg id="lab-stage" viewBox="0 0 640 340" role="img" aria-label="实验时钟树"></svg>
+          <div id="ledger"></div>
+        </div>
+        <form id="lab-form" novalidate>
+          <div class="step">
+            <h3 data-copy="auditPlans">选出两个版本可用的起始轴</h3>
+            <p data-copy="labPlanHow"></p>
+            <div id="audit-plans" class="xy"></div>
+          </div>
+          <div class="step">
+            <h3 data-copy="auditWitness">给出两条淘汰证据</h3>
+            <p data-copy="auditReason"></p>
+            <aside class="lab-example">
+              <strong data-copy="limitDefinition"></strong>
+              <p data-copy="limitExample"></p>
+            </aside>
+            <div id="audit-evidence"></div>
+          </div>
+          <div class="step">
+            <h3 data-copy="diagnosisTitle">定位边长增量</h3>
+            <p data-copy="diagnosisPrompt"></p>
+            <a id="open-lab-comparison" href="#measure-candidates" data-copy="labCompareLink">查看两棵 x 起始树 ↑</a>
+            <div id="audit-diagnosis" class="xy"></div>
+          </div>
+          <div class="step">
+            <h3 data-copy="tightTitle">收紧路径差限额到 2.5</h3>
+            <p id="repair-context" data-copy="repairContext" hidden></p>
+            <p data-copy="tightPrompt"></p>
+            <div id="audit-tight"></div>
+            <div class="button-row">
+              <button id="measure-repair" type="button" data-copy="measureRepair">量测修复布局</button>
+            </div>
+            <p id="repair-summary" class="grid-note" role="status"></p>
+            <svg id="repair-stage" viewBox="0 0 640 340" role="img" hidden></svg>
+            <div class="button-row">
+              <button type="submit" data-copy="grade">检查证据</button>
+              <button id="download" type="button" hidden data-copy="download">下载记录</button>
+            </div>
+            <p data-copy="labSubmitHow"></p>
+            <p id="lab-feedback" class="feedback" role="status"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+    <section id="practice" aria-labelledby="practice-title">
+      <header class="section-head">
+        <h2 id="practice-title" data-copy="practiceTitle">课后练习</h2>
+        <p data-copy="practiceIntro"></p>
+      </header>
+      <div class="practice-grid" id="practice-items"></div>
+    </section>
+  </main>
+
+  <footer class="shell footer">
+    <span data-copy="sources">课程来源</span>
+    <a href="https://yongfu-li.github.io/eda-learning/courses/learn_clock_tree/labs/mmm-tree/index.html">EDA Learning · Lab 05</a>
+    <a href="https://www2.eecs.berkeley.edu/Pubs/TechRpts/1990/1452.html">Jackson, Srinivasan &amp; Kuh · 1990</a>
+    <p class="source-note" data-copy="sourceNote"></p>
+  </footer>
+</body>
+</html>

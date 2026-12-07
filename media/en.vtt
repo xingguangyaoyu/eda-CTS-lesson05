@@ -1,0 +1,257 @@
+WEBVTT
+
+placement-1
+00:00:00.040 --> 00:00:02.828
+Four clock sinks are waiting for the same signal.
+
+placement-2
+00:00:03.192 --> 00:00:07.030
+If the clock starts at one root, which sinks should share a branch?
+
+job-1
+00:00:07.406 --> 00:00:12.031
+The Method of Means and Medians, or MMM, answers that in two steps.
+
+job-2
+00:00:12.409 --> 00:00:14.634
+The median tells us who goes together.
+
+job-3
+00:00:15.010 --> 00:00:17.747
+The mean tells us where to put each branch point.
+
+job-4
+00:00:18.112 --> 00:00:19.862
+Repeat inside each group.
+
+project-1
+00:00:20.374 --> 00:00:22.386
+Start with the x coordinates.
+
+project-2
+00:00:22.762 --> 00:00:25.712
+Project all four sinks onto the x axis.
+
+project-3
+00:00:26.080 --> 00:00:30.043
+Read them from left to right: A, B, C, D.
+
+cut-1
+00:00:30.408 --> 00:00:32.545
+Split between the two middle ranks.
+
+cut-2
+00:00:32.920 --> 00:00:34.507
+That is the median split.
+
+cut-3
+00:00:34.874 --> 00:00:38.199
+The line goes at seven, halfway between four and ten.
+
+cut-4
+00:00:38.577 --> 00:00:42.939
+Each side has two sinks, so one more split per side reaches the leaves.
+
+cut-5
+00:00:43.320 --> 00:00:46.557
+Halving keeps this binary tree as shallow as possible.
+
+rank-1
+00:00:46.922 --> 00:00:48.960
+Group membership comes from rank.
+
+rank-2
+00:00:49.325 --> 00:00:53.087
+When two x coordinates tie, compare their y coordinates.
+
+rank-3
+00:00:53.464 --> 00:00:58.626
+In this example, C is lower than B, so C ranks first between the tied sinks.
+
+rank-4
+00:00:58.998 --> 00:01:00.761
+They land in different groups.
+
+means-1
+00:01:01.261 --> 00:01:04.486
+Now average x and y separately within each group.
+
+means-2
+00:01:04.862 --> 00:01:07.450
+The left group mean is at three, four.
+
+means-3
+00:01:07.855 --> 00:01:10.730
+The right group mean is at thirteen, six.
+
+means-4
+00:01:11.107 --> 00:01:14.557
+Average all four sinks and the root is at eight, five.
+
+midpoint-1
+00:01:14.943 --> 00:01:18.318
+Why is the root exactly halfway between the group means?
+
+midpoint-2
+00:01:18.686 --> 00:01:22.899
+The groups have the same number of sinks, so their means carry equal weight.
+
+midpoint-3
+00:01:23.264 --> 00:01:26.826
+With unequal groups, the root shifts toward the larger one.
+
+top-1
+00:01:27.196 --> 00:01:32.321
+From the root, move five units horizontally and one unit vertically on each side.
+
+top-2
+00:01:32.686 --> 00:01:36.261
+Add the two pieces and each root edge is six units long.
+
+rec-left-1
+00:01:36.776 --> 00:01:39.426
+The first cut separated left from right.
+
+rec-left-2
+00:01:39.800 --> 00:01:41.862
+Imagine cutting by x again.
+
+rec-left-3
+00:01:42.251 --> 00:01:45.989
+A narrower strip can still contain sinks far apart vertically.
+
+rec-left-4
+00:01:46.381 --> 00:01:49.231
+Switching to y separates those sinks instead.
+
+rec-left-5
+00:01:49.597 --> 00:01:52.759
+Alternating axes addresses both dimensions.
+
+rec-left-6
+00:01:53.134 --> 00:01:55.034
+Split the left group by y.
+
+rec-left-7
+00:01:55.426 --> 00:01:57.776
+A group of one uses the sink itself.
+
+rec-left-8
+00:01:58.152 --> 00:02:00.040
+Each new edge has length three.
+
+rec-right-1
+00:02:00.405 --> 00:02:03.155
+The right group uses its own y coordinates.
+
+rec-right-2
+00:02:03.524 --> 00:02:07.662
+These two sinks are farther apart, and each new edge has length six.
+
+rec-right-3
+00:02:08.034 --> 00:02:10.121
+Every group is down to one sink.
+
+rec-right-4
+00:02:10.486 --> 00:02:12.086
+The recursion stops here.
+
+predict-1
+00:02:12.470 --> 00:02:13.332
+Pause here.
+
+predict-2
+00:02:13.716 --> 00:02:15.929
+Both root edges have length six.
+
+predict-3
+00:02:16.298 --> 00:02:19.623
+Now follow the full paths from the root to A and to D.
+
+predict-4
+00:02:19.988 --> 00:02:22.176
+Will the two paths have the same length?
+
+walk-a-1
+00:02:22.671 --> 00:02:25.433
+Follow the blue path from the root to sink A.
+
+walk-a-2
+00:02:25.805 --> 00:02:27.542
+The first edge adds six.
+
+walk-a-3
+00:02:27.913 --> 00:02:30.775
+The second adds three, so the total is nine.
+
+walk-a-4
+00:02:31.163 --> 00:02:33.438
+The path to B also totals nine.
+
+walk-d-1
+00:02:33.834 --> 00:02:36.172
+Now take the orange path to sink D.
+
+walk-d-2
+00:02:36.537 --> 00:02:38.574
+The first edge still adds six.
+
+walk-d-3
+00:02:38.946 --> 00:02:42.484
+The next edge adds another six, so the total is twelve.
+
+walk-d-4
+00:02:42.873 --> 00:02:44.973
+The path to C has the same length.
+
+spread-1
+00:02:45.346 --> 00:02:47.858
+Twelve minus nine gives a spread of three.
+
+spread-2
+00:02:48.223 --> 00:02:52.136
+Equal-sized splits balance the two edges from a single parent.
+
+spread-3
+00:02:52.501 --> 00:02:57.213
+One subtree can still have tightly clustered sinks while another covers more ground.
+
+spread-4
+00:02:57.582 --> 00:03:00.982
+Those different contributions add up along the full paths.
+
+limit-1
+00:03:01.484 --> 00:03:03.297
+We just measured path length.
+
+limit-2
+00:03:03.674 --> 00:03:06.398
+Clock skew compares signal arrival times.
+
+limit-3
+00:03:06.779 --> 00:03:08.804
+Here are two equal-length wires.
+
+limit-4
+00:03:09.175 --> 00:03:11.288
+Give the lower branch a larger load.
+
+limit-5
+00:03:11.654 --> 00:03:16.954
+The input switches at the same time, and the lower arrival edge is later in this illustration.
+
+limit-6
+00:03:17.319 --> 00:03:21.206
+Real delay estimates need the loads, wiring, and buffers.
+
+lab-1
+00:03:21.577 --> 00:03:23.927
+In the lab, just one sink moves.
+
+lab-2
+00:03:24.306 --> 00:03:26.944
+Find the layer where the extra length appears.
+
+lab-3
+00:03:27.322 --> 00:03:30.422
+Then find a nearby position that meets both limits.
